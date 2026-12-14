@@ -8,7 +8,7 @@ description: Essays and notes on human population genomics, the genetic history 
   <h1>Essays &amp; notes</h1>
   <p class="section-intro">
     Essays and notes on human population genomics, the genetic history of the Americas, and science.
-    Follow along with the <a href="{{ '/feed.xml' | relative_url }}">RSS / Atom feed</a>.
+    <a href="#subscribe">Subscribe</a> to get new posts in your feed reader.
   </p>
 
   {% if site.posts.size > 0 %}
@@ -25,5 +25,27 @@ description: Essays and notes on human population genomics, the genetic history 
   <p class="empty">No posts yet.</p>
   {% endif %}
 
+  <div class="subscribe" id="subscribe">
+    <h2>Subscribe</h2>
+    <p>
+      To get new posts as they are published, add this address to a feed reader
+      such as <a href="https://feedly.com">Feedly</a>, <a href="https://www.inoreader.com">Inoreader</a> or <a href="https://netnewswire.com">NetNewsWire</a>:
+    </p>
+    <div class="feed-url">
+      <code id="feed-url">{{ '/feed.xml' | absolute_url }}</code>
+      <button type="button" id="copy-feed">Copy</button>
+    </div>
+    <p class="feed-note">This is an RSS/Atom feed: a file for feed readers, so opening it in a browser shows only code.</p>
+  </div>
+
   {% include license.html scope="blog" %}
 </section>
+
+<script>
+  document.getElementById('copy-feed').addEventListener('click', e => {
+    navigator.clipboard.writeText(document.getElementById('feed-url').textContent).then(() => {
+      e.target.textContent = 'Copied';
+      setTimeout(() => { e.target.textContent = 'Copy'; }, 2000);
+    });
+  });
+</script>
