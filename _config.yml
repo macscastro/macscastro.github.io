@@ -1,0 +1,29 @@
+# Jekyll settings. GitHub Pages builds the site with Jekyll; index.html has no
+# front matter, so Jekyll copies it unchanged. Only the blog uses these settings.
+title: Marcos Araújo Castro e Silva — Blog
+description: Essays and notes on human population genomics, the genetic history of the Americas, and science.
+url: https://macscastro.github.io
+baseurl: ""
+lang: en
+timezone: Europe/Madrid
+
+author:
+  name: Marcos Araújo Castro e Silva
+  uri: https://orcid.org/0000-0002-9873-3717
+
+# Atom feed of the blog posts, with the full text of each post, at /feed.xml
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+
+permalink: /blog/:year/:month/:day/:title/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - scripts
+  - blog-texts

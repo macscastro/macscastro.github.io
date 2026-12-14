@@ -1,0 +1,29 @@
+---
+layout: default
+title: Blog
+description: Essays and notes on human population genomics, the genetic history of the Americas, and science.
+---
+<section class="wrap narrow blog-index">
+  <div class="section-label">Blog</div>
+  <h1>Essays &amp; notes</h1>
+  <p class="section-intro">
+    Essays and notes on human population genomics, the genetic history of the Americas, and science.
+    Follow along with the <a href="{{ '/feed.xml' | relative_url }}">RSS / Atom feed</a>.
+  </p>
+
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+      <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <p>{{ post.description | default: post.auto_description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">No posts yet.</p>
+  {% endif %}
+
+  {% include license.html scope="blog" %}
+</section>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: page.auto_description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 }}"/>
+  <meta name="author" content="{{ site.author.name }}"/>
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)"/>
+  <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)"/>
+  <link rel="canonical" href="{{ page.url | absolute_url }}"/>
+  <link rel="icon" href="{{ '/photo.jpg' | relative_url }}"/>
+  {% feed_meta %}
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">M. A. Castro e Silva<span>, Ph.D.</span></a>
+    <nav class="nav" aria-label="Site">
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="{{ '/blog/' | relative_url }}" class="active">Blog</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+{{ content }}
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© {{ site.time | date: "%Y" }} {{ site.author.name }} · Blog posts licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS / Atom feed</a>
+  </div>
+</footer>
+
+</body>
+</html>

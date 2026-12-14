@@ -1,0 +1,30 @@
+name: Build blog posts from Word files
+
+on:
+  push:
+    paths:
+      - "blog-texts/**"
+      - "scripts/docx_to_posts.py"
+  workflow_dispatch:        # allows a manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
+      - run: python3 scripts/docx_to_posts.py
+      - name: Commit if changed
+        run: |
+          git add -A _posts images/blog 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Posts unchanged."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+            git commit -m "build blog posts from Word files"
+            git push
+          fi
