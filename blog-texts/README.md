@@ -11,7 +11,7 @@ becomes the web address: `macscastro.github.io/blog/2026/12/14/deep-history-of-t
 
 **Inside the text:** headings, bold, italics, links, lists, tables, footnotes and images
 are all carried over. Section headings are fitted under the title automatically.
-There is no need to add a license or Rogue Scholar note: every post gets one.
+There is no need to add a license note: every post gets one.
 
 **Changing a post:** edit the Word file and push again. **Removing a post:** delete the Word file.
 
