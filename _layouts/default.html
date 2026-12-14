@@ -21,9 +21,19 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="{{ '/' | relative_url }}">M. A. Castro e Silva<span>, Ph.D.</span></a>
-    <nav class="nav" aria-label="Site">
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Site">
       <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#news' | relative_url }}">News</a>
+      <a href="{{ '/#research' | relative_url }}">Research</a>
       <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="{{ '/#gallery' | relative_url }}">Gallery</a>
+      <a href="{{ '/#cv' | relative_url }}">CV</a>
+      <a href="{{ '/#teaching' | relative_url }}">Teaching</a>
+      <a href="{{ '/#videos' | relative_url }}">Videos</a>
+      <a href="{{ '/#press' | relative_url }}">Press</a>
       <a href="{{ '/blog/' | relative_url }}" class="active">Blog</a>
       <a href="{{ '/#contact' | relative_url }}">Contact</a>
     </nav>
@@ -40,6 +50,16 @@
     <a href="{{ '/feed.xml' | relative_url }}">RSS / Atom feed</a>
   </div>
 </footer>
+
+<script>
+  // Mobile menu
+  const menuBtn = document.querySelector('.menu-btn');
+  const nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+  });
+</script>
 
 </body>
 </html>
