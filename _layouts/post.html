@@ -16,6 +16,13 @@ layout: default
     </p>
   </header>
 
+  {%- if page.image %}
+  <figure class="post-cover">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" width="1600" height="1063"/>
+    {%- if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
+  </figure>
+  {%- endif %}
+
   <div class="post-content">
     {{ content }}
   </div>

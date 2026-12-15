@@ -376,6 +376,10 @@ layout: null
     /* Blog */
     .blog-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
     .blog-item { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1.2rem 1.3rem; display: flex; flex-direction: column; }
+    .blog-thumb { display: block; margin: -1.2rem -1.3rem 1rem; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--rule); }
+    .blog-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .blog-item:hover .blog-thumb img { transform: scale(1.03); }
+    .blog-item { overflow: hidden; }
     .blog-date { font-family: var(--mono); font-size: 0.72rem; color: var(--warm); margin-bottom: 0.3rem; }
     .blog-title { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; line-height: 1.3; color: var(--ink); text-decoration: none; margin-bottom: 0.5rem; }
     .blog-title:hover { color: var(--accent); }
@@ -2012,6 +2016,7 @@ layout: null
       <ul class="blog-list">
         {% for post in site.posts limit:3 %}
         <li class="blog-item reveal">
+          {% if post.image %}<a class="blog-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" loading="lazy"/></a>{% endif %}
           <time class="blog-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
           <a class="blog-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
           <p class="blog-summary">{{ post.description | default: post.auto_description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>

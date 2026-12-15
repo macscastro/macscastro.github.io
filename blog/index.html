@@ -14,7 +14,8 @@ description: Essays and notes on human population genomics, the genetic history 
   {% if site.posts.size > 0 %}
   <ul class="post-list">
     {% for post in site.posts %}
-    <li>
+    <li{% if post.image %} class="has-thumb"{% endif %}>
+      {% if post.image %}<a class="post-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" loading="lazy"/></a>{% endif %}
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
       <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
       <p>{{ post.description | default: post.auto_description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>

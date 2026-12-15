@@ -10,6 +10,18 @@
   <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)"/>
   <link rel="canonical" href="{{ page.url | absolute_url }}"/>
   <link rel="icon" href="{{ '/photo.jpg' | relative_url }}"/>
+  {%- assign share_desc = page.description | default: page.auto_description | default: site.description | strip_html | normalize_whitespace | truncate: 200 %}
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}"/>
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}"/>
+  <meta property="og:description" content="{{ share_desc | escape }}"/>
+  <meta property="og:url" content="{{ page.url | absolute_url }}"/>
+  {%- if page.image %}
+  <meta property="og:image" content="{{ page.image | absolute_url }}"/>
+  <meta property="og:image:alt" content="{{ page.image_alt | escape }}"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  {%- else %}
+  <meta name="twitter:card" content="summary"/>
+  {%- endif %}
   {% feed_meta %}
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
