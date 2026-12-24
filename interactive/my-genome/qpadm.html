@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mixtures that could explain my genome</title>
+<style>
+:root { --bg:#f6f3ec; --body:#e6e1d5; --ink:#1c1a17; --ink2:#4a4640; --rule:#ddd7cb; --card:#fbf9f5; --accent:#1f5f66; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#14130f; --body:#2b2822; --ink:#eeeae1; --ink2:#c4bfb4; --rule:#34312b; --card:#201e1a; --accent:#6fb3b9; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 'Outfit', system-ui, sans-serif; }
+main { display:flow-root; max-width:960px; margin:0 auto; }
+h1 { font-size:1.2rem; font-weight:600; margin:1rem .5rem 0; }
+.embedded h1 { display:none; }
+.views { display:flex; flex-wrap:wrap; gap:.4rem; margin:.4rem .3rem; }
+.views button { font:inherit; padding:.45rem .8rem; border:1px solid var(--rule); border-radius:6px; background:var(--card); color:var(--ink2); cursor:pointer; }
+.views button[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+p.hint { margin:.2rem .5rem .6rem; color:var(--ink2); font-size:.85rem; }
+details { margin:.2rem .5rem .8rem; color:var(--ink2); font-size:.85rem; }
+summary { cursor:pointer; padding:.3rem 0; }
+.scroll { max-height:320px; overflow:auto; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:.25rem .5rem; border-bottom:1px solid var(--rule); }
+/* A finger can still scroll the page over a figure. */
+@media (pointer: coarse) { .js-plotly-plot .plotly .drag { touch-action: pan-y !important; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Mixtures that could explain my genome</h1>
+<div id="views" class="views" hidden></div>
+<div id="plot" role="img" aria-label="Bars that show my genome as mixtures of present-day and ancient populations."></div>
+<p class="hint" id="hint"></p>
+<div id="table"></div>
+</main>
+<script src="plotly-basic.min.js"></script>
+<script>
+const D = {"kind":"qpadm","views":[{"title":"Present-day populations","groups":[["Europe","#0072B2"],["Middle East","#8C6D1F"],["Africa","#E69F00"],["East Asia","#009E73"],["Indigenous Americas","#D55E00"]],"models":[{"p":"p = 0.65","fits":true,"parts":[[0,"Iberian, Spain",78.6,1.3],[2,"Mandinka, The Gambia",17.0,1.1],[4,"Pima",4.3,0.8]]},{"p":"p = 0.65","fits":true,"parts":[[0,"Iberian, Spain",78.5,1.3],[2,"Mandinka, The Gambia",17.0,1.1],[4,"Maya",4.5,0.9]]},{"p":"p = 0.61","fits":true,"parts":[[0,"Iberian, Spain",79.0,1.3],[2,"Yoruba, Nigeria",16.6,1.1],[4,"Pima",4.3,0.8]]},{"p":"p = 0.61","fits":true,"parts":[[0,"Iberian, Spain",78.7,1.3],[2,"Luhya, Kenya",16.9,1.1],[4,"Pima",4.4,0.8]]},{"p":"p = 0.60","fits":true,"parts":[[0,"Iberian, Spain",78.8,1.3],[2,"Yoruba, Nigeria",16.6,1.1],[4,"Maya",4.5,0.9]]},{"p":"p = 0.60","fits":true,"parts":[[0,"Iberian, Spain",78.5,1.3],[2,"Luhya, Kenya",16.9,1.1],[4,"Maya",4.6,0.9]]},{"p":"p = 0.57","fits":true,"parts":[[0,"Iberian, Spain",79.1,1.2],[2,"Mandinka, The Gambia",17.1,1.1],[4,"Karitiana",3.7,0.7]]},{"p":"p = 0.53","fits":true,"parts":[[0,"Iberian, Spain",79.5,1.2],[2,"Yoruba, Nigeria",16.7,1.1],[4,"Karitiana",3.7,0.7]]},{"p":"p = 0.52","fits":true,"parts":[[0,"Iberian, Spain",79.2,1.2],[2,"Luhya, Kenya",17.0,1.1],[4,"Karitiana",3.8,0.7]]},{"p":"p = 0.90","fits":true,"parts":[[0,"Iberian, Spain",72.0,4.2],[1,"Palestinian",7.1,4.4],[2,"Mandinka, The Gambia",16.3,1.2],[4,"Maya",4.6,0.9]]},{"p":"p = 0.90","fits":true,"parts":[[0,"Iberian, Spain",72.2,4.2],[1,"Palestinian",7.1,4.4],[2,"Mandinka, The Gambia",16.3,1.2],[4,"Pima",4.4,0.8]]},{"p":"p = 0.87","fits":true,"parts":[[0,"Iberian, Spain",72.2,4.2],[1,"Palestinian",7.3,4.4],[2,"Yoruba, Nigeria",15.9,1.2],[4,"Maya",4.6,0.9]]},{"p":"p = 0.02","fits":false,"parts":[[0,"Iberian, Spain",79.8,1.2],[2,"Mandinka, The Gambia",17.1,1.1],[3,"Han Chinese, Beijing",3.1,0.8]]}],"tried":255,"fitting":36,"close":27},{"title":"Ancient, last 2,500 years","groups":[["Europe","#0072B2"],["North Africa and Levant","#8C6D1F"],["Africa","#E69F00"],["Indigenous Americas","#D55E00"]],"models":[{"p":"p = 0.75","fits":true,"parts":[[0,"Late Roman Portugal",80.7,1.5],[2,"Africans enslaved in the colonial period",14.9,1.2],[3,"Ceramic Age, Caribbean",4.4,0.9]]},{"p":"p = 0.75","fits":true,"parts":[[0,"Late Roman Portugal",80.6,1.5],[2,"Africans enslaved in the colonial period",14.8,1.2],[3,"Laramate, Peru",4.6,1.0]]},{"p":"p = 0.73","fits":true,"parts":[[0,"Late Roman Portugal",80.6,1.5],[2,"Africans enslaved in the colonial period",14.9,1.2],[3,"Sambaqui people, Brazil",4.6,1.0]]},{"p":"p = 0.57","fits":true,"parts":[[0,"Iron Age Iberia",75.4,1.4],[2,"Africans enslaved in the colonial period",18.9,1.2],[3,"Laramate, Peru",5.7,1.0]]},{"p":"p = 0.87","fits":true,"parts":[[0,"Iron Age Iberia",67.7,4.2],[1,"Guanche, Canary Islands",9.9,5.1],[2,"Africans enslaved in the colonial period",16.7,1.6],[3,"Laramate, Peru",5.7,0.9]]},{"p":"p = 0.87","fits":true,"parts":[[0,"Iron Age Iberia",67.3,4.2],[1,"Guanche, Canary Islands",10.4,5.1],[2,"Africans enslaved in the colonial period",16.6,1.6],[3,"Sambaqui people, Brazil",5.7,0.9]]},{"p":"p = 0.52","fits":true,"parts":[[0,"Iron Age Iberia",75.4,1.4],[2,"Africans enslaved in the colonial period",18.9,1.2],[3,"Sambaqui people, Brazil",5.7,1.0]]},{"p":"p = 0.85","fits":true,"parts":[[0,"Iron Age Iberia",67.4,4.2],[1,"Guanche, Canary Islands",10.4,5.1],[2,"Africans enslaved in the colonial period",16.6,1.6],[3,"Ceramic Age, Caribbean",5.5,0.9]]},{"p":"p = 0.50","fits":true,"parts":[[0,"Iron Age Iberia",75.6,1.3],[2,"Africans enslaved in the colonial period",18.9,1.2],[3,"Ceramic Age, Caribbean",5.5,0.9]]},{"p":"p = 0.65","fits":true,"parts":[[0,"Late Roman Portugal",80.2,5.1],[1,"Guanche, Canary Islands",0.6,5.8],[2,"Africans enslaved in the colonial period",14.8,1.6],[3,"Ceramic Age, Caribbean",4.4,0.9]]},{"p":"p = 0.001","fits":false,"parts":[[0,"Late Roman Portugal",84.6,1.2],[2,"Africans enslaved in the colonial period",15.4,1.2]]}],"tried":119,"fitting":19,"close":10},{"title":"Ancient, 5,000 to 15,000 years","groups":[["First European farmers","#0072B2"],["Steppe herders","#56A8DC"],["European hunter-gatherers","#7A5FB0"],["Iran or North Africa","#8C6D1F"],["Africa","#E69F00"],["Indigenous Americas","#D55E00"]],"models":[{"p":"p = 0.73","fits":true,"parts":[[0,"Early farmers, Anatolia",42.0,3.0],[1,"Yamnaya, Russian steppe",28.4,4.5],[2,"Western hunter-gatherers",5.4,1.9],[4,"Africans enslaved in the colonial period",19.2,1.2],[5,"Sambaqui people, Brazil",5.0,1.2]]},{"p":"p = 0.73","fits":true,"parts":[[0,"Early farmers, Anatolia",39.6,4.1],[1,"Yamnaya, Russian steppe",27.1,4.8],[2,"Western hunter-gatherers",5.3,1.9],[3,"Iberomaurusian, Morocco",6.7,7.6],[4,"Africans enslaved in the colonial period",16.7,3.2],[5,"Sambaqui people, Brazil",4.7,1.2]]},{"p":"p = 0.61","fits":true,"parts":[[0,"Early farmers, Anatolia",41.5,3.3],[1,"Yamnaya, Russian steppe",25.9,8.3],[2,"Western hunter-gatherers",6.0,2.5],[3,"Early farmers, Iran",2.7,7.3],[4,"Africans enslaved in the colonial period",18.9,1.4],[5,"Sambaqui people, Brazil",5.0,1.2]]},{"p":"p = 0.002","fits":false,"parts":[[0,"Early farmers, Anatolia",37.0,2.9],[1,"Yamnaya, Russian steppe",43.5,2.9],[4,"Africans enslaved in the colonial period",19.5,1.2]]}],"tried":95,"fitting":5,"close":3}]};
+if (window.self !== window.top) document.body.classList.add('embedded');
+const touch = matchMedia('(pointer: coarse)').matches;
+const narrow = () => document.documentElement.clientWidth < 560;
+const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const plot = document.getElementById('plot');
+let view = 0;
+
+function base(height) {
+  const axis = { gridcolor: css('--rule'), zeroline: false, linecolor: css('--rule'), tickcolor: css('--rule'),
+                 fixedrange: touch, automargin: true };
+  return {
+    height, margin: { l: 8, r: 10, t: 8, b: 8 }, paper_bgcolor: css('--bg'), plot_bgcolor: css('--bg'),
+    font: { family: "Outfit, system-ui, sans-serif", size: 13, color: css('--ink2') },
+    hoverlabel: { bgcolor: css('--card'), bordercolor: css('--rule'), font: { color: css('--ink'), size: 13 }, align: 'left' },
+    hovermode: 'closest', dragmode: touch ? false : 'zoom',
+    legend: { orientation: 'h', x: 0, y: 1.01, yanchor: 'bottom', itemsizing: 'constant',
+              ...(narrow() ? { entrywidth: 0.5, entrywidthmode: 'fraction', font: { size: 11 } } : {}) },
+    xaxis: { ...axis }, yaxis: { ...axis },
+  };
+}
+const star = (x, y, extra) => ({ type: 'scatter', mode: 'markers+text', x, y, name: D.me,
+  text: [`<b>${D.me}</b>`], textposition: 'top center', textfont: { color: css('--ink'), size: 14 },
+  marker: { symbol: 'star', size: 19, color: css('--ink'), line: { color: css('--bg'), width: 1.5 } }, ...extra });
+
+const FIGURES = {
+  pca() {
+    const [a, b] = D.views[view];
+    const traces = D.regions.map(r => ({
+      type: 'scatter', mode: 'markers', name: r.name, x: r.pc[a], y: r.pc[b],
+      text: r.population.map(k => D.populations[k]), hovertemplate: `<b>%{text}</b><br>${r.name}<extra></extra>`,
+      marker: { size: 6, color: r.colour, symbol: r.symbol, opacity: 0.75 },
+    }));
+    traces.push(star([D.mine[a]], [D.mine[b]], { hovertemplate: `<b>${D.me}</b><extra></extra>` }));
+    const layout = base(narrow() ? 520 : 600);
+    Object.assign(layout.xaxis, { title: { text: D.axes[a] }, showticklabels: false });
+    Object.assign(layout.yaxis, { title: { text: D.axes[b] }, showticklabels: false });
+    return [traces, layout];
+  },
+  painting() {
+    const n = D.chromosomes.length;
+    const y = (chrom, copy) => chrom + (copy ? 0.19 : -0.19);
+    const both = [0, 1].flatMap(copy => D.chromosomes.map((c, k) => [c[1], y(k, copy)]));
+    const traces = [{ type: 'bar', orientation: 'h', x: both.map(v => v[0]), y: both.map(v => v[1]), width: 0.34,
+                      name: 'No data', legendrank: 2000, marker: { color: css('--body') }, hoverinfo: 'skip' }];
+    for (const g of D.groups) {
+      const s = g.segments;
+      traces.push({ type: 'bar', orientation: 'h', name: g.name, marker: { color: g.colour, line: { width: 0 } }, width: 0.34,
+        base: s.map(v => v[2]), x: s.map(v => v[3] - v[2]), y: s.map(v => y(v[0], v[1])),
+        text: s.map(v => `Chromosome ${D.chromosomes[v[0]][0]}, copy ${v[1] + 1}<br>${v[2]} to ${v[3]} Mb`),
+        textposition: 'none', hovertemplate: `<b>${g.name}</b><br>%{text}<extra></extra>` });
+    }
+    const layout = base(110 + 23 * n + (narrow() ? 40 : 0));
+    Object.assign(layout, { barmode: 'overlay', bargap: 0 });
+    Object.assign(layout.xaxis, { title: { text: 'Position on the chromosome (Mb)' }, range: [0, Math.max(...D.chromosomes.map(c => c[1]))] });
+    Object.assign(layout.yaxis, { range: [n - 0.4, -0.6], tickvals: D.chromosomes.map((_, k) => k), ticktext: D.chromosomes.map(c => c[0]),
+                                  showgrid: false, title: { text: 'Chromosome' }, fixedrange: true });
+    return [traces, layout];
+  },
+  qpadm() {
+    const v = D.views[view], n = v.models.length;
+    const light = ['#E69F00', '#56A8DC', '#009E73'];  // these carry dark text
+    const room = (document.documentElement.clientWidth - 110) / 100;  // pixels for each 1%
+    const write = p => [`${p[1].split(',')[0]} ${p[2].toFixed(0)}%`, `${p[2].toFixed(0)}%`, ''].find(t => t.length * 7 + 8 < p[2] * room || !t);
+    const traces = v.groups.map(([name, colour], g) => {
+      const bars = v.models.flatMap((m, y) => {
+        let left = 0;
+        return m.parts.map(p => { const bar = { y, p, m, left }; left += p[2]; return bar; }).filter(b => b.p[0] === g);
+      });
+      return { type: 'bar', orientation: 'h', name, width: 0.74, base: bars.map(b => b.left), x: bars.map(b => b.p[2]), y: bars.map(b => b.y),
+        marker: { color: colour, opacity: bars.map(b => b.m.fits ? 1 : 0.4), line: { color: css('--bg'), width: 1.5 } },
+        text: bars.map(b => write(b.p)),
+        textposition: 'inside', insidetextanchor: 'middle', textangle: 0, constraintext: 'none',
+        insidetextfont: { size: 12, color: bars.map(b => b.m.fits ? (light.includes(colour) ? '#1c1a17' : '#ffffff') : css('--ink')) },
+        customdata: bars.map(b => [b.p[1], b.p[2].toFixed(1), b.p[3].toFixed(1), b.m.fits ? 'fits' : 'rejected', b.m.p]),
+        hovertemplate: `<b>%{customdata[0]}</b><br>${name}<br>%{customdata[1]}% ± %{customdata[2]}<br>Model %{customdata[3]}, %{customdata[4]}<extra></extra>` };
+    });
+    const layout = base(130 + 34 * n + (narrow() ? 18 * v.groups.length : 0));
+    Object.assign(layout, { barmode: 'overlay', bargap: 0, dragmode: false });
+    Object.assign(layout.xaxis, { title: { text: 'Share of ancestry in the model (%)' }, range: [0, 100], fixedrange: true });
+    Object.assign(layout.yaxis, { range: [n - 0.4, -0.6], showgrid: false, fixedrange: true, tickvals: v.models.map((_, k) => k),
+                                  ticktext: v.models.map(m => m.fits ? m.p : `Rejected<br>${m.p}`) });
+    if (narrow()) layout.legend.entrywidth = 1;
+    layout.legend.itemclick = layout.legend.itemdoubleclick = false;
+    return [traces, layout];
+  },
+  roh() {
+    const rows = D.regions.map(r => r.name);
+    const traces = D.regions.map((r, k) => ({
+      type: 'scatter', mode: 'markers', name: r.name, x: r.total, y: r.jitter.map(j => k + j), showlegend: false,
+      text: r.population.map((p, i) => `<b>${p}</b><br>${r.total[i]} Mb in ${r.runs[i]} runs<br>Median of ${r.people[i]} people`),
+      hovertemplate: '%{text}<extra></extra>',
+      marker: { size: 11, color: r.colour, symbol: r.symbol, opacity: 0.85, line: { color: css('--bg'), width: 1 } },
+    }));
+    const layout = base(440);
+    const log = D.log;
+    layout.shapes = [{ type: 'line', x0: D.mine[0], x1: D.mine[0], yref: 'paper', y0: 0, y1: 1, line: { color: css('--ink2'), width: 1.5, dash: '6px,4px' } }];
+    layout.annotations = [{ x: log ? Math.log10(D.mine[0]) : D.mine[0], y: 1, yref: 'paper', yanchor: 'bottom', showarrow: false,
+                            text: `<b>${D.me}: ${D.mine[0]} Mb in ${D.mine[1]} runs</b>`, font: { color: css('--ink') } }];
+    layout.margin.t = 30;
+    Object.assign(layout.xaxis, { title: { text: narrow() ? 'Total length of runs (Mb)' : 'Total length of runs, median per person (Mb' + (log ? ', log scale)' : ')') } });
+    if (log) Object.assign(layout.xaxis, { type: 'log', tickvals: [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000] });
+    Object.assign(layout.yaxis, { tickvals: rows.map((_, k) => k), ticktext: narrow() ? rows.map(r => r.replace(' & South', ' &<br>South').replace(/^(Indigenous|Admixed) /, '$1<br>')) : rows,
+                                  range: [rows.length - 0.4, -0.6], fixedrange: true });
+    return [traces, layout];
+  },
+};
+
+function render() {
+  const [traces, layout] = FIGURES[D.kind]();
+  return Plotly.react(plot, traces, layout, { responsive: true, displayModeBar: false });
+}
+const point = touch ? 'Tap a mark' : 'Point at a mark';
+function describe() {
+  const legend = touch ? ' Tap a name in the legend to hide or show it.' : ' Click a name in the legend to hide or show it.';
+  const zoom = touch ? '' : ' Drag to zoom in, and double-click to zoom out.';
+  let hint = point + ' to see what it is.' + zoom + (D.kind === 'roh' ? '' : legend);
+  if (D.kind === 'qpadm') {
+    const v = D.views[view], shown = v.models.filter(m => m.fits).length;
+    hint = `Each bar is one possible mixture. Of ${v.tried} models, ${v.fitting} fit my data, and the best ${v.close} are too close to call`
+      + (shown < v.close ? ` (the first ${shown} are shown)` : '') + '. A model that fits is possible, not proven.'
+      + (v.models.some(m => !m.fits) ? ' The faded bar is the best model without an Indigenous American source, and it is rejected.' : '')
+      + ` ${point} to see the population and its share.`;
+  }
+  document.getElementById('hint').textContent = hint;
+}
+function numbers(head, rows) {
+  const make = tag => document.createElement(tag);
+  const details = make('details'), summary = make('summary'), scroll = make('div'), table = make('table');
+  summary.textContent = 'Show the numbers';
+  scroll.className = 'scroll';
+  const add = (cells, tag) => { const tr = table.insertRow(); cells.forEach(c => { const el = make(tag); el.textContent = c; tr.append(el); }); };
+  add(head, 'th');
+  rows.forEach(r => add(r, 'td'));
+  scroll.append(table); details.append(summary, scroll);
+  const box = document.getElementById('table'), old = box.querySelector('details');
+  if (old) details.open = old.open;
+  box.replaceChildren(details);
+}
+function tables() {
+  if (D.kind === 'roh') numbers(['Population', 'Region', 'People', 'Runs', 'Total (Mb)'], [[D.me, '', 1, D.mine[1], D.mine[0]],
+    ...D.regions.flatMap(r => r.population.map((p, i) => [p, r.name, r.people[i], r.runs[i], r.total[i]]))]);
+  if (D.kind === 'qpadm') numbers(['Model', 'p-value', 'Fits'], D.views[view].models.map(m =>
+    [m.parts.map(p => `${p[1]} ${p[2].toFixed(1)}% ± ${p[3].toFixed(1)}`).join(' + '), m.p.replace('p = ', '').replace('p <', '<'), m.fits ? 'yes' : 'no']));
+}
+if (D.views && D.views.length > 1) {
+  const box = document.getElementById('views');
+  box.hidden = false;
+  D.views.forEach((v, k) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = v.title || `Axes ${v[0] + 1} and ${v[1] + 1}`;
+    button.setAttribute('aria-pressed', k === 0);
+    button.onclick = () => {
+      view = k;
+      [...box.children].forEach((c, i) => c.setAttribute('aria-pressed', i === k));
+      Plotly.purge(plot);
+      render(); describe(); tables();
+    };
+    box.append(button);
+  });
+}
+describe();
+tables();
+render().then(() => { document.documentElement.dataset.ready = 'yes'; });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', render);
+let wasNarrow = narrow();
+addEventListener('resize', () => { if (narrow() !== wasNarrow) { wasNarrow = narrow(); render(); } });
+</script>
+</body>
+</html>
