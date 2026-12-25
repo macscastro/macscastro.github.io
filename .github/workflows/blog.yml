@@ -21,7 +21,7 @@ jobs:
       - name: Commit if changed
         run: |
           # Add each folder only if it exists: a missing one makes git add fail
-          for dir in _posts images/blog; do
+          for dir in _posts _translations images/blog; do
             if [ -e "$dir" ]; then git add -A "$dir"; fi
           done
           if git diff --cached --quiet; then

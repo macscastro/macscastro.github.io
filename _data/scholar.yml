@@ -1,0 +1,4 @@
+# Google Scholar numbers, updated every day by .github/workflows/scholar.yml
+citations: 750
+h_index: 10
+i10_index: 10

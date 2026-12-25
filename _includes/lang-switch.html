@@ -1,0 +1,9 @@
+{%- comment -%} EN · ES · PT. A post with no translation leads to the blog page in that language. {%- endcomment -%}
+{%- include page-urls.html -%}
+{%- if url_es == "" -%}{%- assign url_es = site.data.languages.es.root | append: "/blog/" -%}{%- endif -%}
+{%- if url_pt == "" -%}{%- assign url_pt = site.data.languages.pt.root | append: "/blog/" -%}{%- endif -%}
+<div class="lang-switch" role="group" aria-label="{{ t.language[l] | default: t.language.en }}">
+        <a href="{{ url_en }}" hreflang="en" lang="en" title="English" aria-label="English"{% if l == "en" %} aria-current="true"{% endif %}>EN</a>
+        <a href="{{ url_es }}" hreflang="es" lang="es" title="Español" aria-label="Español"{% if l == "es" %} aria-current="true"{% endif %}>ES</a>
+        <a href="{{ url_pt }}" hreflang="pt" lang="pt-BR" title="Português" aria-label="Português"{% if l == "pt" %} aria-current="true"{% endif %}>PT</a>
+      </div>

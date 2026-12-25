@@ -19,7 +19,7 @@ jobs:
       - run: python3 scripts/update_scholar.py
       - name: Commit if changed
         run: |
-          if git diff --quiet index.html; then
+          if git diff --quiet _data/scholar.yml; then
             echo "Metrics unchanged."
           else
             git config user.name "github-actions[bot]"

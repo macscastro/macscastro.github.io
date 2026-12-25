@@ -1,0 +1,49 @@
+{%- comment -%} The blog page in every language: blog/, es/blog/ and pt/blog/ show it. {%- endcomment -%}
+{%- assign t = site.data.ui -%}{%- assign l = page.lang | default: site.lang -%}{%- assign root = site.data.languages[l].root -%}
+<section class="wrap narrow blog-index">
+  <div class="section-label">{{ t.blog_title[l] | default: t.blog_title.en }}</div>
+  <h1>{{ t.blog_label[l] | default: t.blog_label.en }}</h1>
+  <p class="section-intro">
+    {{ t.blog_page_description[l] | default: t.blog_page_description.en }}
+    {{ t.blog_index_subscribe[l] | default: t.blog_index_subscribe.en }}
+  </p>
+
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    {%- include post-in-language.html %}
+    <li{% if image %} class="has-thumb"{% endif %}>
+      {% if image %}<a class="post-thumb" href="{{ shown.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ image | relative_url }}" alt="" loading="lazy"/></a>{% endif %}
+      <time datetime="{{ post.date | date_to_xmlschema }}">{% include date.html date=post.date %}{% if untranslated %} · {{ t.blog_in_english[l] | default: t.blog_in_english.en }}{% endif %}</time>
+      <a class="post-link" href="{{ shown.url | relative_url }}"{% if untranslated %} hreflang="en" lang="en"{% endif %}>{{ shown.title }}</a>
+      <p{% if untranslated %} lang="en"{% endif %}>{{ shown.description | default: shown.auto_description | default: shown.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">{{ t.blog_none[l] | default: t.blog_none.en }}</p>
+  {% endif %}
+
+  <div class="subscribe" id="subscribe">
+    <h2>{{ t.subscribe[l] | default: t.subscribe.en }}</h2>
+    <p>
+      {{ t.feed_help[l] | default: t.feed_help.en }}
+    </p>
+    <div class="feed-url">
+      <code id="feed-url">{{ '/feed.xml' | absolute_url }}</code>
+      <button type="button" id="copy-feed">{{ t.copy[l] | default: t.copy.en }}</button>
+    </div>
+    <p class="feed-note">{{ t.feed_note[l] | default: t.feed_note.en }}</p>
+  </div>
+
+  {% include license.html scope="blog" %}
+</section>
+
+<script>
+  document.getElementById('copy-feed').addEventListener('click', e => {
+    navigator.clipboard.writeText(document.getElementById('feed-url').textContent).then(() => {
+      e.target.textContent = {{ t.copied[l] | default: t.copied.en | jsonify }};
+      setTimeout(() => { e.target.textContent = {{ t.copy[l] | default: t.copy.en | jsonify }}; }, 2000);
+    });
+  });
+</script>

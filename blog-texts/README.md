@@ -15,5 +15,11 @@ There is no need to add a license note: every post gets one.
 
 **Changing a post:** edit the Word file and push again. **Removing a post:** delete the Word file.
 
+**Translations:** put the Spanish text in `es/` and the Portuguese one in `pt/`, with exactly the
+same file name as the English text. A post without a translation still appears on the Spanish
+and Portuguese blog pages, in English and marked as such. Translations use the cover image of the
+English post; for a translated caption, add `image_alt:` and `image_caption:` lines to the post's
+file in `_translations/`. The feed has the English posts only.
+
 **DOI:** once Rogue Scholar gives a post a DOI, open the post's file in `_posts/`
 and add a line `doi: "10.59350/..."` below `title:` at the top. It is kept when the post is rebuilt.

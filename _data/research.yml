@@ -1,0 +1,132 @@
+# Research projects on the home page. status is current or past.
+# Each text is given in English (en), Spanish (es) and Portuguese (pt).
+# A missing es or pt line shows the English text. Text given once, with no language, is the same in all three.
+
+- status: "current"
+  title:
+    en: "Deep Ancestries in American Genomes"
+    es: "Ancestrías profundas en los genomas de las Américas"
+    pt: "Ancestralidades profundas nos genomas das Américas"
+  text:
+    en: "This project aims to reconstruct a spatially and temporally resolved genealogy of Indigenous and non-Indigenous peoples of the Americas, from the initial peopling of the continent through the colonial period to the present day."
+    es: "Este proyecto busca reconstruir una genealogía, con resolución espacial y temporal, de los pueblos indígenas y no indígenas de las Américas, desde el poblamiento inicial del continente hasta la actualidad, pasando por el período colonial."
+    pt: "Este projeto busca reconstruir uma genealogia, com resolução espacial e temporal, dos povos indígenas e não indígenas das Américas, desde o povoamento inicial do continente até os dias atuais, passando pelo período colonial."
+
+- status: "current"
+  title:
+    en: "Indigenous American Genomic Diversity Project"
+    es: "Proyecto de Diversidad Genómica de los Indígenas de las Américas"
+    pt: "Projeto de Diversidade Genômica dos Indígenas das Américas"
+  text:
+    en: "A collaborative international effort designed to map the origins and genetic diversity of Indigenous populations through whole-genome sequencing."
+    es: "Una colaboración internacional que busca mapear los orígenes y la diversidad genética de las poblaciones indígenas mediante la secuenciación de genomas completos."
+    pt: "Uma colaboração internacional que busca mapear as origens e a diversidade genética das populações indígenas por meio do sequenciamento de genomas completos."
+  papers:
+    - title: "The evolutionary history and unique genetic diversity of Indigenous Americans"
+      url: "https://doi.org/10.1038/s41586-026-10406-w"
+      journal: "<em>Nature</em> · 2026"
+
+- status: "current"
+  title:
+    en: "\"DNA do Brasil\" Project"
+    es: "Proyecto \"DNA do Brasil\""
+    pt: "Projeto \"DNA do Brasil\""
+  text:
+    en: "A research initiative using whole-genome sequencing data to characterize genetic diversity in Brazilian populations and its health implications."
+    es: "Una iniciativa de investigación que usa datos de genomas completos para caracterizar la diversidad genética de las poblaciones brasileñas y sus implicaciones para la salud."
+    pt: "Uma iniciativa de pesquisa que usa dados de genomas completos para caracterizar a diversidade genética das populações brasileiras e suas implicações para a saúde."
+  papers:
+    - title: "Prevalence of Pathogenic Genetic Variants Across Heart Failure Etiologies in an Admixed Population"
+      url: "https://doi.org/10.1016/j.jacadv.2026.103123"
+      journal: "<em>JACC: Advances</em> · 2026"
+    - title: "Admixture’s impact on Brazilian population evolution and health"
+      url: "https://doi.org/10.1126/science.adl3564"
+      journal: "<em>Science</em> · 2025"
+    - title: "Carrying APOL1 G1 allele is associated with cardiovascular complications during COVID−19 in an admixed population"
+      url: "https://doi.org/10.1186/s40246-025-00790-1"
+      journal: "<em>Hum. Genomics</em> · 2025"
+
+- status: "past"
+  title:
+    en: "Genomic Origins of European Roma"
+    es: "Orígenes genómicos de los gitanos europeos"
+    pt: "Origens genômicas dos ciganos europeus"
+  text:
+    en: "In collaboration with David Comas, I co-supervised a PhD student investigating the origins, genetic structure, and demography of Iberian and European Romani populations."
+    es: "En colaboración con David Comas, codirigí una tesis doctoral sobre los orígenes, la estructura genética y la demografía de las poblaciones gitanas (romaníes) ibéricas y europeas."
+    pt: "Em colaboração com David Comas, coorientei uma tese de doutorado sobre as origens, a estrutura genética e a demografia das populações ciganas (roma) ibéricas e europeias."
+  papers:
+    - title: "Demographic insights into paternal genetic diversity and regional substructure in the Spanish Roma"
+      url: "https://doi.org/10.1186/s12864-025-12210-8"
+      journal: "<em>BMC Genomics</em> · 2025"
+    - title: "The genetic footprint of the European Roma diaspora: evidence from the Balkans to the Iberian Peninsula"
+      url: "https://doi.org/10.1007/s00439-025-02735-z"
+      journal: "<em>Hum. Genet.</em> · 2025"
+
+- status: "past"
+  title:
+    en: "Origins and Dispersal of the Tupi Peoples"
+    es: "Orígenes y dispersión de los pueblos tupí"
+    pt: "Origens e dispersão dos povos Tupi"
+  text:
+    en: "As part of my PhD with Tábita Hünemeier, I traced the genomic origins of the Brazilian coastal natives, showing that the spread of Tupi-Guarani languages and culture from the Amazon to the Atlantic coast and Southern Brazil was driven by population dispersal rather than cultural diffusion."
+    es: "Como parte de mi doctorado con Tábita Hünemeier, rastreé los orígenes genómicos de los pueblos nativos de la costa brasileña y mostré que la expansión de las lenguas y la cultura tupí-guaraní desde la Amazonia hasta la costa atlántica y el sur de Brasil se debió a la dispersión de poblaciones y no a la difusión cultural."
+    pt: "Como parte do meu doutorado com Tábita Hünemeier, rastreei as origens genômicas dos povos nativos da costa brasileira e mostrei que a expansão das línguas e da cultura Tupi-Guarani da Amazônia até a costa atlântica e o Sul do Brasil se deu pela dispersão de populações, e não pela difusão cultural."
+  papers:
+    - title: "A multidisciplinary overview on the Tupi‐speaking people expansion"
+      url: "https://doi.org/10.1002/ajpa.24876"
+      journal: "<em>AJBA</em> · 2023"
+    - title: "Genomic insight into the origins and dispersal of the Brazilian coastal natives"
+      url: "https://doi.org/10.1073/pnas.1909075117"
+      journal: "<em>PNAS</em> · 2020"
+
+- status: "past"
+  title:
+    en: "Diversity and Evolution of Brazilian Populations"
+    es: "Diversidad y evolución de las poblaciones brasileñas"
+    pt: "Diversidade e evolução das populações brasileiras"
+  text:
+    en: "The project behind my FAPESP-funded PhD with Tábita Hünemeier at the Universidade de São Paulo. I investigated the genetic diversity and population histories of native Brazilians and South Americans, from the initial settlement of the continent to Late Holocene population expansions and the impact of European colonization."
+    es: "El proyecto de mi doctorado, financiado por la FAPESP y realizado con Tábita Hünemeier en la Universidade de São Paulo. Investigué la diversidad genética y la historia de las poblaciones nativas de Brasil y de Sudamérica, desde el poblamiento inicial del continente hasta las expansiones del Holoceno tardío y el impacto de la colonización europea."
+    pt: "O projeto do meu doutorado, financiado pela FAPESP e realizado com Tábita Hünemeier na Universidade de São Paulo. Investiguei a diversidade genética e a história das populações nativas do Brasil e da América do Sul, desde o povoamento inicial do continente até as expansões do Holoceno tardio e o impacto da colonização europeia."
+  papers:
+    - title: "Indigenous people from Amazon show genetic signatures of pathogen-driven selection"
+      url: "https://doi.org/10.1126/sciadv.abo0234"
+      journal: "<em>Science Advances</em> · 2023"
+    - title: "A genomic perspective on South American human history"
+      url: "https://doi.org/10.1590/1678-4685-GMB-2022-0078"
+      journal: "<em>GMB</em> · 2022"
+    - title: "Population Histories and Genomic Diversity of South American Natives"
+      url: "https://doi.org/10.1093/molbev/msab339"
+      journal: "<em>MBE</em> · 2022"
+    - title: "Deep genetic affinity between coastal Pacific and Amazonian natives evidenced by Australasian ancestry"
+      url: "https://doi.org/10.1073/pnas.2025739118"
+      journal: "<em>PNAS</em> · 2021"
+
+- status: "past"
+  title:
+    en: "Abiotic Stress Response in Plants"
+    es: "Respuesta al estrés abiótico en plantas"
+    pt: "Resposta ao estresse abiótico em plantas"
+  text:
+    en: "During my MSc in Genetics and Plant Breeding with Marcio de Castro Silva Filho at the Universidade de São Paulo, I studied the convergent evolution of the chloroplast protease FtsH5 and its putative negative regulator FIP. FIP is a zinc-finger protein in the thylakoid membrane, and we showed that it is involved in <em>Arabidopsis</em> responses to high light, oxidative, salt and osmotic stress."
+    es: "Durante mi maestría en Genética y Mejoramiento de Plantas con Marcio de Castro Silva Filho en la Universidade de São Paulo, estudié la evolución convergente de la proteasa cloroplástica FtsH5 y de su posible regulador negativo, FIP. FIP es una proteína con dedos de zinc de la membrana tilacoidal, y mostramos que participa en las respuestas de <em>Arabidopsis</em> a la luz intensa y a los estreses oxidativo, salino y osmótico."
+    pt: "Durante meu mestrado em Genética e Melhoramento de Plantas com Marcio de Castro Silva Filho na Universidade de São Paulo, estudei a evolução convergente da protease cloroplástica FtsH5 e de seu possível regulador negativo, FIP. A FIP é uma proteína dedo de zinco da membrana dos tilacoides, e mostramos que ela participa das respostas de <em>Arabidopsis</em> à luz intensa e aos estresses oxidativo, salino e osmótico."
+  papers:
+    - title: "The Zinc-Finger Thylakoid-Membrane Protein FIP Is Involved With Abiotic Stress Response in Arabidopsis thaliana"
+      url: "https://doi.org/10.3389/fpls.2018.00504"
+      journal: "<em>Front. Plant Sci.</em> · 2018"
+
+- status: "past"
+  title:
+    en: "Plant Antiviral Immunity against Geminiviruses"
+    es: "Inmunidad antiviral de las plantas contra geminivirus"
+    pt: "Imunidade antiviral de plantas contra geminivírus"
+  text:
+    en: "As an undergraduate with Elizabeth Fontes at the Universidade Federal de Viçosa, I analysed how <em>Arabidopsis</em> immune genes are expressed in response to geminiviruses. This work contributed to the discovery that the immune receptor NIK1 defends plants against begomoviruses by suppressing the host's global protein translation."
+    es: "Durante la licenciatura, con Elizabeth Fontes en la Universidade Federal de Viçosa, analicé cómo se expresan los genes inmunitarios de <em>Arabidopsis</em> en respuesta a los geminivirus. Este trabajo contribuyó al descubrimiento de que el receptor inmunitario NIK1 defiende a las plantas de los begomovirus al suprimir la traducción global de proteínas del hospedador."
+    pt: "Durante a graduação, com Elizabeth Fontes na Universidade Federal de Viçosa, analisei como os genes de imunidade de <em>Arabidopsis</em> se expressam em resposta aos geminivírus. Esse trabalho contribuiu para a descoberta de que o receptor imune NIK1 defende as plantas contra begomovírus ao suprimir a tradução global de proteínas do hospedeiro."
+  papers:
+    - title: "NIK1-mediated translation suppression functions as a plant antiviral immunity mechanism"
+      url: "https://doi.org/10.1038/nature14171"
+      journal: "<em>Nature</em> · 2015"

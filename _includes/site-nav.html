@@ -1,0 +1,19 @@
+{%- comment -%} Menu and language switch, shared by the home page (home=true) and the blog. {%- endcomment -%}
+{%- assign sections = "about,news,research,publications,gallery,cv,teaching,videos,press,blog,contact" | split: "," -%}
+<nav class="nav" id="nav" aria-label="{% if include.home %}{{ t.nav_sections[l] | default: t.nav_sections.en }}{% else %}{{ t.nav_site[l] | default: t.nav_site.en }}{% endif %}">
+      {%- for s in sections %}{% assign key = "nav_" | append: s %}
+      {%- if include.home %}
+      <a href="#{{ s }}">{{ t[key][l] | default: t[key].en }}</a>
+      {%- elsif s == "blog" %}
+      <a href="{{ root }}/blog/" class="active">{{ t[key][l] | default: t[key].en }}</a>
+      {%- else %}
+      <a href="{{ root }}/#{{ s }}">{{ t[key][l] | default: t[key].en }}</a>
+      {%- endif %}
+      {%- endfor %}
+    </nav>
+    <div class="header-tools">
+      {% include lang-switch.html %}
+      <button class="menu-btn" aria-label="{{ t.open_menu[l] | default: t.open_menu.en }}" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>

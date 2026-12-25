@@ -1,0 +1,70 @@
+# News on the home page. Add new items at the top: copy a block, from "- date" to "pt:".
+# Items after the 6th are hidden behind "Show older news".
+# tag is one of: position, paper, cover, award, supervision (more can be added in ui.yml as tag_...).
+# Inside a text, write \" for a double quote.
+# Each text is given in English (en), Spanish (es) and Portuguese (pt).
+# A missing es or pt line shows the English text. Text given once, with no language, is the same in all three.
+
+- date: "2026-12"
+  tag: "position"
+  warm: true
+  text:
+    en: "Started my <strong>“la Caixa” Postdoctoral Junior Leader Fellowship</strong> at the Institut de Biologia Evolutiva (CSIC-UPF), Barcelona."
+    es: "Comencé mi <strong>beca posdoctoral Junior Leader de “la Caixa”</strong> en el Institut de Biologia Evolutiva (CSIC-UPF), Barcelona."
+    pt: "Comecei minha <strong>bolsa de pós-doutorado Junior Leader da “la Caixa”</strong> no Institut de Biologia Evolutiva (CSIC-UPF), Barcelona."
+
+- date: "2026-08"
+  tag: "position"
+  text:
+    en: "Joined the <strong>Section for GeoGenetics, Globe Institute, University of Copenhagen</strong> as a postdoctoral fellow."
+    es: "Me incorporé a la <strong>Sección de GeoGenética del Globe Institute, Universidad de Copenhague</strong>, como investigador posdoctoral."
+    pt: "Ingressei na <strong>Seção de GeoGenética do Globe Institute, Universidade de Copenhague</strong>, como pesquisador de pós-doutorado."
+
+- date: "2026-08"
+  tag: "paper"
+  text:
+    en: "<a href=\"https://doi.org/10.1016/j.jacadv.2026.103123\" target=\"_blank\" rel=\"noopener\">New paper</a> in <em>JACC: Advances</em> on the prevalence of pathogenic genetic variants across heart failure etiologies in an admixed population."
+    es: "<a href=\"https://doi.org/10.1016/j.jacadv.2026.103123\" target=\"_blank\" rel=\"noopener\">Nuevo artículo</a> en <em>JACC: Advances</em> sobre la prevalencia de variantes genéticas patogénicas en distintas etiologías de insuficiencia cardíaca en una población mestiza."
+    pt: "<a href=\"https://doi.org/10.1016/j.jacadv.2026.103123\" target=\"_blank\" rel=\"noopener\">Novo artigo</a> na <em>JACC: Advances</em> sobre a prevalência de variantes genéticas patogênicas em diferentes etiologias de insuficiência cardíaca em uma população miscigenada."
+
+- date: "2026-05"
+  tag: "cover"
+  text:
+    en: "Our <a href=\"https://doi.org/10.1038/s41586-026-10406-w\" target=\"_blank\" rel=\"noopener\">paper on the evolutionary history of Indigenous Americans</a> is the <strong>cover feature of <em>Nature</em></strong> (7 May 2026 issue, vol. 653). <a href=\"#gallery\">See the cover</a>."
+    es: "Nuestro <a href=\"https://doi.org/10.1038/s41586-026-10406-w\" target=\"_blank\" rel=\"noopener\">artículo sobre la historia evolutiva de los indígenas de las Américas</a> es la <strong>portada de <em>Nature</em></strong> (número del 7 de mayo de 2026, vol. 653). <a href=\"#gallery\">Ver la portada</a>."
+    pt: "Nosso <a href=\"https://doi.org/10.1038/s41586-026-10406-w\" target=\"_blank\" rel=\"noopener\">artigo sobre a história evolutiva dos indígenas das Américas</a> é a <strong>capa da <em>Nature</em></strong> (edição de 7 de maio de 2026, vol. 653). <a href=\"#gallery\">Veja a capa</a>."
+
+- date: "2026-04"
+  tag: "paper"
+  text:
+    en: "<a href=\"https://doi.org/10.1038/s41586-026-10406-w\" target=\"_blank\" rel=\"noopener\"><strong>“The evolutionary history and unique genetic diversity of Indigenous Americans”</strong></a> is out in <em>Nature</em>, with a <a href=\"https://www.nature.com/articles/d41586-026-01173-9\" target=\"_blank\" rel=\"noopener\">Research Briefing</a> and wide <a href=\"#press\">media coverage</a>."
+    es: "<a href=\"https://doi.org/10.1038/s41586-026-10406-w\" target=\"_blank\" rel=\"noopener\"><strong>“The evolutionary history and unique genetic diversity of Indigenous Americans”</strong></a> ya está publicado en <em>Nature</em>, con un <a href=\"https://www.nature.com/articles/d41586-026-01173-9\" target=\"_blank\" rel=\"noopener\">resumen de investigación (Research Briefing)</a> y una amplia <a href=\"#press\">cobertura en los medios</a>."
+    pt: "<a href=\"https://doi.org/10.1038/s41586-026-10406-w\" target=\"_blank\" rel=\"noopener\"><strong>“The evolutionary history and unique genetic diversity of Indigenous Americans”</strong></a> já está publicado na <em>Nature</em>, com um <a href=\"https://www.nature.com/articles/d41586-026-01173-9\" target=\"_blank\" rel=\"noopener\">resumo da pesquisa (Research Briefing)</a> e ampla <a href=\"#press\">cobertura na imprensa</a>."
+
+- date: "2026-02"
+  tag: "award"
+  text:
+    en: "Received the <strong>Seal of Excellence</strong> from the Marie Skłodowska-Curie Actions (MSCA Postdoctoral Fellowships 2025) for the proposal “Deep Population History of Admixed Americans”."
+    es: "Recibí el <strong>Sello de Excelencia</strong> de las Acciones Marie Skłodowska-Curie (MSCA Postdoctoral Fellowships 2025) por la propuesta “Deep Population History of Admixed Americans”."
+    pt: "Recebi o <strong>Selo de Excelência</strong> das Ações Marie Skłodowska-Curie (MSCA Postdoctoral Fellowships 2025) pela proposta “Deep Population History of Admixed Americans”."
+
+- date: "2025-07"
+  tag: "supervision"
+  text:
+    en: "Giacomo Francesco Ena, whom I co-supervised, <strong>defended his PhD with cum laude honors</strong> at Universitat Pompeu Fabra."
+    es: "Giacomo Francesco Ena, cuya tesis codirigí, <strong>defendió su doctorado con mención cum laude</strong> en la Universitat Pompeu Fabra."
+    pt: "Giacomo Francesco Ena, cuja tese coorientei, <strong>defendeu o doutorado com menção cum laude</strong> na Universitat Pompeu Fabra."
+
+- date: "2025-07"
+  tag: "award"
+  text:
+    en: "Received the <strong>Young Investigator Attendance Award</strong> for the SMBE 2025 conference."
+    es: "Recibí el <strong>Young Investigator Attendance Award</strong>, un premio para jóvenes investigadores, para asistir al congreso SMBE 2025."
+    pt: "Recebi o <strong>Young Investigator Attendance Award</strong>, um prêmio para jovens pesquisadores, para participar do congresso SMBE 2025."
+
+- date: "2025-05"
+  tag: "paper"
+  text:
+    en: "<a href=\"https://doi.org/10.1126/science.adl3564\" target=\"_blank\" rel=\"noopener\"><strong>“Admixture’s impact on Brazilian population evolution and health”</strong></a> — the “DNA do Brasil” project — is published in <em>Science</em>."
+    es: "<a href=\"https://doi.org/10.1126/science.adl3564\" target=\"_blank\" rel=\"noopener\"><strong>“Admixture’s impact on Brazilian population evolution and health”</strong></a>, del proyecto “DNA do Brasil”, se publica en <em>Science</em>."
+    pt: "<a href=\"https://doi.org/10.1126/science.adl3564\" target=\"_blank\" rel=\"noopener\"><strong>“Admixture’s impact on Brazilian population evolution and health”</strong></a>, do projeto “DNA do Brasil”, é publicado na <em>Science</em>."

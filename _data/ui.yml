@@ -1,0 +1,697 @@
+# Short texts of the site: menu, headings, buttons and messages, in the three languages.
+# A missing es or pt line shows the English text.
+
+nav_about:
+  en: "About"
+  es: "Sobre mí"
+  pt: "Sobre"
+
+nav_news:
+  en: "News"
+  es: "Noticias"
+  pt: "Notícias"
+
+nav_research:
+  en: "Research"
+  es: "Investigación"
+  pt: "Pesquisa"
+
+nav_publications:
+  en: "Publications"
+  es: "Publicaciones"
+  pt: "Publicações"
+
+nav_gallery:
+  en: "Gallery"
+  es: "Galería"
+  pt: "Galeria"
+
+nav_cv:
+  en: "CV"
+
+nav_teaching:
+  en: "Teaching"
+  es: "Docencia"
+  pt: "Ensino"
+
+nav_videos:
+  en: "Videos"
+  es: "Videos"
+  pt: "Vídeos"
+
+nav_press:
+  en: "Press"
+  es: "Prensa"
+  pt: "Imprensa"
+
+nav_blog:
+  en: "Blog"
+
+nav_contact:
+  en: "Contact"
+  es: "Contacto"
+  pt: "Contato"
+
+nav_sections:
+  en: "Page sections"
+  es: "Secciones de la página"
+  pt: "Seções da página"
+
+nav_site:
+  en: "Site"
+  es: "Sitio"
+  pt: "Site"
+
+open_menu:
+  en: "Open menu"
+  es: "Abrir menú"
+  pt: "Abrir menu"
+
+language:
+  en: "Language"
+  es: "Idioma"
+  pt: "Idioma"
+
+home_title:
+  en: "Marcos Araújo Castro e Silva — Population Genomics of Indigenous Americans and Descendant Populations"
+  es: "Marcos Araújo Castro e Silva — Genómica de poblaciones de los indígenas de las Américas y sus descendientes"
+  pt: "Marcos Araújo Castro e Silva — Genômica de populações dos indígenas das Américas e seus descendentes"
+
+home_description:
+  en: "“la Caixa” Junior Leader Fellow in human population genomics at the Institut de Biologia Evolutiva (CSIC-UPF), Barcelona, Spain."
+  es: "Investigador Junior Leader de “la Caixa” en genómica de poblaciones humanas en el Institut de Biologia Evolutiva (CSIC-UPF), Barcelona, España."
+  pt: "Pesquisador Junior Leader da “la Caixa” em genômica de populações humanas no Institut de Biologia Evolutiva (CSIC-UPF), Barcelona, Espanha."
+
+home_og_description:
+  en: "Population genomics of Indigenous Americans and descendant populations."
+  es: "Genómica de poblaciones de los indígenas de las Américas y sus descendientes."
+  pt: "Genômica de populações dos indígenas das Américas e seus descendentes."
+
+portrait_alt:
+  en: "Portrait of Marcos Araújo Castro e Silva"
+  es: "Retrato de Marcos Araújo Castro e Silva"
+  pt: "Retrato de Marcos Araújo Castro e Silva"
+
+hero_field:
+  en: "Human population genomics"
+  es: "Genómica de poblaciones humanas"
+  pt: "Genômica de populações humanas"
+
+hero_tagline:
+  en: "Unravelling the genetic history of Indigenous American and descendant populations"
+  es: "Descifrando la historia genética de las poblaciones indígenas de las Américas y sus descendientes"
+  pt: "Desvendando a história genética das populações indígenas das Américas e de seus descendentes"
+
+hero_position:
+  en: "“la Caixa” Junior Leader Fellow"
+  es: "Investigador Junior Leader de “la Caixa”"
+  pt: "Pesquisador Junior Leader da “la Caixa”"
+
+city:
+  en: "Barcelona, Spain"
+  es: "Barcelona, España"
+  pt: "Barcelona, Espanha"
+
+download_cv:
+  en: "Download CV"
+  es: "Descargar CV (en inglés)"
+  pt: "Baixar CV (em inglês)"
+
+get_in_touch:
+  en: "Get in touch"
+  es: "Contáctame"
+  pt: "Entre em contato"
+
+profiles_label:
+  en: "Profiles and IDs"
+  es: "Perfiles e identificadores"
+  pt: "Perfis e identificadores"
+
+about_label:
+  en: "About"
+  es: "Sobre mí"
+  pt: "Sobre"
+
+about_title:
+  en: "Biography &amp; research interests"
+  es: "Biografía e intereses de investigación"
+  pt: "Biografia e interesses de pesquisa"
+
+glance:
+  en: "At a glance"
+  es: "En cifras"
+  pt: "Em números"
+
+fact_publications:
+  en: "peer-reviewed publications, incl. <em>Nature</em>, <em>Science</em>, <em>PNAS</em>"
+  es: "publicaciones revisadas por pares, incl. <em>Nature</em>, <em>Science</em> y <em>PNAS</em>"
+  pt: "publicações revisadas por pares, incl. <em>Nature</em>, <em>Science</em> e <em>PNAS</em>"
+
+fact_chapters:
+  en: "book chapter"
+  es: "capítulo de libro"
+  pt: "capítulo de livro"
+
+fact_scicomm:
+  en: "science communication articles"
+  es: "artículos de divulgación científica"
+  pt: "artigos de divulgação científica"
+
+fact_awards:
+  en: "awards, honors &amp; distinctions"
+  es: "premios, honores y distinciones"
+  pt: "prêmios, honrarias e distinções"
+
+fact_fellowships:
+  en: "competitive fellowships &amp; scholarships"
+  es: "becas competitivas"
+  pt: "bolsas competitivas"
+
+fact_presentations:
+  en: "presentations in scientific events &amp; conferences"
+  es: "presentaciones en eventos y congresos científicos"
+  pt: "apresentações em eventos e congressos científicos"
+
+fact_citations:
+  en: "citations"
+  es: "citas"
+  pt: "citações"
+
+fact_h:
+  en: "h-index"
+  es: "índice h"
+  pt: "índice h"
+
+fact_i10:
+  en: "i10-index"
+  es: "índice i10"
+  pt: "índice i10"
+
+keywords:
+  en: "Keywords"
+  es: "Palabras clave"
+  pt: "Palavras-chave"
+
+news_label:
+  en: "Latest"
+  es: "Lo último"
+  pt: "Últimas"
+
+news_title:
+  en: "News"
+  es: "Noticias"
+  pt: "Notícias"
+
+news_more:
+  en: "Show older news"
+  es: "Mostrar noticias anteriores"
+  pt: "Mostrar notícias anteriores"
+
+tag_position:
+  en: "Position"
+  es: "Puesto"
+  pt: "Posição"
+
+tag_paper:
+  en: "Paper"
+  es: "Artículo"
+  pt: "Artigo"
+
+tag_cover:
+  en: "Cover"
+  es: "Portada"
+  pt: "Capa"
+
+tag_award:
+  en: "Award"
+  es: "Premio"
+  pt: "Prêmio"
+
+tag_supervision:
+  en: "Supervision"
+  es: "Dirección de tesis"
+  pt: "Orientação"
+
+research_label:
+  en: "Current and past projects"
+  es: "Proyectos actuales y anteriores"
+  pt: "Projetos atuais e anteriores"
+
+research_title:
+  en: "Research projects &amp; lines of investigation"
+  es: "Proyectos y líneas de investigación"
+  pt: "Projetos e linhas de pesquisa"
+
+research_intro:
+  en: "My research spans interconnected themes in human population genomics, anthropological genetics, and archaeogenetics:"
+  es: "Mi investigación abarca temas interconectados de genómica de poblaciones humanas, genética antropológica y arqueogenética:"
+  pt: "Minha pesquisa abrange temas interligados de genômica de populações humanas, genética antropológica e arqueogenética:"
+
+status_current:
+  en: "current"
+  es: "actual"
+  pt: "atual"
+
+status_past:
+  en: "past"
+  es: "anterior"
+  pt: "anterior"
+
+papers:
+  en: "Papers"
+  es: "Artículos"
+  pt: "Artigos"
+
+pub_label:
+  en: "Research output"
+  es: "Producción científica"
+  pt: "Produção científica"
+
+pub_title:
+  en: "Publications"
+  es: "Publicaciones"
+  pt: "Publicações"
+
+pub_filter:
+  en: "Filter publications"
+  es: "Filtrar publicaciones"
+  pt: "Filtrar publicações"
+
+filter_all:
+  en: "All"
+  es: "Todas"
+  pt: "Todas"
+
+filter_first:
+  en: "First / co-first author"
+  es: "Primer / coprimer autor"
+  pt: "Primeiro / coprimeiro autor"
+
+filter_highlighted:
+  en: "★ Highlighted research"
+  es: "★ Investigación destacada"
+  pt: "★ Pesquisas em destaque"
+
+filter_review:
+  en: "Under review &amp; submitted"
+  es: "En revisión y enviados"
+  pt: "Em revisão e submetidos"
+
+filter_chapters:
+  en: "Book chapters"
+  es: "Capítulos de libro"
+  pt: "Capítulos de livro"
+
+filter_scicomm:
+  en: "Science communication"
+  es: "Divulgación científica"
+  pt: "Divulgação científica"
+
+pub_legend:
+  en: "†: Co-first author; (CA): Corresponding author"
+  es: "†: Coprimer autor; (CA): Autor de correspondencia"
+  pt: "†: Coprimeiro autor; (CA): Autor correspondente"
+
+highlighted:
+  en: "Highlighted research"
+  es: "Investigación destacada"
+  pt: "Pesquisa em destaque"
+
+link_code:
+  en: "Code"
+  es: "Código"
+  pt: "Código"
+
+link_data:
+  en: "Data"
+  es: "Datos"
+  pt: "Dados"
+
+link_archive:
+  en: "Web archive"
+  es: "Archivo web"
+  pt: "Arquivo da web"
+
+link_repository:
+  en: "Repository"
+  es: "Repositorio"
+  pt: "Repositório"
+
+submitted_to:
+  en: "Submitted to"
+  es: "Enviado a"
+  pt: "Submetido à"
+
+under_review_in:
+  en: "Under review in"
+  es: "En revisión en"
+  pt: "Em revisão na"
+
+book_in:
+  en: "In"
+  es: "En"
+  pt: "Em"
+
+book_chapter:
+  en: "Chapter"
+  es: "Capítulo"
+  pt: "Capítulo"
+
+gallery_label:
+  en: "Images"
+  es: "Imágenes"
+  pt: "Imagens"
+
+gallery_title:
+  en: "Gallery"
+  es: "Galería"
+  pt: "Galeria"
+
+gallery_intro:
+  en: "Photos from fieldwork, conferences, and highlights of our research."
+  es: "Fotos de trabajo de campo, congresos y momentos destacados de nuestra investigación."
+  pt: "Fotos de trabalho de campo, congressos e destaques da nossa pesquisa."
+
+gallery_notice:
+  en: "This gallery is being updated: more photos are coming soon."
+  es: "Esta galería se está actualizando: pronto habrá más fotos."
+  pt: "Esta galeria está sendo atualizada: em breve haverá mais fotos."
+
+lightbox:
+  en: "Image viewer"
+  es: "Visor de imágenes"
+  pt: "Visualizador de imagens"
+
+close:
+  en: "Close"
+  es: "Cerrar"
+  pt: "Fechar"
+
+previous_image:
+  en: "Previous image"
+  es: "Imagen anterior"
+  pt: "Imagem anterior"
+
+next_image:
+  en: "Next image"
+  es: "Imagen siguiente"
+  pt: "Próxima imagem"
+
+cv_label:
+  en: "Curriculum vitae"
+  es: "Currículum vítae"
+  pt: "Currículo"
+
+cv_title:
+  en: "CV"
+
+full_cv:
+  en: "Full CV (PDF)"
+  es: "CV completo (PDF, en inglés)"
+  pt: "CV completo (PDF, em inglês)"
+
+teaching_label:
+  en: "Education"
+  es: "Educación"
+  pt: "Educação"
+
+teaching_title:
+  en: "Teaching"
+  es: "Docencia"
+  pt: "Ensino"
+
+videos_label:
+  en: "Talks, podcasts &amp; science communication"
+  es: "Charlas, pódcasts y divulgación científica"
+  pt: "Palestras, podcasts e divulgação científica"
+
+videos_title:
+  en: "Videos"
+  es: "Videos"
+  pt: "Vídeos"
+
+videos_intro:
+  en: "Recorded talks, podcast appearances, and videos about my research."
+  es: "Charlas grabadas, participaciones en pódcasts y videos sobre mi investigación."
+  pt: "Palestras gravadas, participações em podcasts e vídeos sobre a minha pesquisa."
+
+play_video:
+  en: "Play video:"
+  es: "Reproducir video:"
+  pt: "Reproduzir vídeo:"
+
+press_label:
+  en: "Media coverage"
+  es: "Cobertura en los medios"
+  pt: "Cobertura na mídia"
+
+press_title:
+  en: "News &amp; Press Coverage"
+  es: "Noticias y cobertura de prensa"
+  pt: "Notícias e cobertura da imprensa"
+
+press_intro:
+  en: "Our research has been featured in international and national media outlets, science magazines, and educational platforms."
+  es: "Nuestra investigación ha aparecido en medios internacionales y nacionales, revistas científicas y plataformas educativas."
+  pt: "Nossa pesquisa foi destaque em veículos internacionais e nacionais, revistas científicas e plataformas educativas."
+
+press_international:
+  en: "International Newspapers, Magazines &amp; Blogs"
+  es: "Periódicos, revistas y blogs internacionales"
+  pt: "Jornais, revistas e blogs internacionais"
+
+press_brazil:
+  en: "National Newspapers, Magazines &amp; Blogs (Brazil)"
+  es: "Periódicos, revistas y blogs de Brasil"
+  pt: "Jornais, revistas e blogs do Brasil"
+
+press_video:
+  en: "Video &amp; Podcast Coverage"
+  es: "Cobertura en videos y pódcasts"
+  pt: "Cobertura em vídeos e podcasts"
+
+press_wikipedia:
+  en: "Wikipedia References"
+  es: "Referencias en Wikipedia"
+  pt: "Referências na Wikipédia"
+
+press_youtube:
+  en: "YouTube Creators"
+  es: "Creadores de YouTube"
+  pt: "Criadores do YouTube"
+
+press_podcasts:
+  en: "Podcasts"
+  es: "Pódcasts"
+  pt: "Podcasts"
+
+lang_english:
+  en: "English"
+  es: "Inglés"
+  pt: "Inglês"
+
+lang_portuguese:
+  en: "Portuguese"
+  es: "Portugués"
+  pt: "Português"
+
+blog_label:
+  en: "Essays &amp; notes"
+  es: "Ensayos y notas"
+  pt: "Ensaios e notas"
+
+blog_title:
+  en: "Blog"
+
+blog_intro:
+  en: "Essays on human population genomics, the genetic history of the Americas, and science."
+  es: "Ensayos sobre genómica de poblaciones humanas, la historia genética de las Américas y la ciencia."
+  pt: "Ensaios sobre genômica de populações humanas, a história genética das Américas e a ciência."
+
+blog_read:
+  en: "Read the essay →"
+  es: "Leer el ensayo →"
+  pt: "Ler o ensaio →"
+
+blog_soon:
+  en: "The first posts are on their way."
+  es: "Los primeros artículos están en camino."
+  pt: "Os primeiros textos estão a caminho."
+
+blog_all:
+  en: "All posts"
+  es: "Todos los artículos"
+  pt: "Todos os textos"
+
+blog_licensed:
+  en: "Posts are licensed under"
+  es: "Los artículos se publican con la licencia"
+  pt: "Os textos são publicados sob a licença"
+
+blog_in_english:
+  en: "in English"
+  es: "en inglés"
+  pt: "em inglês"
+
+subscribe:
+  en: "Subscribe"
+  es: "Suscribirse"
+  pt: "Assinar"
+
+contact_label:
+  en: "Get in touch"
+  es: "Ponte en contacto"
+  pt: "Entre em contato"
+
+contact_title:
+  en: "Contact"
+  es: "Contacto"
+  pt: "Contato"
+
+form_name:
+  en: "Name"
+  es: "Nombre"
+  pt: "Nome"
+
+form_email:
+  en: "Email"
+  es: "Correo electrónico"
+  pt: "E-mail"
+
+form_subject:
+  en: "Subject"
+  es: "Asunto"
+  pt: "Assunto"
+
+form_message:
+  en: "Message"
+  es: "Mensaje"
+  pt: "Mensagem"
+
+form_send:
+  en: "Send message"
+  es: "Enviar mensaje"
+  pt: "Enviar mensagem"
+
+form_sending:
+  en: "Sending…"
+  es: "Enviando…"
+  pt: "Enviando…"
+
+form_sent:
+  en: "Thank you! Your message has been sent."
+  es: "¡Gracias! Tu mensaje se ha enviado."
+  pt: "Obrigado! Sua mensagem foi enviada."
+
+form_error:
+  en: "Sorry, the message could not be sent. Please email me directly at marcosaraujocastro@gmail.com."
+  es: "Lo siento, no se pudo enviar el mensaje. Escríbeme directamente a marcosaraujocastro@gmail.com."
+  pt: "Desculpe, não foi possível enviar a mensagem. Escreva diretamente para marcosaraujocastro@gmail.com."
+
+contact_email:
+  en: "Email"
+  es: "Correo electrónico"
+  pt: "E-mail"
+
+contact_office:
+  en: "Office"
+  es: "Oficina"
+  pt: "Endereço"
+
+contact_social:
+  en: "Social"
+  es: "Redes sociales"
+  pt: "Redes sociais"
+
+contact_profiles:
+  en: "Academic profiles"
+  es: "Perfiles académicos"
+  pt: "Perfis acadêmicos"
+
+back_to_top:
+  en: "Back to top ↑"
+  es: "Volver arriba ↑"
+  pt: "Voltar ao topo ↑"
+
+blog_site_title:
+  en: "Marcos Araújo Castro e Silva — Blog"
+
+blog_page_description:
+  en: "Essays and notes on human population genomics, the genetic history of the Americas, and science."
+  es: "Ensayos y notas sobre genómica de poblaciones humanas, la historia genética de las Américas y la ciencia."
+  pt: "Ensaios e notas sobre genômica de populações humanas, a história genética das Américas e a ciência."
+
+blog_index_subscribe:
+  en: "<a href=\"#subscribe\">Subscribe</a> to get new posts in your feed reader."
+  es: "<a href=\"#subscribe\">Suscríbete</a> para recibir los artículos nuevos en tu lector de feeds."
+  pt: "<a href=\"#subscribe\">Assine</a> para receber os novos textos no seu leitor de feeds."
+
+blog_none:
+  en: "No posts yet."
+  es: "Todavía no hay artículos."
+  pt: "Ainda não há textos."
+
+feed_help:
+  en: "To get new posts as they are published, add this address to a feed reader such as <a href=\"https://feedly.com\">Feedly</a>, <a href=\"https://www.inoreader.com\">Inoreader</a> or <a href=\"https://netnewswire.com\">NetNewsWire</a>:"
+  es: "Para recibir los artículos nuevos cuando se publiquen (en inglés), agrega esta dirección a un lector de feeds como <a href=\"https://feedly.com\">Feedly</a>, <a href=\"https://www.inoreader.com\">Inoreader</a> o <a href=\"https://netnewswire.com\">NetNewsWire</a>:"
+  pt: "Para receber os novos textos assim que forem publicados (em inglês), adicione este endereço a um leitor de feeds como <a href=\"https://feedly.com\">Feedly</a>, <a href=\"https://www.inoreader.com\">Inoreader</a> ou <a href=\"https://netnewswire.com\">NetNewsWire</a>:"
+
+feed_note:
+  en: "This is an RSS/Atom feed: a file for feed readers, so opening it in a browser shows only code."
+  es: "Es un feed RSS/Atom: un archivo para lectores de feeds, así que al abrirlo en un navegador solo se ve código."
+  pt: "É um feed RSS/Atom: um arquivo para leitores de feeds, por isso, ao abri-lo no navegador, só aparece código."
+
+copy:
+  en: "Copy"
+  es: "Copiar"
+  pt: "Copiar"
+
+copied:
+  en: "Copied"
+  es: "Copiado"
+  pt: "Copiado"
+
+all_posts_back:
+  en: "← All posts"
+  es: "← Todos los artículos"
+  pt: "← Todos os textos"
+
+cite:
+  en: "How to cite"
+  es: "Cómo citar"
+  pt: "Como citar"
+
+translation_note:
+  en: "Translated from"
+  es: "Traducido del"
+  pt: "Traduzido do"
+
+translation_original:
+  en: "the original in English"
+  es: "original en inglés"
+  pt: "original em inglês"
+
+license_footer:
+  en: "Blog posts licensed under"
+  es: "Artículos del blog con licencia"
+  pt: "Textos do blog sob a licença"
+
+license_post:
+  en: "This post is licensed under a"
+  es: "Este artículo se publica con la licencia"
+  pt: "Este texto é publicado sob a licença"
+
+license_blog:
+  en: "All posts on this blog are licensed under a"
+  es: "Todos los artículos de este blog se publican con la licencia"
+  pt: "Todos os textos deste blog são publicados sob a licença"
+
+license_name:
+  en: "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+  es: "Creative Commons Atribución 4.0 Internacional (CC BY 4.0)"
+  pt: "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)"
+
+license_scope:
+  en: "The license covers the blog only, not the rest of this website."
+  es: "La licencia cubre solo el blog, no el resto de este sitio web."
+  pt: "A licença cobre apenas o blog, não o restante deste site."

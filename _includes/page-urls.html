@@ -1,0 +1,12 @@
+{%- comment -%}
+Finds the address of the current page in each language: url_en, url_es and url_pt.
+A blog post that has no translation yet gets an empty address for that language.
+{%- endcomment -%}
+{%- assign url_en = page.original | default: page.url -%}
+{%- if l != "en" and page.layout != "post" -%}{%- assign url_en = page.url | remove_first: root -%}{%- endif -%}
+{%- assign url_es = site.data.languages.es.root | append: url_en -%}
+{%- assign url_pt = site.data.languages.pt.root | append: url_en -%}
+{%- if page.layout == "post" -%}
+  {%- assign found = site.translations | where: "url", url_es | first -%}{%- unless found -%}{%- assign url_es = "" -%}{%- endunless -%}
+  {%- assign found = site.translations | where: "url", url_pt | first -%}{%- unless found -%}{%- assign url_pt = "" -%}{%- endunless -%}
+{%- endif -%}
