@@ -1,8 +1,8 @@
 <div class="license-note">
   <p>
     <a href="https://creativecommons.org/licenses/by/4.0/" rel="license"><img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="CC BY 4.0" width="88" height="31"/></a>
-    {% if include.scope == "post" %}This post is{% else %}All posts on this blog are{% endif %} licensed under a
-    <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.
-    The license covers the blog only, not the rest of this website.
+    {% if include.scope == "post" %}{{ t.license_post[l] | default: t.license_post.en }}{% else %}{{ t.license_blog[l] | default: t.license_blog.en }}{% endif %}
+    <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">{{ t.license_name[l] | default: t.license_name.en }}</a>.
+    {{ t.license_scope[l] | default: t.license_scope.en }}
   </p>
 </div>

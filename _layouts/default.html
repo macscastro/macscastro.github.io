@@ -1,5 +1,6 @@
+{%- assign t = site.data.ui -%}{%- assign l = page.lang | default: site.lang -%}{%- assign root = site.data.languages[l].root -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang }}">
+<html lang="{{ site.data.languages[l].code }}">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -9,6 +10,7 @@
   <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)"/>
   <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)"/>
   <link rel="canonical" href="{{ page.url | absolute_url }}"/>
+  {% include alternates.html %}
   <link rel="icon" href="{{ '/photo.jpg' | relative_url }}"/>
   {%- assign share_desc = page.description | default: page.auto_description | default: site.description | strip_html | normalize_whitespace | truncate: 200 %}
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}"/>
@@ -16,7 +18,7 @@
   <meta property="og:description" content="{{ share_desc | escape }}"/>
   <meta property="og:url" content="{{ page.url | absolute_url }}"/>
   <meta property="og:site_name" content="{{ site.title | escape }}"/>
-  <meta property="og:locale" content="en_GB"/>
+  <meta property="og:locale" content="{{ site.data.languages[l].locale }}"/>
   {%- if page.layout == 'post' %}
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}"/>
   <meta property="article:author" content="{{ site.author.name | escape }}"/>
@@ -45,23 +47,8 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">M. A. Castro e Silva<span>, Ph.D.</span></a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
-    </button>
-    <nav class="nav" id="nav" aria-label="Site">
-      <a href="{{ '/#about' | relative_url }}">About</a>
-      <a href="{{ '/#news' | relative_url }}">News</a>
-      <a href="{{ '/#research' | relative_url }}">Research</a>
-      <a href="{{ '/#publications' | relative_url }}">Publications</a>
-      <a href="{{ '/#gallery' | relative_url }}">Gallery</a>
-      <a href="{{ '/#cv' | relative_url }}">CV</a>
-      <a href="{{ '/#teaching' | relative_url }}">Teaching</a>
-      <a href="{{ '/#videos' | relative_url }}">Videos</a>
-      <a href="{{ '/#press' | relative_url }}">Press</a>
-      <a href="{{ '/blog/' | relative_url }}" class="active">Blog</a>
-      <a href="{{ '/#contact' | relative_url }}">Contact</a>
-    </nav>
+    <a class="brand" href="{{ root }}/">M. A. Castro e Silva<span>, Ph.D.</span></a>
+    {% include site-nav.html %}
   </div>
 </header>
 
@@ -71,8 +58,11 @@
 
 <footer>
   <div class="wrap">
-    <span>© {{ site.time | date: "%Y" }} {{ site.author.name }} · Blog posts licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>
-    <a href="{{ '/blog/#subscribe' | relative_url }}">Subscribe</a>
+    <span>© {{ site.time | date: "%Y" }} {{ site.author.name }} · {{ t.license_footer[l] | default: t.license_footer.en }} <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>
+    <a href="{{ root }}/blog/#subscribe">{{ t.subscribe[l] | default: t.subscribe.en }}</a>
+    {%- if l != "en" and page.original == nil %}
+    <p class="translation-note">{{ t.translated_site[l] }}</p>
+    {%- endif %}
   </div>
 </footer>
 

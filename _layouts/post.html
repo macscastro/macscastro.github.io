@@ -1,35 +1,44 @@
 ---
 layout: default
 ---
-{%- assign authors = page.authors | default: site.author.name -%}
-{%- assign cite_url = page.url | absolute_url -%}
-{%- if page.doi -%}{%- assign cite_url = "https://doi.org/" | append: page.doi -%}{%- endif -%}
+{%- assign t = site.data.ui -%}{%- assign l = page.lang | default: site.lang -%}{%- assign root = site.data.languages[l].root -%}
+{%- comment -%} A translation is cited through the original post, and borrows its image and DOI. {%- endcomment -%}
+{%- assign source = page -%}
+{%- if page.original -%}{%- assign source = site.posts | where: "url", page.original | first | default: page -%}{%- endif -%}
+{%- assign image = page.image | default: source.image -%}
+{%- assign authors = page.authors | default: source.authors | default: site.author.name -%}
+{%- assign cite_url = source.url | absolute_url -%}
+{%- if source.doi -%}{%- assign cite_url = "https://doi.org/" | append: source.doi -%}{%- endif -%}
 <article class="post wrap narrow">
-  <p class="back"><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+  <p class="back"><a href="{{ root }}/blog/">{{ t.all_posts_back[l] | default: t.all_posts_back.en }}</a></p>
   <header class="post-head">
-    <div class="section-label">Blog</div>
+    <div class="section-label">{{ t.blog_title[l] | default: t.blog_title.en }}</div>
     <h1>{{ page.title }}</h1>
     <p class="post-meta">
       <span>{{ authors }}</span> ·
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
-      {%- if page.doi %} · <a href="https://doi.org/{{ page.doi }}">doi:{{ page.doi }}</a>{% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time>
+      {%- if source.doi %} · <a href="https://doi.org/{{ source.doi }}">doi:{{ source.doi }}</a>{% endif %}
+      {%- if page.original %} · {{ t.translation_note[l] | default: t.translation_note.en }} <a href="{{ page.original }}" hreflang="en">{{ t.translation_original[l] | default: t.translation_original.en }}</a>{% endif %}
     </p>
   </header>
 
-  {%- if page.image %}
+  {%- if image %}
   <figure class="post-cover">
-    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" width="1600" height="1063"/>
+    <img src="{{ image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" width="1600" height="1063"/>
     {%- if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
   </figure>
   {%- endif %}
 
   <div class="post-content">
     {{ content }}
+    {%- if page.original %}
+    <p><em>{{ t.translated_post[l] }}</em></p>
+    {%- endif %}
   </div>
 
   <aside class="cite">
-    <h2>How to cite</h2>
-    <p>{{ authors }} ({{ page.date | date: "%Y" }}). {{ page.title }}. <em>{{ site.author.name }} — Blog</em>. <a href="{{ cite_url }}">{{ cite_url }}</a></p>
+    <h2>{{ t.cite[l] | default: t.cite.en }}</h2>
+    <p>{{ authors }} ({{ page.date | date: "%Y" }}). {{ source.title }}. <em>{{ site.author.name }} — Blog</em>. <a href="{{ cite_url }}">{{ cite_url }}</a></p>
   </aside>
 
   {% include license.html scope="post" %}

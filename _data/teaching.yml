@@ -1,0 +1,91 @@
+# Teaching section of the home page.
+# Each text is given in English (en), Spanish (es) and Portuguese (pt).
+# A missing es or pt line shows the English text. Text given once, with no language, is the same in all three.
+
+- year: "2025"
+  title:
+    en: "Population genomics of modern humans"
+    es: "Genómica de poblaciones de los humanos modernos"
+    pt: "Genômica de populações de humanos modernos"
+  lines:
+    - en: "Class to master students · Teacher (2 hours)"
+      es: "Clase para estudiantes de máster · Docente (2 horas)"
+      pt: "Aula para estudantes de mestrado · Docente (2 horas)"
+    - en: "Universitat Pompeu Fabra, Barcelona, Spain"
+      es: "Universitat Pompeu Fabra, Barcelona, España"
+      pt: "Universitat Pompeu Fabra, Barcelona, Espanha"
+
+- year: "2025"
+  title:
+    en: "Bioinformatics (20428)"
+    es: "Bioinformática (20428)"
+    pt: "Bioinformática (20428)"
+  lines:
+    - en: "Undergraduate course · Teaching assistant (20 hours)"
+      es: "Curso de grado · Asistente de docencia (20 horas)"
+      pt: "Disciplina de graduação · Assistente de ensino (20 horas)"
+    - en: "Universitat Pompeu Fabra, Barcelona, Spain"
+      es: "Universitat Pompeu Fabra, Barcelona, España"
+      pt: "Universitat Pompeu Fabra, Barcelona, Espanha"
+
+- year: "2025"
+  title:
+    en: "“Brief introduction to population structure and history inference from genetic data”"
+    es: "“Breve introducción a la inferencia de la estructura y la historia de las poblaciones a partir de datos genéticos”"
+    pt: "“Breve introdução à inferência da estrutura e da história das populações a partir de dados genéticos”"
+  lines:
+    - en: "Workshop · Tutor (2 hours)"
+      es: "Taller · Tutor (2 horas)"
+      pt: "Oficina · Tutor (2 horas)"
+    - en: "Universitat Pompeu Fabra, Barcelona, Spain"
+      es: "Universitat Pompeu Fabra, Barcelona, España"
+      pt: "Universitat Pompeu Fabra, Barcelona, Espanha"
+
+- year: "2025"
+  title:
+    en: "Population genomics of modern humans"
+    es: "Genómica de poblaciones de los humanos modernos"
+    pt: "Genômica de populações de humanos modernos"
+  lines:
+    - en: "Class · Teacher (2 hours)"
+      es: "Clase · Docente (2 horas)"
+      pt: "Aula · Docente (2 horas)"
+    - en: "Master in Prehistoric Archeology/UAB, Barcelona, Spain"
+      es: "Máster en Arqueología Prehistórica/UAB, Barcelona, España"
+      pt: "Mestrado em Arqueologia Pré-Histórica/UAB, Barcelona, Espanha"
+
+- year: "2025"
+  title: "“Avances en Genómica y Metagenómica: De la Microbiota Oral a las Poblaciones Nativas Americanas”"
+  lines:
+    - en: "Workshop · Tutor (2 hours)"
+      es: "Taller · Tutor (2 horas)"
+      pt: "Oficina · Tutor (2 horas)"
+    - en: "Universitat Pompeu Fabra, Barcelona, Spain"
+      es: "Universitat Pompeu Fabra, Barcelona, España"
+      pt: "Universitat Pompeu Fabra, Barcelona, Espanha"
+
+- year: "2019"
+  title:
+    en: "“First Native American Studies” Workshop"
+    es: "Taller “First Native American Studies”"
+    pt: "Oficina “First Native American Studies”"
+  lines:
+    - en: "Workshop · Tutor (2 hours)"
+      es: "Taller · Tutor (2 horas)"
+      pt: "Oficina · Tutor (2 horas)"
+    - en: "Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil"
+      es: "Universidade Federal do Rio Grande do Sul, Porto Alegre, Brasil"
+      pt: "Universidade Federal do Rio Grande do Sul, Porto Alegre, Brasil"
+
+- year: "2017"
+  title:
+    en: "Evolutionary Biology (BIO0103)"
+    es: "Biología Evolutiva (BIO0103)"
+    pt: "Biologia Evolutiva (BIO0103)"
+  lines:
+    - en: "Undergraduate course · Teaching Improvement Program (120 hours)"
+      es: "Curso de grado · Programa de perfeccionamiento docente (120 horas)"
+      pt: "Disciplina de graduação · Programa de Aperfeiçoamento de Ensino, PAE (120 horas)"
+    - en: "Universidade de São Paulo, São Paulo, Brazil"
+      es: "Universidade de São Paulo, São Paulo, Brasil"
+      pt: "Universidade de São Paulo, São Paulo, Brasil"

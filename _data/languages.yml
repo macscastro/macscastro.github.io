@@ -1,0 +1,4 @@
+# The languages of the site. root is where each one lives; code is used in <html lang>.
+en: { code: en, name: English, root: "", locale: en_GB, scholar: en }
+es: { code: es, name: Español, root: /es, locale: es_ES, scholar: es }
+pt: { code: pt-BR, name: Português, root: /pt, locale: pt_BR, scholar: pt-BR }

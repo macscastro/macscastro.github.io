@@ -1,0 +1,328 @@
+<!-- Titles, authors and journals are the same in every language. To highlight a paper, copy a
+     <details> block and add its text to _data/highlights.yml under the same DOI. -->
+<section id="publications" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-label">{{ t.pub_label[l] | default: t.pub_label.en }}</div>
+        <h2>{{ t.pub_title[l] | default: t.pub_title.en }}</h2>
+      </div>
+      <div class="pub-toolbar">
+        <div class="filters" role="group" aria-label="{{ t.pub_filter[l] | default: t.pub_filter.en }}">
+          <button class="on" data-filter="all">{{ t.filter_all[l] | default: t.filter_all.en }}</button>
+          <button data-filter="first">{{ t.filter_first[l] | default: t.filter_first.en }}</button>
+          <button data-filter="highlighted">{{ t.filter_highlighted[l] | default: t.filter_highlighted.en }}</button>
+          <button data-filter="review">{{ t.filter_review[l] | default: t.filter_review.en }}</button>
+          <button data-filter="chapters">{{ t.filter_chapters[l] | default: t.filter_chapters.en }}</button>
+          <button data-filter="scicomm">{{ t.filter_scicomm[l] | default: t.filter_scicomm.en }}</button>
+        </div>
+        <div class="legend">{{ t.pub_legend[l] | default: t.pub_legend.en }}</div>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2026</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">Prevalence of Pathogenic Genetic Variants Across Heart Failure Etiologies in an Admixed Population</div>
+            <div class="pub-authors">Ramos Lima I (CA), Lacerda Pires LV, <strong>Castro e Silva MA</strong> ... Krieger JE, Pereira AC</div>
+            <div class="pub-journal"><em>JACC: Advances</em> · 103123</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1016/j.jacadv.2026.103123" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/1-s2.0-S2772963X26005442-main.pdf" target="_blank">PDF</a>
+            </div>
+          </li>
+          <li class="pub-item" data-first>
+            <div class="pub-title">The evolutionary history and unique genetic diversity of Indigenous Americans</div>
+            <div class="pub-authors"><strong>Castro e Silva MA†</strong>, Nunes K†, Ribeiro M† ... Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>Nature</em> · 653, 134–145</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1038/s41586-026-10406-w" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/s41586-026-10406-w.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://www.nature.com/articles/d41586-026-01173-9" target="_blank">Research Briefing</a>
+              <a class="pub-link" href="https://github.com/macscastro/lamask" target="_blank">{{ t.link_code[l] | default: t.link_code.en }}: GitHub</a>
+              <a class="pub-link" href="https://ega-archive.org/datasets/EGAD50000002396" target="_blank">{{ t.link_data[l] | default: t.link_data.en }}: EGAD50000002396</a>
+              <a class="pub-link" href="https://datastudio.google.com/u/0/reporting/0b01681e-7098-49a6-8363-44125b7ac64b?s=qzspjbbo1Jo" target="_blank">IAGDP Browser</a>
+            </div>
+            <details class="pub-highlight">
+              <summary>{{ t.highlighted[l] | default: t.highlighted.en }}</summary>
+              <div class="pub-highlight-body">
+                {% for p in site.data.highlights["10.1038/s41586-026-10406-w"] %}<p>{{ p[l] | default: p.en | default: p }}</p>
+                {% endfor %}
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2025</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">Demographic insights into paternal genetic diversity and regional substructure in the Spanish Roma</div>
+            <div class="pub-authors">Ena GF†, Giménez A, Carballo-Mesa A, <strong>Castro e Silva MA</strong> ... Comas D (CA)</div>
+            <div class="pub-journal"><em>BMC Genomics</em> · 26, 1012</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1186/s12864-025-12210-8" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/s12864-025-12210-8.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://github.com/gfena/Y-STR-tools" target="_blank">{{ t.link_code[l] | default: t.link_code.en }}: GitHub</a>
+            </div>
+          </li>
+          <li class="pub-item">
+            <div class="pub-title">Carrying APOL1 G1 allele is associated with cardiovascular complications during COVID−19 in an admixed population</div>
+            <div class="pub-authors">Cadore NA† ... <strong>Castro e Silva MA</strong> ... Vianna FSL (CA)</div>
+            <div class="pub-journal"><em>Hum. Genomics</em> · 19, 105</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1186/s40246-025-00790-1" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/s40246-025-00790-1.pdf" target="_blank">PDF</a>
+            </div>
+          </li>
+          <li class="pub-item" data-first>
+            <div class="pub-title">Admixture’s impact on Brazilian population evolution and health</div>
+            <div class="pub-authors">Nunes K†, <strong>Castro e Silva MA†</strong>, Ribeiro M†, Lemes RB† ... Pereira AC (CA), Pereira LV (CA), Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>Science</em> · 388, 6748</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1126/science.adl3564" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/science.adl3564.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ega-archive.org/datasets/EGAD50000001012" target="_blank">{{ t.link_data[l] | default: t.link_data.en }}: EGAD50000001012</a>
+              <a class="pub-link" href="https://datastudio.google.com/u/0/reporting/4b3cb1c9-5f26-4278-98d5-9fcb68432ba4/page/p_jsjqk0xugd?s=hRdwUhMcftc" target="_blank">DNABR Browser</a>
+            </div>
+            <details class="pub-highlight">
+              <summary>{{ t.highlighted[l] | default: t.highlighted.en }}</summary>
+              <div class="pub-highlight-body">
+                {% for p in site.data.highlights["10.1126/science.adl3564"] %}<p>{{ p[l] | default: p.en | default: p }}</p>
+                {% endfor %}
+              </div>
+            </details>
+          </li>
+          <li class="pub-item">
+            <div class="pub-title">The genetic footprint of the European Roma diaspora: evidence from the Balkans to the Iberian Peninsula</div>
+            <div class="pub-authors">Ena GF†, Giménez A, Carballo-Mesa A, Lišková P, <strong>Castro e Silva MA</strong>, Comas D (CA)</div>
+            <div class="pub-journal"><em>Hum. Genet.</em> · 144, 463–479</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1007/s00439-025-02735-z" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/s00439-025-02735-z.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://github.com/gfena/AncestryLength" target="_blank">{{ t.link_code[l] | default: t.link_code.en }}: GitHub</a>
+              <a class="pub-link" href="https://ega-archive.org/datasets/EGAD50000001103" target="_blank">{{ t.link_data[l] | default: t.link_data.en }}: EGAD50000001103</a>
+            </div>
+            <details class="pub-highlight">
+              <summary>{{ t.highlighted[l] | default: t.highlighted.en }}</summary>
+              <div class="pub-highlight-body">
+                {% for p in site.data.highlights["10.1007/s00439-025-02735-z"] %}<p>{{ p[l] | default: p.en | default: p }}</p>
+                {% endfor %}
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2023</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">Indigenous people from Amazon show genetic signatures of pathogen-driven selection</div>
+            <div class="pub-authors">Couto-Silva CM†, Nunes K† ... <strong>Castro e Silva MA</strong> ... Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>Science Advances</em> · 9, 10</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1126/sciadv.abo0234" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/sciadv.abo0234.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://zenodo.org/records/7620975#.Y_Don3bMI2x" target="_blank">{{ t.link_code[l] | default: t.link_code.en }}: Zenodo</a>
+            </div>
+          </li>
+          <li class="pub-item" data-first>
+            <div class="pub-title">A multidisciplinary overview on the Tupi‐speaking people expansion</div>
+            <div class="pub-authors"><strong>Castro e Silva MA (CA)</strong>, Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>AJBA</em> · 186(1), e24876</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1002/ajpa.24876" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/American Journal of Biological Anthropology - 2023 - Castro e Silva - A multidisciplinary overview on the Tupi‐speaking.pdf" target="_blank">PDF</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2022</div>
+        <ul class="pub-list">
+          <li class="pub-item" data-first>
+            <div class="pub-title">A genomic perspective on South American human history</div>
+            <div class="pub-authors"><strong>Castro e Silva MA</strong>, Ferraz T, Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>GMB</em> · 45(3 Suppl 1), e20220078</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1590/1678-4685-GMB-2022-0078" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/GMB - A genomic perspective on South American human history.pdf" target="_blank">PDF</a>
+            </div>
+          </li>
+          <li class="pub-item" data-first>
+            <div class="pub-title">Population Histories and Genomic Diversity of South American Natives</div>
+            <div class="pub-authors"><strong>Castro e Silva MA</strong> ... Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>MBE</em> · 39(1), msab339</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1093/molbev/msab339" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/msab339.pdf" target="_blank">PDF</a>
+            </div>
+            <details class="pub-highlight">
+              <summary>{{ t.highlighted[l] | default: t.highlighted.en }}</summary>
+              <div class="pub-highlight-body">
+                {% for p in site.data.highlights["10.1093/molbev/msab339"] %}<p>{{ p[l] | default: p.en | default: p }}</p>
+                {% endfor %}
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2021</div>
+        <ul class="pub-list">
+          <li class="pub-item" data-first>
+            <div class="pub-title">Deep genetic affinity between coastal Pacific and Amazonian natives evidenced by Australasian ancestry</div>
+            <div class="pub-authors"><strong>Castro e Silva MA†</strong>, Ferraz T† ... Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>PNAS</em> · 118(14), e2025739118</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1073/pnas.2025739118" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/castro-e-silva-et-al-2021-deep-genetic-affinity-between-coastal-pacific-and-amazonian-natives-evidenced-by-australasian.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ega-archive.org/studies/EGAS00001005022" target="_blank">{{ t.link_data[l] | default: t.link_data.en }}: EGAS00001005022</a>
+            </div>
+            <details class="pub-highlight">
+              <summary>{{ t.highlighted[l] | default: t.highlighted.en }}</summary>
+              <div class="pub-highlight-body">
+                {% for p in site.data.highlights["10.1073/pnas.2025739118"] %}<p>{{ p[l] | default: p.en | default: p }}</p>
+                {% endfor %}
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2020</div>
+        <ul class="pub-list">
+          <li class="pub-item" data-first>
+            <div class="pub-title">Genomic insight into the origins and dispersal of the Brazilian coastal natives</div>
+            <div class="pub-authors"><strong>Castro e Silva MA</strong> ... Hünemeier T (CA)</div>
+            <div class="pub-journal"><em>PNAS</em> · 117(5), 2372-2377</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1073/pnas.1909075117" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/castro-e-silva-et-al-2020-genomic-insight-into-the-origins-and-dispersal-of-the-brazilian-coastal-natives.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ega-archive.org/studies/EGAS00001004036" target="_blank">{{ t.link_data[l] | default: t.link_data.en }}: EGAS00001004036</a>
+            </div>
+            <details class="pub-highlight">
+              <summary>{{ t.highlighted[l] | default: t.highlighted.en }}</summary>
+              <div class="pub-highlight-body">
+                {% for p in site.data.highlights["10.1073/pnas.1909075117"] %}<p>{{ p[l] | default: p.en | default: p }}</p>
+                {% endfor %}
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2018</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">The Zinc-Finger Thylakoid-Membrane Protein FIP Is Involved With Abiotic Stress Response in Arabidopsis thaliana</div>
+            <div class="pub-authors">Lopes KLL, Rodrigues RAO, <strong>Castro e Silva MA</strong>, Braga WGS, Silva-Filho MC (CA)</div>
+            <div class="pub-journal"><em>Front. Plant Sci.</em> · 9:504</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.3389/fpls.2018.00504" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/fpls-09-00504.pdf" target="_blank">PDF</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year-group">
+        <div class="pub-year-label">2015</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">NIK1-mediated translation suppression functions as a plant antiviral immunity mechanism</div>
+            <div class="pub-authors">Zorzatto C, Machado JPB ... <strong>Castro e Silva MA</strong> ... Fontes EPB (CA)</div>
+            <div class="pub-journal"><em>Nature</em> · 520, 679–682</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1038/nature14171" target="_blank">DOI</a>
+              <a class="pub-link" href="/papers/nature14171.pdf" target="_blank">PDF</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="pub-other">
+        <div class="pub-sub" id="pub-review">
+        <h3 class="pub-subhead">{{ t.filter_review[l] | default: t.filter_review.en }}</h3>
+        <div class="pub-year-group">
+          <div class="pub-year-label">2026</div>
+          <ul class="pub-list">
+            <li class="pub-entry">
+              <div class="pub-title">Clinically relevant drug-target genomic variation in Indigenous and admixed American populations</div>
+              <div class="pub-authors">Sena L, Nunes K, Lemes R ... <strong>Castro e Silva MA</strong> ... Pereira L, Hünemeier T (CA)</div>
+              <div class="pub-journal">{{ t.submitted_to[l] | default: t.submitted_to.en }} <em>Nature Genetics</em></div>
+            </li>
+            <li class="pub-entry">
+              <div class="pub-title">Subsistence-Driven Variation in Salivary Amylase Gene (AMY1) Copy Number Among Indigenous Populations of America</div>
+              <div class="pub-authors">de Oliveira LG, Nunes K, Barbosa R, <strong>Castro e Silva MA</strong> ... Bortolini MC, Hünemeier T (CA)</div>
+              <div class="pub-journal">{{ t.under_review_in[l] | default: t.under_review_in.en }} <em>iScience</em></div>
+            </li>
+            <li class="pub-entry">
+              <div class="pub-title">Two Millennia of Demographic and Adaptive Shifts Revealed by Ancient Genomes from Atlantic Patagonia</div>
+              <div class="pub-authors">Pezo-Valderrama P, De Angelis F, Ribeiro MR, <strong>Castro e Silva MA</strong> ... Parolin ML (CA), Hünemeier T (CA)</div>
+              <div class="pub-journal">{{ t.under_review_in[l] | default: t.under_review_in.en }} <em>Science</em></div>
+            </li>
+            <li class="pub-entry">
+              <div class="pub-title">Uncovering high levels of genomic diversity in the Southern Cone of South America</div>
+              <div class="pub-authors">Arango-Isaza E (CA), Reilly PF, Briskine R, <strong>Castro e Silva MA</strong> ... Shimizu K (CA), Barbieri C (CA)</div>
+              <div class="pub-journal">{{ t.submitted_to[l] | default: t.submitted_to.en }} <em>Nature Communications</em></div>
+            </li>
+          </ul>
+        </div>
+        </div>
+
+        <div class="pub-sub" id="pub-chapters">
+        <h3 class="pub-subhead">{{ t.filter_chapters[l] | default: t.filter_chapters.en }}</h3>
+        <div class="pub-year-group">
+          <div class="pub-year-label">2025</div>
+          <ul class="pub-list">
+            <li class="pub-entry">
+              <div class="pub-title">How did Evolutionary Processes Influence the Genetic Structure of Humans in the Neotropics?</div>
+              <div class="pub-authors">Hünemeier T, Nunes K, <strong>Castro e Silva MA</strong></div>
+              <div class="pub-journal">{{ t.book_in[l] | default: t.book_in.en }}: Bohrer Monteiro Siqueira MV et al. (eds), <em>Population Genetics in the Neotropics</em> · Springer, Cham · {{ t.book_chapter[l] | default: t.book_chapter.en }} 18, 377–417</div>
+              <div class="pub-links">
+                <a class="pub-link" href="https://doi.org/10.1007/978-3-031-83685-5_18" target="_blank">DOI</a>
+                <a class="pub-link" href="/chapters/978-3-031-83685-5_18.pdf" target="_blank">PDF</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        </div>
+
+        <div class="pub-sub" id="pub-scicomm">
+        <h3 class="pub-subhead">{{ t.filter_scicomm[l] | default: t.filter_scicomm.en }}</h3>
+        <div class="pub-year-group">
+          <div class="pub-year-label">2021</div>
+          <ul class="pub-list">
+            <li class="pub-entry">
+              <div class="pub-title">Reading South American history in the native Brazilian genomes</div>
+              <div class="pub-authors"><strong>Castro e Silva MA</strong>, Hünemeier T</div>
+              <div class="pub-journal"><em>The Science Breaker</em> · 07</div>
+              <div class="pub-links">
+                <a class="pub-link" href="https://web.archive.org/web/20250203105040/https://thesciencebreaker.org/breaks/evolution-behaviour/reading-south-american-history-in-the-native-brazilian-genomes" target="_blank">{{ t.link_archive[l] | default: t.link_archive.en }}</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pub-year-group">
+          <div class="pub-year-label">2020</div>
+          <ul class="pub-list">
+            <li class="pub-entry">
+              <div class="pub-title">Lendo a história do Brasil nos genomas brasileiros</div>
+              <div class="pub-authors"><strong>Castro e Silva MA</strong>, Hünemeier T</div>
+              <div class="pub-journal"><em>Blog Darwinianas</em></div>
+              <div class="pub-links">
+                <a class="pub-link" href="https://web.archive.org/web/20250411095039/https://darwinianas.com/2020/09/26/lendo-a-historia-do-brasil-nos-genomas-brasileiros/" target="_blank">{{ t.link_archive[l] | default: t.link_archive.en }}</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>

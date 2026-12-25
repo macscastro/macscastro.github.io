@@ -1,0 +1,4 @@
+{%- comment -%} A date in the language of the page: 14 December 2026, 14 de diciembre de 2026. {%- endcomment -%}
+{%- assign m = include.date | date: "%-m" | minus: 1 -%}
+{%- assign of = " " -%}{%- if l != "en" -%}{%- assign of = " de " -%}{%- endif -%}
+{{ include.date | date: "%-d" }}{{ of }}{{ site.data.months.long[l][m] }}{{ of }}{{ include.date | date: "%Y" -}}

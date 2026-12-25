@@ -1,0 +1,161 @@
+---
+title: "Analiza tu propio archivo de ADN en una laptop, sin subirlo a internet"
+source: blog-texts/es/2026-12-24-analyse-your-own-dna-on-a-laptop.docx
+lang: es
+date: 2026-12-24
+original: /blog/2026/12/24/analyse-your-own-dna-on-a-laptop/
+permalink: /es/blog/2026/12/24/analyse-your-own-dna-on-a-laptop/
+auto_description: "Si te hiciste una prueba de ADN con MyHeritage, 23andMe o AncestryDNA, puedes descargar tus datos en bruto y compararlos con genomas públicos de todo el mundo. No necesitas subirlos a ningún sitio. Hice una herramienta,…"
+image_alt: "Una ventana de terminal con el comando bash run.sh --example y, debajo, las dos copias del cromosoma 22, en su mayoría azules, con un tramo naranja y unos pocos amarillos."
+image_caption: "Las dos copias del cromosoma 22 de una persona pública, pintadas por la herramienta: Europa (azul), África (amarillo) y las Américas indígenas (naranja)."
+---
+<p>Si te hiciste una prueba de ADN con MyHeritage, 23andMe o AncestryDNA, puedes descargar tus datos en bruto y compararlos con genomas públicos de todo el mundo. No necesitas subirlos a ningún sitio. Hice una herramienta, con ayuda de Claude, que lo hace en una laptop común, y usé casi los mismos pasos para <a href="https://macscastro.github.io/es/blog/2026/12/24/sample-and-scientist/">el ensayo sobre mi propio genoma</a>.</p>
+<p>La herramienta completa las variantes que el chip no leyó y luego responde a cuatro preguntas:</p>
+<table>
+<colgroup>
+<col style="width: 37%" />
+<col style="width: 62%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Análisis</th>
+<th style="text-align: left;">Pregunta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">PCA</td>
+<td style="text-align: left;">¿A qué personas muestreadas se parece más mi genoma?</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ancestría local y global</td>
+<td style="text-align: left;">¿A qué grupo se parece cada tramo de mis cromosomas, y cuánto suma todo eso?</td>
+</tr>
+<tr>
+<td style="text-align: left;">qpAdm</td>
+<td style="text-align: left;">¿Qué mezcla de poblaciones podría explicar mi genoma?</td>
+</tr>
+<tr>
+<td style="text-align: left;">ROH</td>
+<td style="text-align: left;">¿Dónde son idénticas mis dos copias a lo largo de un tramo largo?</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Esto no es una prueba médica.</strong> No uses los resultados para tomar decisiones de salud.</p>
+<h2 id="qué-necesitas">Qué necesitas</h2>
+<ul>
+<li><p>Una computadora con Linux, al menos 7 GB de memoria y unos 15 GB de disco libre</p></li>
+<li><p><a href="https://conda-forge.org/download/">Conda</a>, que instala todos los demás programas (el paso 1 explica cómo conseguirlo)</p></li>
+<li><p>Tu archivo de datos en bruto, descomprimido, en la versión 37 del genoma (build 37), que es la que entregan estas tres empresas</p></li>
+<li><p>Una noche. Mi propio archivo tardó 10 horas y media. La herramienta descarga unos 35 GB de datos públicos, un cromosoma a la vez, y va borrando la mayor parte.</p></li>
+</ul>
+<p>Conviene que te sientas a gusto escribiendo comandos en una terminal. No necesitas saber programar.</p>
+<h2 id="paso-1-instálala">Paso 1: instálala</h2>
+<p>Si todavía no tienes conda, instálalo primero. Si <code>conda --version</code> ya muestra un número en tu terminal, salta esta parte. Estos comandos descargan <a href="https://github.com/conda-forge/miniforge">Miniforge</a>, una versión gratuita de conda, y la instalan en tu carpeta personal. Abre una terminal, copia estas líneas en ella y presiona Enter:</p>
+<pre><code>curl -LO &quot;https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-$(uname -m).sh&quot;
+bash Miniforge3-Linux-$(uname -m).sh -b
+~/miniforge3/bin/conda init</code></pre>
+<p>Luego cierra la terminal, abre una nueva y comprueba que <code>conda --version</code> funciona.</p>
+<p>La herramienta está <a href="https://github.com/macscastro/consumer-genome-ancestry">en GitHub</a>. No necesitas una cuenta para descargarla.</p>
+<pre><code>cd ~
+git clone https://github.com/macscastro/consumer-genome-ancestry.git
+cd consumer-genome-ancestry
+ls</code></pre>
+<p>La primera línea va a tu carpeta personal, la segunda descarga la herramienta en una carpeta nueva dentro de ella y la tercera lleva la terminal a esa carpeta. La última muestra lo que hay dentro, y deberías ver <code>run.sh</code> y <code>environment.yml</code> entre los nombres. Si la terminal dice que no encuentra <code>git</code>, ejecuta <code>conda install -y git</code> e inténtalo de nuevo.</p>
+<p>Después, en la misma terminal, instala los programas que usa la herramienta y actívalos:</p>
+<pre><code>conda env create -f environment.yml
+conda activate consumer-genome-ancestry</code></pre>
+<p>Solo se instala una vez. Todos los comandos siguientes deben ejecutarse dentro de la carpeta de la herramienta, así que cada vez que abras una terminal nueva, empieza con estas dos líneas:</p>
+<pre><code>cd ~/consumer-genome-ancestry
+conda activate consumer-genome-ancestry</code></pre>
+<h2 id="paso-2-pruébala-con-una-persona-pública">Paso 2: pruébala con una persona pública</h2>
+<pre><code>bash run.sh --example</code></pre>
+<p>Esto analiza el cromosoma 22 de HG00742, una persona puertorriqueña del Proyecto 1000 Genomas. Descarga unos 0,6 GB y escribe en <code>results_example/</code>. Úsalo para comprobar que todo está instalado. Un solo cromosoma es muy poco para una buena respuesta, así que el informe del PCA muestra una advertencia y qpAdm se omite.</p>
+<h2 id="paso-3-ejecútala-con-tu-archivo">Paso 3: ejecútala con tu archivo</h2>
+<p>Antes cierra el navegador y otros programas pesados, porque la memoria es el cuello de botella.</p>
+<pre><code>bash run.sh path/to/your_file.csv</code></pre>
+<p>Si se detiene, vuelve a ejecutar el mismo comando. Se salta los pasos que ya están hechos. Un corte breve de la conexión no es problema: la herramienta espera e intenta la descarga otra vez.</p>
+<p>Si ves <code>Killed</code> u <code>OutOfMemoryError</code>, tu computadora se quedó sin memoria, no sin disco. Abre <code>config.yaml</code>, reduce <code>beagle_window_cm</code> (el mínimo es 5) y ejecútala de nuevo. Agregar espacio de intercambio (swap) también ayuda. Mi propia laptop tiene 7 GB de memoria, y mi primer intento de este análisis se interrumpió por esta razón. Lo resolví con ventanas más pequeñas y 8 GB adicionales de swap.</p>
+<p>El swap es espacio de disco que la computadora usa como memoria adicional, más lenta. Para agregar 8 GB, copia estas líneas en la terminal. Necesitas 8 GB libres en disco además de los 15 GB de la herramienta, y <code>sudo</code> pide la contraseña de tu computadora, que no se ve mientras la escribes:</p>
+<pre><code>sudo fallocate -l 8G /swapfile_genome
+sudo chmod 600 /swapfile_genome
+sudo mkswap /swapfile_genome
+sudo swapon /swapfile_genome
+free -h</code></pre>
+<p>La última línea muestra tu memoria, y el total de swap debería ser ahora 8 GB mayor. Esto funciona en Ubuntu y en la mayoría de los demás sistemas Linux, pero no en discos con formato btrfs, que Fedora usa por defecto. El swap adicional se desactiva al reiniciar la computadora, y la línea de <code>swapon</code> lo activa de nuevo. Cuando termine el análisis, elimínalo para recuperar el espacio en disco:</p>
+<pre><code>sudo swapoff /swapfile_genome
+sudo rm /swapfile_genome</code></pre>
+<h2 id="paso-4-elige-grupos-que-se-ajusten-a-tu-familia">Paso 4: elige grupos que se ajusten a tu familia</h2>
+<p>Por defecto, la herramienta pinta tus cromosomas con tres grupos: África, Europa y las Américas indígenas. Eso sirve para muchas personas de América Latina. Si la historia de tu familia es distinta, cambia <code>ancestry_groups</code> en <code>config.yaml</code>, borra <code>results/local_ancestry/</code> y ejecútala de nuevo.</p>
+<p>Esto importa más que cualquier otro ajuste. La herramienta no te avisa cuando falta un grupo. Fuerza esa ancestría hacia el grupo más cercano de los que le diste.</p>
+<p>Por ahora, tienes que hacer esta elección por tu cuenta, a partir de lo que sabes de tu familia. En una versión futura, intentaré que la herramienta seleccione automáticamente los grupos de origen según el genoma que esté analizando.</p>
+<h2 id="cómo-leer-tus-resultados">Cómo leer tus resultados</h2>
+<p>Todo está en <code>results/</code>. Lee los informes en este orden.</p>
+<p><strong>1.</strong> <code>imputation_report.md</code><strong>: ¿puedes confiar en lo demás?</strong> La herramienta oculta el 5 % de tus propios SNP e intenta recuperarlos, así que obtienes una precisión medida en ti. Espera buenos resultados para las variantes comunes y malos para las raras. En mi archivo, las llamadas confiables que involucraban la letra menos frecuente acertaron el 94 % de las veces en las variantes comunes y el 58 % en las de frecuencia de 0,5 a 1 %.</p>
+<p><strong>2.</strong> <code>pca/pca_report.md</code><strong>: ¿quién está cerca de ti?</strong> El mapa muestra la similitud con las personas que se muestrearon. No es un porcentaje ni una identidad. En el ejemplo, la persona puertorriqueña cae más cerca de los palestinos, justo por delante de los puertorriqueños. Eso se debe a la ancestría mezclada y a que hay muy pocos SNP, no a un vínculo familiar.</p>
+<p><strong>3.</strong> <code>local_ancestry/local_ancestry_report.md</code><strong>: pintura de cromosomas.</strong> Mira los rangos, no solo la mejor estimación. Las dos filas de cada cromosoma no son la copia de tu madre y la de tu padre. El programa a veces confunde las dos copias. La herramienta repara los lugares donde se intercambian los grupos, pero no puede encontrar todas las confusiones. Así que no uses la longitud de los tramos para calcular cuándo se mezclaron tus antepasados.</p>
+<p><img src="/images/blog/2026-12-24-analyse-your-own-dna-on-a-laptop/media/rId29.png" style="width:5.83333in;height:1.27199in" alt="Las dos copias del cromosoma 22 de una persona puertorriqueña, coloreadas por grupo. La mayor parte de ambas copias es europea, con un tramo indígena largo, unos pocos tramos africanos cortos y algunas partes inciertas." /></p>
+<p><em>Cromosoma 22 de HG00742, la persona pública del paso 2, pintado por la herramienta. Los tramos grises son inciertos. La parte pálida no tiene datos.</em></p>
+<p><strong>4.</strong> <code>qpadm/qpadm_report.md</code><strong>: ¿qué mezclas se ajustan?</strong> Normalmente varios modelos se ajustan igual de bien, y el informe los presenta juntos. Que un modelo se ajuste significa que es posible, no que esté demostrado. Si las proporciones coinciden con la pintura, puedes confiar un poco más en ambas.</p>
+<p><strong>5.</strong> <code>roh/roh_report.md</code><strong>: ¿dónde son idénticas tus dos copias?</strong> Los segmentos largos pueden significar que tus padres son parientes. Piensa si quieres saberlo, y piensa en tus padres, antes de abrir o compartir este informe.</p>
+<h2 id="opcional-el-informe-de-salud">Opcional: el informe de salud</h2>
+<blockquote>
+<p><strong>⚠️ Este informe contiene información muy delicada.</strong> Puede mostrar señales de un riesgo mayor de cáncer, enfermedades del corazón, alzhéimer y otras enfermedades graves, para ti y para tus familiares. No lo necesitas para nada más de este artículo.</p>
+</blockquote>
+<p>La herramienta también puede comparar tus variantes con bases de datos públicas de enfermedades y medicamentos, y escribir un PDF privado. Nunca lo hace por sí sola: tienes que ejecutar un segundo comando. Antes de hacerlo, piensa en cuatro cosas:</p>
+<ul>
+<li><p><strong>No puedes olvidar lo que lees.</strong> Decide primero si quieres saberlo. Los genes con las noticias más graves están en el último capítulo, después de una página que te dice que te detengas.</p></li>
+<li><p><strong>También se trata de tu familia.</strong> Tus padres, hermanos e hijos comparten muchas de estas variantes, y tal vez no quieran saberlo. Nunca lo ejecutes con el archivo de otra persona sin su consentimiento.</p></li>
+<li><p><strong>Puede estar equivocado.</strong> Los chips de consumo a menudo leen mal las variantes raras y no detectan la mayoría de las dañinas. Un hallazgo malo puede ser un error, y una lista vacía no significa un riesgo bajo. Pide a un profesional médico o de asesoramiento genético una prueba clínica antes de actuar, y nunca cambies un medicamento por este informe.</p></li>
+<li><p><strong>Mantenlo en privado.</strong> No lo publiques, no lo envíes por correo electrónico ni lo guardes en una carpeta que se sincronice con la nube.</p></li>
+</ul>
+<p>Si aun así lo quieres, ejecuta esto cuando haya terminado el paso 3:</p>
+<pre><code>conda env create -f environment_annotation.yml
+conda activate consumer-genome-annotation
+bash run_annotation.sh</code></pre>
+<p>Descarga unos 1,5 GB de bases de datos públicas, y nada tuyo se sube a internet. El PDF es <code>results/annotation/PRIVATE_health_report.pdf</code>.</p>
+<h2 id="qué-tan-bien-funciona">¿Qué tan bien funciona?</h2>
+<p>Se probó con personas simuladas, cuya ancestría verdadera se conoce.</p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Prueba</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pintura, 12 personas, solo el cromosoma 22</td>
+<td style="text-align: left;">El 98–99 % de los tramos confiables era correcto</td>
+</tr>
+<tr>
+<td style="text-align: left;">La misma prueba, rangos informados</td>
+<td style="text-align: left;">La proporción verdadera estaba dentro del rango, con un margen de un punto, en 30 de 36 casos</td>
+</tr>
+<tr>
+<td style="text-align: left;">qpAdm, 60 personas, genoma completo</td>
+<td style="text-align: left;">Un modelo se ajustó a 56 de ellas. El mejor tenía los grupos correctos en 45, y los grupos correctos estaban entre los modelos igual de buenos en 55</td>
+</tr>
+<tr>
+<td style="text-align: left;">La misma prueba, tamaño de las proporciones</td>
+<td style="text-align: left;">Todas las proporciones estaban a menos de 2 puntos del valor real en 40 de las 56</td>
+</tr>
+</tbody>
+</table>
+<p>Los errores más grandes de qpAdm, de hasta 34 puntos, se debieron a la confusión entre grupos parecidos. Estas personas simuladas descienden de poblaciones que sí se muestrearon. Con las personas reales a menudo no es así, porque las poblaciones más cercanas a sus antepasados reales pueden faltar en el panel de referencia. La herramienta usa entonces un sustituto, la población más parecida que sí está en el panel, y describe su ancestría a través de ella. Así que espera que funcione peor con tu propio archivo.</p>
+<h2 id="lo-que-no-puede-hacer">Lo que no puede hacer</h2>
+<ul>
+<li><p><strong>No puede ver a personas que nunca se muestrearon.</strong> La referencia no tiene brasileños mestizos y tiene pocos indígenas de las Américas. Si tus antepasados vienen de una población no muestreada, igual obtendrás una “más cercana”.</p></li>
+<li><p><strong>No separa bien a los vecinos cercanos.</strong> Europa y Oriente Medio, por ejemplo, son difíciles de distinguir.</p></li>
+<li><p><strong>No se ha probado con todos los archivos.</strong> Los lectores de 23andMe y AncestryDNA solo se han probado con archivos inventados en esos formatos. He ejecutado la herramienta completa con un solo archivo real, el mío de MyHeritage. Dio los mismos resultados que el análisis independiente en el que se basa mi ensayo.</p></li>
+</ul>
+<h2 id="antes-de-compartir-algo">Antes de compartir algo</h2>
+<p>La carpeta <code>results/</code> contiene tus genotipos, y tu archivo en bruto también. Mantén ambos fuera de repositorios públicos y de carpetas sincronizadas. Tu ADN también dice algo sobre tus padres, hermanos e hijos, que no se hicieron la prueba.</p>
+<h2 id="créditos">Créditos</h2>
+<p>La herramienta se apoya en datos públicos y software libre: el panel 30x del Proyecto 1000 Genomas, el Human Genome Diversity Project, Beagle, FLARE, PLINK, ADMIXTOOLS, bcftools y Snakemake. El README indica los artículos que hay que citar. El código tiene licencia MIT, así que puedes reutilizarlo y modificarlo.</p>
+<p>Claude (Anthropic) ayudó a escribir el código y a redactar este artículo.</p>
+<p>¿Encontraste un error o un archivo que no puede leer? Cuéntamelo en <a href="https://github.com/macscastro/consumer-genome-ancestry/issues">la página de issues</a>. Por favor, nunca adjuntes tu archivo de ADN.</p>

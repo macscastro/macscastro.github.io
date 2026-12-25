@@ -1,5 +1,5 @@
-# Jekyll settings. GitHub Pages builds the site with Jekyll; index.html has no
-# front matter, so Jekyll copies it unchanged. Only the blog uses these settings.
+# Jekyll settings. GitHub Pages builds the site with Jekyll.
+# English pages live at the root, Spanish at /es/ and Portuguese at /pt/.
 title: Marcos Araújo Castro e Silva — Blog
 description: Essays and notes on human population genomics, the genetic history of the Americas, and science.
 url: https://macscastro.github.io
@@ -19,8 +19,16 @@ feed:
 
 permalink: /blog/:year/:month/:day/:title/
 
+# Blog posts in Spanish and Portuguese (_translations/es, _translations/pt), made from
+# the Word files in blog-texts/es and blog-texts/pt. They are not in the feed.
+collections:
+  translations:
+    output: true
+
 defaults:
   - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: translations }
     values: { layout: post }
 
 exclude:

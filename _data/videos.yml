@@ -1,0 +1,26 @@
+# Videos on the home page. youtube is the video ID: the part after "v=" or "youtu.be/" in the link.
+# Each text is given in English (en), Spanish (es) and Portuguese (pt).
+# A missing es or pt line shows the English text. Text given once, with no language, is the same in all three.
+
+- youtube: "up_ASOyql-4"
+  title: "Evolução e diversidade genética em populações indígenas das Américas"
+  venue:
+    en: "Centro de Estudos · Fiocruz Minas, Brazil"
+    es: "Centro de Estudos · Fiocruz Minas, Brasil"
+    pt: "Centro de Estudos · Fiocruz Minas"
+
+- youtube: "NnqIIQKI3Tc"
+  title: "De frente com a ciência"
+  venue: "Podcast · Café com Ciência"
+
+- youtube: "A1PMingCvxI"
+  title: "Why do Amazonian people have some Australasian DNA?"
+  venue: "YouTube · Stefan Milo"
+
+- youtube: "Q1KcyEnFbzA"
+  title: "The Tupinambá: From the Amazon to the Coast"
+  venue: "YouTube · Ancient Americas"
+
+- youtube: "5LbONLegNA0"
+  title: "Povos Originários no Brasil Pré-Colonial"
+  venue: "YouTube · Escriba Flutuante"

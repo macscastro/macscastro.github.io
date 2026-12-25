@@ -1,0 +1,14 @@
+{%- comment -%}
+Inside a loop over the English posts: finds the version to show on this page.
+Sets shown (the translation, or the English post if there is none), image and untranslated.
+{%- endcomment -%}
+{%- assign shown = post -%}{%- assign image = post.image -%}{%- assign untranslated = false -%}
+{%- if l != "en" -%}
+  {%- assign address = root | append: post.url -%}
+  {%- assign translation = site.translations | where: "url", address | first -%}
+  {%- if translation -%}
+    {%- assign shown = translation -%}{%- assign image = translation.image | default: post.image -%}
+  {%- else -%}
+    {%- assign untranslated = true -%}
+  {%- endif -%}
+{%- endif -%}

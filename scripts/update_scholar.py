@@ -1,6 +1,7 @@
-"""Update the Google Scholar metrics (citations, h-index, i10-index) in index.html.
+"""Update the Google Scholar metrics (citations, h-index, i10-index) in _data/scholar.yml,
+which the home page shows in every language.
 
-Reads the public Scholar profile and rewrites the <b data-scholar="..."> elements.
+Reads the public Scholar profile and rewrites the numbers in that file.
 Run by .github/workflows/scholar.yml; can also be run by hand: python3 scripts/update_scholar.py
 """
 import re
@@ -10,7 +11,7 @@ import urllib.request
 from pathlib import Path
 
 PROFILE = "https://scholar.google.com/citations?user=KkHCEkEAAAAJ&hl=en"
-INDEX = Path(__file__).resolve().parent.parent / "index.html"
+DATA = Path(__file__).resolve().parent.parent / "_data" / "scholar.yml"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 def skip(reason):
@@ -42,12 +43,12 @@ for attempt in range(3):
     reason = "stats not found (Google probably served a CAPTCHA)"
 if len(cells) < 6:
     skip(reason)
-metrics = {"citations": cells[0], "h-index": cells[2], "i10-index": cells[4]}
+metrics = {"citations": cells[0], "h_index": cells[2], "i10_index": cells[4]}
 
-page = INDEX.read_text(encoding="utf-8")
+page = DATA.read_text(encoding="utf-8")
 for key, value in metrics.items():
-    page, n = re.subn(rf'(<b data-scholar="{key}">)\d+(</b>)', rf"\g<1>{value}\g<2>", page)
+    page, n = re.subn(rf"^{key}: \d+$", f"{key}: {value}", page, flags=re.M)
     if n == 0:
-        sys.exit(f'No <b data-scholar="{key}"> element found in index.html')
-INDEX.write_text(page, encoding="utf-8")
+        sys.exit(f"No line for {key} found in _data/scholar.yml")
+DATA.write_text(page, encoding="utf-8")
 print("Scholar metrics:", metrics)

@@ -1,0 +1,32 @@
+# Gallery on the home page. Put the photo in images/ and copy one block.
+# image is the large version, thumb the small one shown on the page (they can be the same file).
+# Add "wide: true" for landscape photos.
+# Each text is given in English (en), Spanish (es) and Portuguese (pt).
+# A missing es or pt line shows the English text. Text given once, with no language, is the same in all three.
+
+- image: "/images/cover.png"
+  thumb: "/images/cover-thumb.jpg"
+  alt:
+    en: "Nature cover, 7 May 2026: Heading South — whole-genome sequences map dispersal and diversity of Indigenous Americans"
+    es: "Portada de Nature, 7 de mayo de 2026: “Heading South”, sobre los genomas completos que trazan la dispersión y la diversidad de los indígenas de las Américas"
+    pt: "Capa da Nature, 7 de maio de 2026: “Heading South”, sobre os genomas completos que mapeiam a dispersão e a diversidade dos indígenas das Américas"
+  title:
+    en: "Cover of <em>Nature</em>, 7 May 2026"
+    es: "Portada de <em>Nature</em>, 7 de mayo de 2026"
+    pt: "Capa da <em>Nature</em>, 7 de maio de 2026"
+  caption:
+    en: "“Heading South” — whole-genome sequences map dispersal and diversity of Indigenous Americans."
+    es: "“Heading South” (Rumbo al sur): los genomas completos trazan la dispersión y la diversidad de los indígenas de las Américas."
+    pt: "“Heading South” (Rumo ao sul): genomas completos mapeiam a dispersão e a diversidade dos indígenas das Américas."
+
+- image: "/photo.jpg"
+  thumb: "/photo.jpg"
+  alt:
+    en: "Portrait of Marcos Araújo Castro e Silva"
+    es: "Retrato de Marcos Araújo Castro e Silva"
+    pt: "Retrato de Marcos Araújo Castro e Silva"
+  title: "Marcos Araújo Castro e Silva"
+  caption:
+    en: "“la Caixa” Junior Leader Fellow, IBE (CSIC-UPF), Barcelona."
+    es: "Investigador Junior Leader de “la Caixa”, IBE (CSIC-UPF), Barcelona."
+    pt: "Pesquisador Junior Leader da “la Caixa”, IBE (CSIC-UPF), Barcelona."

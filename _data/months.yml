@@ -1,0 +1,9 @@
+# Month names used in dates
+short:
+  en: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+  es: [ene., feb., mar., abr., mayo, jun., jul., ago., sept., oct., nov., dic.]
+  pt: [jan., fev., mar., abr., maio, jun., jul., ago., set., out., nov., dez.]
+long:
+  en: [January, February, March, April, May, June, July, August, September, October, November, December]
+  es: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+  pt: [janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro, dezembro]
