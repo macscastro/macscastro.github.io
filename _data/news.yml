@@ -1,5 +1,6 @@
 # News on the home page. Add new items at the top: copy a block, from "- date" to "pt:".
-# Items after the 6th are hidden behind "Show older news".
+# Blog posts appear in News by themselves, by date: do not add them here.
+# Items after the 9th (blog posts included) are hidden behind "Show older news".
 # tag is one of: position, paper, cover, award, supervision (more can be added in ui.yml as tag_...).
 # Inside a text, write \" for a double quote.
 # Each text is given in English (en), Spanish (es) and Portuguese (pt).

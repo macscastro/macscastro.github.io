@@ -559,7 +559,7 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
     </div>
   </section>
 
-  <!-- ═══════════ NEWS ═══════════ (items are in _data/news.yml) -->
+  <!-- ═══════════ NEWS ═══════════ (items are in _data/news.yml; blog posts are added by themselves) -->
   <section id="news" class="alt">
     <div class="wrap">
       <div class="section-head reveal">
@@ -567,7 +567,15 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
         <h2>{{ t.news_title[l] | default: t.news_title.en }}</h2>
       </div>
       <ul class="news-list reveal">
+        {%- comment -%} Both lists run from newest to oldest. Before each item come the posts of its month or later. {%- endcomment -%}
+        {%- assign posts_listed = 0 -%}
         {% for n in site.data.news %}
+        {%- for post in site.posts offset: posts_listed -%}
+          {%- assign post_month = post.date | date: "%Y-%m" -%}
+          {%- if post_month < n.date -%}{%- break -%}{%- endif -%}
+          {%- include home/news-post.html -%}
+          {%- assign posts_listed = posts_listed | plus: 1 -%}
+        {%- endfor %}
         {%- assign y = n.date | slice: 0, 4 -%}{%- assign m = n.date | slice: 5, 2 | plus: 0 | minus: 1 -%}{%- assign tag = "tag_" | append: n.tag %}
         <li class="news-item">
           <div class="news-date">{{ site.data.months.short[l][m] }} {{ y }}</div>
@@ -577,6 +585,7 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
           </div>
         </li>
         {% endfor %}
+        {%- for post in site.posts offset: posts_listed -%}{%- include home/news-post.html -%}{%- endfor %}
       </ul>
       <button class="more-btn" id="news-more" hidden>{{ t.news_more[l] | default: t.news_more.en }}</button>
     </div>
@@ -891,8 +900,8 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
     box.appendChild(btn);
   });
 
-  // News: show the 6 most recent, hide the rest behind a button
-  const NEWS_VISIBLE = 6;
+  // News: show the 9 most recent, hide the rest behind a button
+  const NEWS_VISIBLE = 9;
   const newsItems = document.querySelectorAll('.news-item');
   const moreBtn = document.getElementById('news-more');
   if (newsItems.length > NEWS_VISIBLE) {

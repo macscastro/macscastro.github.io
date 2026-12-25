@@ -207,6 +207,14 @@ news_more:
   es: "Mostrar noticias anteriores"
   pt: "Mostrar notícias anteriores"
 
+news_post:
+  en: "New blog post:"
+  es: "Nuevo artículo en el blog:"
+  pt: "Novo texto no blog:"
+
+tag_blog:
+  en: "Blog"
+
 tag_position:
   en: "Position"
   es: "Puesto"

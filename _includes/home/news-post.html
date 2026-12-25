@@ -1,0 +1,10 @@
+{%- comment -%} One blog post in the News list, in the language of the page. {%- endcomment -%}
+{%- include post-in-language.html -%}
+{%- assign y = post.date | date: "%Y" -%}{%- assign m = post.date | date: "%m" | plus: 0 | minus: 1 %}
+        <li class="news-item">
+          <div class="news-date">{{ site.data.months.short[l][m] }} {{ y }}</div>
+          <div class="news-body">
+            <span class="news-tag">{{ t.tag_blog[l] | default: t.tag_blog.en }}</span>
+            <p>{{ t.news_post[l] | default: t.news_post.en }} <a href="{{ shown.url | relative_url }}"{% if untranslated %} hreflang="en" lang="en"{% endif %}>“{{ shown.title }}”</a>{% if untranslated %} ({{ t.blog_in_english[l] | default: t.blog_in_english.en }}){% endif %}.</p>
+          </div>
+        </li>
