@@ -137,3 +137,4 @@ h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 2.8rem); font-weight
 footer { padding: 2rem 0; font-size: 0.8rem; color: var(--ink3); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
 footer a { color: var(--ink3); }
+footer .translation-note { flex-basis: 100%; margin: 0; }

@@ -671,6 +671,17 @@ translation_original:
   es: "original en inglés"
   pt: "original em inglês"
 
+# Shown only on the Spanish and Portuguese pages
+translated_post:
+  en: ""
+  es: "Nota: este texto se escribió originalmente en inglés y fue traducido al español por Claude (Anthropic)."
+  pt: "Nota: este texto foi escrito originalmente em inglês e traduzido para o português pelo Claude (Anthropic)."
+
+translated_site:
+  en: ""
+  es: "Este sitio web se escribió originalmente en inglés y fue traducido al español por Claude (Anthropic)."
+  pt: "Este site foi escrito originalmente em inglês e traduzido para o português pelo Claude (Anthropic)."
+
 license_footer:
   en: "Blog posts licensed under"
   es: "Artículos del blog con licencia"

@@ -441,6 +441,7 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
     footer { padding: 2rem 0; font-size: 0.8rem; color: var(--ink3); }
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
     footer a { color: var(--ink3); }
+    footer .translation-note { flex-basis: 100%; margin: 0; }
 
     /* Reveal-on-scroll */
     .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
@@ -829,6 +830,9 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
   <div class="wrap">
     <span>© <span id="year">2026</span> Marcos Araújo Castro e Silva</span>
     <a href="#top">{{ t.back_to_top[l] | default: t.back_to_top.en }}</a>
+    {%- if l != "en" %}
+    <p class="translation-note">{{ t.translated_site[l] }}</p>
+    {%- endif %}
   </div>
 </footer>
 

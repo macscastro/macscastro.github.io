@@ -60,6 +60,9 @@
   <div class="wrap">
     <span>© {{ site.time | date: "%Y" }} {{ site.author.name }} · {{ t.license_footer[l] | default: t.license_footer.en }} <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>
     <a href="{{ root }}/blog/#subscribe">{{ t.subscribe[l] | default: t.subscribe.en }}</a>
+    {%- if l != "en" and page.original == nil %}
+    <p class="translation-note">{{ t.translated_site[l] }}</p>
+    {%- endif %}
   </div>
 </footer>
 

@@ -31,6 +31,9 @@ layout: default
 
   <div class="post-content">
     {{ content }}
+    {%- if page.original %}
+    <p><em>{{ t.translated_post[l] }}</em></p>
+    {%- endif %}
   </div>
 
   <aside class="cite">
