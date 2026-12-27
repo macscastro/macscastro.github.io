@@ -296,6 +296,8 @@
 
         <div class="pub-sub" id="pub-scicomm">
         <h3 class="pub-subhead">{{ t.filter_scicomm[l] | default: t.filter_scicomm.en }}</h3>
+        <!-- Blog posts appear here by themselves: do not add them by hand. Articles published elsewhere go below. -->
+        {%- include home/scicomm-posts.html %}
         <div class="pub-year-group">
           <div class="pub-year-label">2021</div>
           <ul class="pub-list">

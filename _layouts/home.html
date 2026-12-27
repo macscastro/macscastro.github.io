@@ -543,7 +543,7 @@ use this layout; the texts are in _data/ (ui.yml for headings and buttons). {%- 
             <h3>{{ t.glance[l] | default: t.glance.en }}</h3>
             <div class="fact"><b data-count=".pub-item">14</b><span>{{ t.fact_publications[l] | default: t.fact_publications.en }}</span></div>
             <div class="fact"><b data-count="#pub-chapters .pub-entry">1</b><span>{{ t.fact_chapters[l] | default: t.fact_chapters.en }}</span></div>
-            <div class="fact"><b data-count="#pub-scicomm .pub-entry">2</b><span>{{ t.fact_scicomm[l] | default: t.fact_scicomm.en }}</span></div>
+            <div class="fact"><b data-count="#pub-scicomm .pub-entry">{{ site.posts.size | plus: 2 }}</b><span>{{ t.fact_scicomm[l] | default: t.fact_scicomm.en }}</span></div>
             <div class="fact"><b data-count="#cv-awards .cv-item">10</b><span>{{ t.fact_awards[l] | default: t.fact_awards.en }}</span></div>
             <div class="fact"><b data-count="#cv-fellowships .cv-item:not([data-noncompetitive])">7</b><span>{{ t.fact_fellowships[l] | default: t.fact_fellowships.en }}</span></div>
             <div class="fact"><b data-count="#cv-presentations .cv-item">20</b><span>{{ t.fact_presentations[l] | default: t.fact_presentations.en }}</span></div>

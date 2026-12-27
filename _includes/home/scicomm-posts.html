@@ -1,0 +1,20 @@
+{%- comment -%} The blog posts in the Science communication list, by year, in the language of the page. {%- endcomment -%}
+{%- assign post_years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for year in post_years %}
+        <div class="pub-year-group">
+          <div class="pub-year-label">{{ year.name }}</div>
+          <ul class="pub-list">
+            {%- for post in year.items -%}
+            {%- include post-in-language.html %}
+            <li class="pub-entry">
+              <div class="pub-title"{% if untranslated %} lang="en"{% endif %}>{{ shown.title }}</div>
+              <div class="pub-authors"><strong>Castro e Silva MA</strong></div>
+              <div class="pub-journal"><em>Blog</em> · {% include date.html date=post.date %}{% if untranslated %} · {{ t.blog_in_english[l] | default: t.blog_in_english.en }}{% endif %}</div>
+              <div class="pub-links">
+                <a class="pub-link" href="{{ shown.url | relative_url }}"{% if untranslated %} hreflang="en"{% endif %}>{{ t.blog_read[l] | default: t.blog_read.en }}</a>
+              </div>
+            </li>
+            {%- endfor %}
+          </ul>
+        </div>
+{%- endfor %}
