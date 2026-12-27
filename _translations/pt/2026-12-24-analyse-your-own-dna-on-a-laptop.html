@@ -5,11 +5,11 @@ lang: pt
 date: 2026-12-24
 original: /blog/2026/12/24/analyse-your-own-dna-on-a-laptop/
 permalink: /pt/blog/2026/12/24/analyse-your-own-dna-on-a-laptop/
-auto_description: "Se você fez um teste de DNA com a MyHeritage, a 23andMe ou a AncestryDNA, pode baixar seus dados brutos e compará-los com genomas públicos do mundo todo. Você não precisa enviá-los para lugar nenhum. Criei uma…"
+auto_description: "Se você fez um teste de DNA com a MyHeritage, a Genera, a 23andMe ou a AncestryDNA, pode baixar seus dados brutos e compará-los com genomas públicos do mundo todo. Você não precisa enviá-los para lugar nenhum. Criei uma…"
 image_alt: "Uma janela de terminal com o comando bash run.sh --example e, abaixo, as duas cópias do cromossomo 22, em sua maioria azuis, com um trecho laranja e alguns amarelos."
 image_caption: "As duas cópias do cromossomo 22 de uma pessoa pública, pintadas pela ferramenta: Europa (azul), África (amarelo) e as Américas indígenas (laranja)."
 ---
-<p>Se você fez um teste de DNA com a MyHeritage, a 23andMe ou a AncestryDNA, pode baixar seus dados brutos e compará-los com genomas públicos do mundo todo. Você não precisa enviá-los para lugar nenhum. Criei uma ferramenta, com a ajuda do Claude, que faz isso em um notebook comum, e usei quase as mesmas etapas para <a href="https://macscastro.github.io/pt/blog/2026/12/24/sample-and-scientist/">o ensaio sobre meu próprio genoma</a>.</p>
+<p>Se você fez um teste de DNA com a MyHeritage, a Genera, a 23andMe ou a AncestryDNA, pode baixar seus dados brutos e compará-los com genomas públicos do mundo todo. Você não precisa enviá-los para lugar nenhum. Criei uma ferramenta, com a ajuda do Claude, que faz isso em um notebook comum, e usei quase as mesmas etapas para <a href="https://macscastro.github.io/pt/blog/2026/12/24/sample-and-scientist/">o ensaio sobre meu próprio genoma</a>.</p>
 <p>A ferramenta preenche as variantes que o chip não leu e depois responde a quatro perguntas:</p>
 <table>
 <colgroup>
@@ -46,7 +46,7 @@ image_caption: "As duas cópias do cromossomo 22 de uma pessoa pública, pintada
 <ul>
 <li><p>Um computador com Linux, pelo menos 7 GB de memória e cerca de 15 GB livres em disco</p></li>
 <li><p><a href="https://conda-forge.org/download/">Conda</a>, que instala todos os outros programas (o passo 1 mostra como obtê-lo)</p></li>
-<li><p>Seu arquivo de dados brutos, descompactado, na versão 37 do genoma (build 37), que é a que essas três empresas fornecem</p></li>
+<li><p>Seu arquivo de dados brutos, na versão 37 do genoma (build 37), que é a que essas empresas fornecem. Um arquivo terminado em .gz, como o da Genera, funciona como está, mas um .zip precisa ser descompactado antes. Arquivos antigos com muito menos SNPs, como os primeiros da Genera, com cerca de 65 mil, rodam com um aviso, e os resultados serão mais fracos</p></li>
 <li><p>Uma noite. Meu próprio arquivo levou 10 horas e meia. A ferramenta baixa cerca de 35 GB de dados públicos, um cromossomo por vez, e vai apagando a maior parte.</p></li>
 </ul>
 <p>É bom que você se sinta à vontade digitando comandos em um terminal. Não é preciso saber programar.</p>
@@ -151,7 +151,7 @@ bash run_annotation.sh</code></pre>
 <ul>
 <li><p><strong>Ela não vê pessoas que nunca foram amostradas.</strong> A referência não tem brasileiros miscigenados e tem poucos indígenas das Américas. Se seus antepassados vêm de uma população não amostrada, você ainda assim vai receber uma “mais próxima”.</p></li>
 <li><p><strong>Ela não separa bem vizinhos próximos.</strong> A Europa e o Oriente Médio, por exemplo, são difíceis de distinguir.</p></li>
-<li><p><strong>Ela não foi testada com todos os arquivos.</strong> Os leitores de 23andMe e AncestryDNA só viram arquivos inventados nesses formatos. Rodei a ferramenta inteira com um único arquivo real, o meu, da MyHeritage. Ela deu os mesmos resultados que a análise separada por trás do meu ensaio.</p></li>
+<li><p><strong>Ela não foi testada com todos os arquivos.</strong> Os leitores de 23andMe e AncestryDNA só viram arquivos inventados nesses formatos. Rodei a ferramenta inteira com o meu próprio arquivo, da MyHeritage, e ela deu os mesmos resultados que a análise separada por trás do meu ensaio. Gustavo Medina Tavares a rodou com um arquivo da Genera, e as sugestões dele melhoraram a ferramenta.</p></li>
 </ul>
 <h2 id="antes-de-compartilhar-qualquer-coisa">Antes de compartilhar qualquer coisa</h2>
 <p>A pasta <code>results/</code> contém seus genótipos, e seu arquivo bruto também. Mantenha os dois fora de repositórios públicos e de pastas sincronizadas. Seu DNA também diz algo sobre seus pais, irmãos e filhos, que não fizeram o teste.</p>

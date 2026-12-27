@@ -1,12 +1,12 @@
 ---
 title: "Analyse your own DNA file on a laptop, without uploading it"
 source: blog-texts/2026-12-24-analyse-your-own-dna-on-a-laptop.docx
-auto_description: "If you took a DNA test with MyHeritage, 23andMe or AncestryDNA, you can download your raw data and compare it with public genomes from around the world. You don’t need to upload it anywhere. I built a tool, with help…"
+auto_description: "If you took a DNA test with MyHeritage, Genera, 23andMe or AncestryDNA, you can download your raw data and compare it with public genomes from around the world. You don’t need to upload it anywhere. I built a tool, with…"
 image: "/images/blog/2026-12-24-analyse-your-own-dna-on-a-laptop/cover.jpg"
 image_alt: "A terminal window with the command bash run.sh --example, and below it the two copies of chromosome 22, mostly blue with one orange stretch and a few yellow ones."
 image_caption: "The two copies of chromosome 22 of a public person, painted by the tool: Europe (blue), Africa (yellow) and the Indigenous Americas (orange)."
 ---
-<p>If you took a DNA test with MyHeritage, 23andMe or AncestryDNA, you can download your raw data and compare it with public genomes from around the world. You don’t need to upload it anywhere. I built a tool, with help from Claude, that does it on an ordinary laptop, and I used most of the same steps for <a href="https://macscastro.github.io/blog/2026/12/24/sample-and-scientist/">the essay about my own genome</a>.</p>
+<p>If you took a DNA test with MyHeritage, Genera, 23andMe or AncestryDNA, you can download your raw data and compare it with public genomes from around the world. You don’t need to upload it anywhere. I built a tool, with help from Claude, that does it on an ordinary laptop, and I used most of the same steps for <a href="https://macscastro.github.io/blog/2026/12/24/sample-and-scientist/">the essay about my own genome</a>.</p>
 <p>The tool fills in variants that the chip did not read, and then answers four questions:</p>
 <table>
 <colgroup>
@@ -43,7 +43,7 @@ image_caption: "The two copies of chromosome 22 of a public person, painted by t
 <ul>
 <li><p>A computer with Linux, at least 7 GB of memory and about 15 GB of free disk</p></li>
 <li><p><a href="https://conda-forge.org/download/">Conda</a>, which installs all the other programs (step 1 shows how to get it)</p></li>
-<li><p>Your raw data file, unzipped, on genome build 37, which is what these three companies provide</p></li>
+<li><p>Your raw data file, on genome build 37, which is what these companies provide. A file that ends in .gz, like Genera’s, works as it is, but a .zip has to be unzipped first. Older files with far fewer SNPs, such as Genera’s early ones with about 65,000, will run with a warning, and their results will be weaker</p></li>
 <li><p>A night. My own file took 10 and a half hours. The tool downloads about 35 GB of public data, one chromosome at a time, and deletes most of it as it goes.</p></li>
 </ul>
 <p>You should be comfortable typing commands in a terminal. You don’t need to know how to program.</p>
@@ -148,7 +148,7 @@ bash run_annotation.sh</code></pre>
 <ul>
 <li><p><strong>It can’t see people who were never sampled.</strong> The reference has no admixed Brazilians and few Indigenous Americans. If your ancestors come from an unsampled population, you will still get a “closest” one.</p></li>
 <li><p><strong>It can’t separate close neighbours well.</strong> Europe and the Middle East, for example, are hard to tell apart.</p></li>
-<li><p><strong>It has not been tested on every file.</strong> The 23andMe and AncestryDNA readers have only seen made-up files in those formats. I have run the whole tool on one real file, my own from MyHeritage. It gave the same results as the separate analysis behind my essay.</p></li>
+<li><p><strong>It has not been tested on every file.</strong> The 23andMe and AncestryDNA readers have only seen made-up files in those formats. I have run the whole tool on my own file, from MyHeritage, and it gave the same results as the separate analysis behind my essay. Gustavo Medina Tavares ran it on a file from Genera, and his suggestions made the tool better.</p></li>
 </ul>
 <h2 id="before-you-share-anything">Before you share anything</h2>
 <p>The <code>results/</code> folder contains your genotypes, and so does your raw file. Keep both out of public repositories and synced folders. Your DNA also says something about your parents, siblings and children, who did not take the test.</p>
