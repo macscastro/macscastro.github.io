@@ -1,0 +1,217 @@
+---
+title: "Un mosaico de ascendencias, una mirada más atenta al genoma"
+source: blog-texts/es/2026-12-30-a-mosaic-of-ancestries.docx
+lang: es
+date: 2026-12-30
+original: /blog/2026/12/30/a-mosaic-of-ancestries/
+permalink: /es/blog/2026/12/30/a-mosaic-of-ancestries/
+auto_description: "En mi entrada anterior sobre mi propio genoma, escribí que alrededor del 79% de él parece europeo, el 16% africano y el 4% indígena americano, pero eso no me dice nada sobre qué poblaciones dentro de esos continentes…"
+---
+<p>En <a href="https://macscastro.github.io/es/blog/2026/12/24/sample-and-scientist/">mi entrada anterior</a> <a href="https://macscastro.github.io/es/blog/2026/12/24/sample-and-scientist/">sobre mi propio genoma</a>, escribí que alrededor del 79% de él parece europeo, el 16% africano y el 4% indígena americano, pero eso no me dice nada sobre qué poblaciones dentro de esos continentes estaban más cerca de mis antepasados, ni dónde vivían dentro de esos grandes continentes.</p>
+<p>Brasil se formó por la mezcla de innumerables pueblos indígenas, probablemente con una <a href="https://doi.org/10.1126/science.adl3564">mayor contribución de hablantes de lenguas tupí de la costa atlántica de Brasil</a>. Los colonos europeos vinieron de orígenes distintos, pero sobre todo portugueses desde el principio e italianos a finales del siglo XIX y principios del XX; en ese periodo hubo también migración desde el Oriente Medio (sirios, libaneses y otros) y desde el este de Asia (especialmente japoneses).</p>
+<p>En el caso de los africanos, la mayoría fue esclavizada y embarcada (nótese que el puerto de embarque no refleja necesariamente sus orígenes) en África centro-occidental (Angola y el Congo; bantúes y otros; <a href="https://www.scielo.br/j/csc/a/xS9Qj3ZsRN7ysbD5SJnfNHB/?lang=es">cerca del 79% de quienes fueron llevados al sudeste de Brasil</a>), pero un número menor vino de África occidental, en Nigeria (yoruba y otros), y, por último, después de que los <a href="https://new.scielo.br/j/his/a/WtrB5QBFFVmdKgVhMp5vySF/?lang=en">tratados con Gran Bretaña de 1815 y 1817</a> prohibieran la trata al norte del Ecuador, muchas más personas fueron esclavizadas y embarcadas en África oriental, en regiones como Mozambique.</p>
+<p>La migración dentro de Brasil mezcló aún más estas historias. Mi padre, por ejemplo, como conté en <a href="https://macscastro.github.io/es/blog/2026/12/24/sample-and-scientist/">mi última entrada</a>, salió de Piauí hacia São Paulo y más tarde se mudó a Minas Gerais. Los genomas de los brasileños, y de los latinoamericanos en general, son por eso mosaicos de poblaciones de muchas partes del mundo. En esta entrada intento averiguar qué poblaciones componen mi propio mosaico, y dejar claro dónde termina la respuesta.</p>
+<p>La versión corta es que mi genoma apunta a regiones amplias dentro de Europa y África, pero no a poblaciones ancestrales ni a países concretos, y sobre mi ascendencia indígena dice todavía menos. Esto es probablemente menos un fallo del método que una consecuencia de quién falta en los datos. Usé dos bases públicas (1.598 genomas en total), el <a href="https://doi.org/10.1016/j.cell.2022.08.004">1000 Genomes Project</a> y el <a href="https://doi.org/10.1126/science.aay5012">Human Genome Diversity Project</a>, y ninguna de las dos incluye a los portugueses, por ejemplo. Mi ascendencia portuguesa se atribuye por tanto, probablemente, a otros europeos del suroeste, los franceses y los españoles.</p>
+<p>Heredamos el ADN en bloques largos, llamados haplotipos, y el método que usé aquí lee esos bloques en vez de variantes sueltas. Recorre mis cromosomas y pregunta, para cada bloque, cuál de los 1.598 genomas de referencia lleva la versión más parecida, y después qué mezcla de grupos de referencia reproduce mejor el patrón entero de mi genoma. Eso usa mucha más información que comparar variantes de una en una, y la última sección de esta entrada explica cómo. La Tabla 1 muestra a qué pueblos actuales se parece más, entre 35 grupos de todo el mundo presentes en los datos públicos de referencia. La Figura 1 muestra los grupos que el ajuste conserva y cuánto de mi genoma se infiere como más parecido a cada uno.</p>
+<p>Tabla 1. Mi ascendencia por región continental: la fracción de mi genoma ajustada a cada región, su rango plausible y los grupos de los datos públicos de referencia a los que más se parece cada fracción.</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 8%" />
+<col style="width: 19%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th>Región continental</th>
+<th>Fracción</th>
+<th>Rango plausible</th>
+<th>A qué se parece más</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Europa</td>
+<td>77%</td>
+<td>73–82%</td>
+<td>Suroeste de Europa: Francia y España</td>
+</tr>
+<tr>
+<td>África (al sur del Sáhara)</td>
+<td>16%</td>
+<td>11–20%</td>
+<td>Yoruba y esan (Nigeria), con una parte menor más próxima a hablantes de lenguas bantúes</td>
+</tr>
+<tr>
+<td>Américas indígenas</td>
+<td>4%</td>
+<td>1–7%</td>
+<td>No está claro</td>
+</tr>
+<tr>
+<td>Asia</td>
+<td>2%</td>
+<td>1,5–2,4%</td>
+<td>Probablemente ascendencia indígena americana sin una buena correspondencia (véase más abajo)</td>
+</tr>
+<tr>
+<td>Norte de África y Oriente Medio</td>
+<td>1,6%</td>
+<td>0–3,2%</td>
+<td>Demasiado pequeña para distinguirla de cero; algunas personas españolas de los datos públicos tienen otro tanto (véase más abajo)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image1.png" style="width:6in;height:4.68763in" alt="Mi ascendencia ajustada: una barra apilada con las nueve fuentes y, después, un panel por región, con la fracción de cada fuente, su rango del 95% y el total de la región en el encabezado" />
+<figcaption><p>Figura 1. Los nueve grupos de referencia que juntos reproducen mejor el patrón de mi genoma, como una sola barra y después región por región, con cada panel encabezado por el total de su propia región. Los rangos salen de dejar fuera un cromosoma cada vez, así que muestran cuánto se mueve la respuesta dentro de mi propio genoma, no cuán lejos están los grupos de mis antepasados reales.</p></figcaption>
+</figure>
+<p>La mayor parte de mi ascendencia europea debería ser portuguesa, dada la historia de Brasil, y esperaba que España fuera la correspondencia más cercana, como ocurrió con el método qpAdm. Pero cuando dejé que solo un grupo europeo a la vez explicara mis haplotipos, los franceses se ajustaron mejor que los españoles, y los españoles mejor que todos los demás. No conozco ningún antepasado francés en mi familia, y este resultado no es prueba de ninguno. Sin genomas portugueses, el método tiene que describir la ascendencia portuguesa a través de sus vecinos más cercanos. Y esos vecinos son difíciles de distinguir en una sola persona: cuando hice la misma comparación con 95 españoles de los datos públicos, 11 de ellos parecieron más cercanos a los franceses que a otros españoles. Esos once son los españoles que menos comparten con los vascos, y no comparten más con los franceses que los otros ochenta y cuatro. También llevan algo más de ascendencia norteafricana, y en España esa fracción es <a href="https://doi.org/10.1038/s41467-018-08272-w">más alta en el oeste</a>, sobre todo en Galicia, la región española genética y geográficamente más cercana a Portugal. Todo esto encaja con que la mayor parte de mi ascendencia europea sea portuguesa, que es lo que la historia de Brasil predeciría de todos modos, aunque no pueda demostrarlo sin genomas portugueses. Lo que sí puedo concluir con confianza es que mi ascendencia europea se parece sobre todo a la de las personas actuales del suroeste de Europa, representado aquí por España y Francia, y nada más preciso.</p>
+<p>La parte africana tiene el mismo tipo de hueco. Se parece sobre todo a la de los yoruba y los esan, dos pueblos de la actual Nigeria, y una parte menor se parece más a la de hablantes de lenguas bantúes del este y el sur de África. La mayoría de las personas esclavizadas y llevadas al sudeste de Brasil fueron embarcadas en puertos angoleños como Luanda y Benguela, y en la costa del Congo más al norte, y ninguna población agricultora de Angola o de la cuenca del Congo está representada en estos datos. Los únicos genomas de esa parte de África pertenecen a cazadores-recolectores de la selva tropical, los mbuti y los biaka, que no son los pueblos de los que trata esta historia. Parte de lo que aquí aparece como africano oriental o meridional puede ser consecuencia de esa mala representación de la diversidad de las poblaciones africanas, aunque no se puede excluir una contribución real de grupos de esas regiones. Mi resultado encaja igualmente con lo que han encontrado otros: por ejemplo, <a href="https://doi.org/10.1093/molbev/msaa033">un</a> <a href="https://doi.org/10.1093/molbev/msaa033">estudio de 6.267 personas de 25 poblaciones de África y las Américas</a> halló que los brasileños del sudeste tienen más ascendencia del tipo que sus autores llaman africano centro-occidental, representado aquí por los yoruba y los esan, de lo que predirían los registros de la trata de esclavos (37%, frente al 20% esperado), aunque el tipo meridional y oriental sigue siendo el mayor allí (55%, frente al 76%). En mi genoma, el primer tipo, yoruba y esan, se infiere como el mayor.</p>
+<p>La parte indígena es la que más quería precisar, y sobre la que menos puedo decir. Los datos públicos contienen solo cinco grupos indígenas: los mayas y los pima de México, los karitiana y los surui de Rondônia, en Brasil, y los piapoco del este de Colombia. De esos, cuando dejé que un grupo indígena a la vez explicara mi genoma, los mayas salieron como los más cercanos, seguidos por los piapoco. Sin embargo, no hay razón para creer que mis antepasados indígenas fueran mayas. En mis pruebas, con personas simuladas cuya ascendencia indígena venía de los mayas, los pima o los karitiana, quitar su verdadera fuente de los datos hizo que el método eligiera a los mayas en 26 de los 40 casos, y a los piapoco en los otros 14. Ni los pueblos que vivían en lo que hoy es Minas Gerais y Piauí antes de la llegada de los europeos, ni ninguna población actual cercana, están representados en estos datos, y muchos de ellos, sobre todo en la costa, fueron exterminados por completo, aunque muchos grupos persisten y, tras una larga lucha, han visto reconocidas sus tierras indígenas, como los tupiniquim, cuya diversidad genética <a href="https://doi.org/10.1073/pnas.1909075117">estudié durante mi doctorado</a>; su ascendencia amerindia resultó no corresponder a ninguna otra población indígena brasileña muestreada hasta ahora. El estudio <a href="https://doi.org/10.1126/science.adl3564">DNA do Brasil</a> en el que participé apunta en la misma dirección, con muchos más datos: en 2.723 genomas brasileños, la gran mayoría de los haplotipos indígenas tenía sus antepasados más recientes en un agrupamiento de hablantes de lenguas tupí y caribe de la Amazonía, de modo que la mezcla implicó plausiblemente sobre todo a grupos tupí. Ese estudio lleva también mi advertencia: los pueblos que faltan en la referencia, como los hablantes de lenguas yê, no pueden identificarse en absoluto.</p>
+<p>La pequeña fracción asiática es probablemente parte del mismo problema. Los colombianos de los datos públicos muestran también alrededor del 3%. Cuando la ascendencia indígena no tiene una buena correspondencia en la referencia, una parte de ella parece ir a los asiáticos orientales, que son parientes lejanos de los indígenas americanos.</p>
+<p>Y además hay algo de ascendencia norteafricana inferida. Mi cromosoma Y pertenece a un linaje que es más común allí, así que tenía curiosidad por ver si el resto de mi genoma coincidiría. La estimación es del 1,6%, pero su rango incluye el cero, y los españoles de los datos públicos llegan también al 1,6%. Una sola línea paterna puede atravesar muchas generaciones mientras el resto de la ascendencia que vino con ella se diluye. Así que esto no se puede confirmar ni descartar.</p>
+<p>Las fracciones por continente coinciden con las de <a href="https://macscastro.github.io/es/blog/2026/12/24/sample-and-scientist/">mi ensayo anterior</a>, que venían de otros dos métodos. FLARE asigna cada tramo del genoma a uno de tres grupos continentales de personas de referencia, y yo sumé los tramos. qpAdm modela el genoma como una mezcla de poblaciones, usando estadísticos f, que se construyen a partir de las correlaciones entre las diferencias de frecuencia alélica de las poblaciones. La coincidencia es tranquilizadora (véase la Tabla 2), porque los tres métodos miran el genoma de maneras distintas.</p>
+<p>Tabla 2. El mismo genoma leído por tres métodos: las fracciones continentales que da cada uno, con sus rangos, y los grupos que eligió cada uno.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 14%" />
+<col style="width: 32%" />
+</colgroup>
+<thead>
+<tr>
+<th>Método</th>
+<th>Europa</th>
+<th>África (al sur del Sáhara)</th>
+<th>Américas indígenas</th>
+<th>Grupos de mejor ajuste</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FLARE (ensayo anterior)</td>
+<td>79% (77–82)</td>
+<td>16% (15–18)</td>
+<td>4% (3–5)</td>
+<td>Solo continentes</td>
+</tr>
+<tr>
+<td>qpAdm (ensayo anterior)</td>
+<td>79% (76–81)</td>
+<td>17% (15–19)</td>
+<td>4% (3–6)</td>
+<td>España, Gambia, pima (México)</td>
+</tr>
+<tr>
+<td>Compartición de haplotipos (esta entrada)</td>
+<td>77% (73–82)</td>
+<td>16% (11–20)</td>
+<td>4% (1–7)</td>
+<td>Francia y España, yoruba y esan, ascendencia indígena americana indefinida</td>
+</tr>
+</tbody>
+</table>
+<p>Las fracciones continentales apenas cambian, pero los grupos de mejor ajuste sí. Esta es una razón más para no leer esos grupos como lugares de origen. En qpAdm, muchas otras combinaciones de grupos también se ajustaban a mi genoma, y la de la Tabla 2 es solo la mejor de ellas. La nueva fracción europea es algo menor en parte porque este método también podía elegir grupos norteafricanos, de Oriente Medio y asiáticos, y juntos se llevaron casi el 4%.</p>
+<h2 id="cómo-funciona-el-método-de-compartición-de-haplotipos">Cómo funciona el método de compartición de haplotipos</h2>
+<p>La mayoría de las pruebas de ascendencia compara variantes de una en una, y una variante suelta dice poco, porque casi todas las variantes comunes existen en todo el mundo y solo difieren sus frecuencias. Pero heredamos el ADN en trozos largos, de modo que las variantes vecinas viajan juntas. Esas combinaciones se llaman haplotipos, y llevan mucha más información. Dos personas que comparten un haplotipo largo probablemente lo recibieron del mismo antepasado, y no hace mucho tiempo.</p>
+<p>Un programa llamado <a href="https://doi.org/10.1371/journal.pgen.1002453">ChromoPainter</a> usa esta idea. Recorre cada uno de mis cromosomas y describe cada tramo como una copia del tramo más parecido entre las personas de referencia. Usé 1.598 genomas públicos de los dos proyectos que mencioné antes. Al final tengo una lista de cuánto de mi genoma «copié» de cada grupo. Por supuesto nadie copió nada de esas personas: son parientes actuales, muy lejanos, de las personas de las que realmente desciendo.</p>
+<p>Cada grupo de referencia tiene una lista así, y yo también (Figura 2). Son perfiles de compartición de haplotipos, no proporciones de ascendencia: los grupos de los que más copio son España, el noroeste de Europa, el sur de Asia y Gran Bretaña, en ese orden. Ese orden dice tanto del panel como de mi familia, porque un grupo con más personas ofrece más haplotipos donantes y por eso recoge más copias de todo el mundo: hay 166 surasiáticos y 70 españoles en la referencia, frente a 28 franceses y 23 vascos. Las proporciones de ascendencia tienen que inferirse a partir de esos perfiles, ajustando el mío como una mezcla de los suyos.</p>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image2.png" style="width:5.6113in;height:7.6in" alt="Barras horizontales apiladas en cinco bloques regionales: el perfil de copia de cada uno de los 35 grupos de referencia, mi propio perfil debajo de ellos y, a la derecha, la fracción de mi ascendencia ajustada a cada grupo" />
+<figcaption><p>Figura 2. Cada barra de la izquierda es el perfil de copia de un grupo, todas dibujadas con la misma longitud y divididas por los 35 grupos de los que copia; el mío es la barra de abajo. A la derecha está la fracción de mi ascendencia ajustada a cada grupo, con su rango del 95%; los nueve grupos que usa la mezcla están en rojo. Los grupos están agrupados por región del mundo.</p></figcaption>
+</figure>
+<p>La razón por la que esto no puede leerse como ascendencia es que los grupos vecinos comparten haplotipos entre sí: un español también copia mucho de los franceses y los italianos. Por eso las personas de referencia se pintaron de la misma manera, unas contra otras, para aprender el perfil típico de cada grupo. Un segundo programa, <a href="https://doi.org/10.1038/s41467-018-07748-z">SOURCEFIND</a>, busca entonces la mezcla de perfiles de grupos que mejor reproduce el mío, eligiendo tanto qué grupos entran en la mezcla como en qué proporciones.</p>
+<p>Para mi genoma conserva nueve de los 35 grupos disponibles (Figura 1), y suman las fracciones regionales de la Tabla 1, al principio de esta entrada. La parte africana es la más estable, con los yoruba en el 11,4% en un rango del 8,6 al 14,2%; dentro de Europa el ajuste se reparte entre Francia, España y Toscana con rangos tan amplios que ese reparto significa poco por sí solo.</p>
+<p>Francia está en esa lista a falta de un grupo mejor, ya que no hay genomas portugueses públicos, de modo que la mezcla tiene que construir mi ascendencia europea con los grupos que tiene. Los españoles de estos datos llevan un componente parecido al vasco, del que los ibéricos occidentales tienen poco, lo que deja un genoma ibérico occidental no más cerca de la media española que de la francesa, y el ajuste entrega una parte grande a Francia. Por eso leo la parte europea como suroeste de Europa, como explica la sección anterior, y no como contribuciones de ninguna población concreta.</p>
+<p>Pintar a todos contra todos es un trabajo pesado, y lo hice una vez para que nadie que use la herramienta tenga que hacerlo: la tabla que descarga es el resultado ya terminado. Solo entraron en ella genomas públicos, y mi propio genoma nunca salió de mi portátil, donde pintarlo llevó unos 20 minutos.</p>
+<h2 id="podemos-fiarnos">¿Podemos fiarnos?</h2>
+<p>Antes de mirar mi propio resultado, probé el método con personas cuya respuesta conocía. Dejé a 159 personas públicas fuera de la referencia y pregunté de dónde venían, y la mayor fracción fue al grupo correcto en 151 de ellas. También creé 40 brasileños artificiales mezclando genomas de personas públicas. Sus fracciones europea, africana e indígena se equivocaron en menos de medio punto porcentual de media, y el grupo más cercano fue el correcto en todos los casos.</p>
+<p>Eso suena mejor de lo que es, porque mis «brasileños artificiales» descienden de poblaciones que están en la referencia, y yo no. Así que repetí la prueba después de esconder al grupo español. La ascendencia española no desapareció; el método se la dio a los franceses (48%), los toscanos (16%), los vascos (10%) y otros. Creo que esto es parecido a lo que ocurre con mis antepasados portugueses, y es la razón principal por la que no se pueden leer los resultados como los lugares de origen de tus antepasados, sino solo como los mejores sustitutos actuales entre las poblaciones representadas en la base de datos utilizada.</p>
+<p>La pintura responde además a una duda que tenía sobre los propios grupos. La misma matriz de quién copia de quién puede leerse sin ninguna etiqueta, con <a href="https://doi.org/10.1371/journal.pgen.1002453">fineSTRUCTURE</a>, un método publicado junto con ChromoPainter. Busca la división de la muestra en agrupamientos que mejor explica los patrones de copia: mueve personas de un agrupamiento a otro muchos miles de veces, guarda las disposiciones que los datos sostienen mejor y después une los agrupamientos en un árbol. Nada en los datos ni en el método dice de dónde viene nadie. Así que donde sus agrupamientos coinciden con las etiquetas de las poblaciones, las etiquetas representan grupos genéticamente más homogéneos; donde las cortan, hay estructura genética más fina dentro de esa población. Lo ejecuté dos veces, desde puntos de partida distintos, para ver hasta qué punto puede fiarse uno de una sola ejecución.</p>
+<p>fineSTRUCTURE encontró unos 165 agrupamientos entre las 1.598 personas (Figura 3), 164 en una ejecución y 166 en la otra, y de los pares de personas que una ejecución pone en el mismo agrupamiento, entre el 88 y el 92% están también en el mismo agrupamiento en la otra. La mayoría de los agrupamientos sigue las etiquetas: tres de cada cinco personas están en un agrupamiento formado solo por su propia población, los vascos, los biaka y los rusos salen como exactamente un agrupamiento cada uno, y los mayores agrupamientos yoruba, esan y mende reúnen a 57, 59 y 54 de las 70 personas muestreadas de cada uno, que es la garantía que buscaba, ya que los 35 grupos no son entonces solo personas reunidas por cercanía geográfica, cultura compartida y demás.</p>
+<p>Los agrupamientos muestran también sus límites: España no es un agrupamiento, sino cuatro, con un español más entre los italianos, y la rama más pequeña del árbol que contiene a los setenta españoles contiene 394 personas: todos los europeos de los datos excepto los finlandeses, los rusos y los adigueses, y nadie más. Europa occidental es una sola maraña, y solo los vascos y los sardos salen de ella como grupos propios. Los españoles cuyos genomas el método lee como franceses tampoco son un agrupamiento; siete de los nueve que están entre los setenta españoles del panel de referencia se sitúan en el mayor agrupamiento español, entre sus compatriotas. Lo que saco de esto es que las etiquetas poblacionales en las que me apoyo son en general grupos genéticamente homogéneos, y que el borrón está justo donde mi propio resultado está borroso, dentro de Europa occidental, y por eso mantengo esa parte de las conclusiones a escala de región y no de país.</p>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image3.png" style="width:4.5949in;height:7.6in" alt="El árbol de fineSTRUCTURE con las 1.598 personas de referencia en 38 ramas, dibujado con un paso fijo a la derecha en cada división, cada rama etiquetada con las poblaciones que contiene y cuántas personas de cada una, coloreada por las regiones del mundo, con los grupos a los que se ajusta mi ascendencia en negrita, en filas teñidas." />
+<figcaption><p>Figura 3. El árbol de una de las dos ejecuciones, cortado a un solo nivel en 24 ramas y después subdividido, dentro de cada rama que contiene un grupo de la mezcla, hasta que ese grupo queda solo: 38 ramas en total. Cada rama está etiquetada con las poblaciones que contiene y cuántas personas hay de cada una, de mayor a menor; cuando una rama contiene más de seis poblaciones, las demás se cuentan juntas. Los colores son las cinco regiones del mundo, y el método nunca vio ninguna de estas etiquetas. Una rama no es un agrupamiento: cada una reúne varios de los unos 165 agrupamientos que encontró el método. Los nueve grupos a los que se ajusta mi ascendencia están en negrita, y las ramas que contienen alguno están teñidas; la fracción del este de Asia, del 1,9%, se ajusta a todas las poblaciones del este y el sudeste asiático reunidas como un solo grupo, y las 234 personas quedan en una sola rama. Las longitudes de las ramas no son distancias: un paso a la derecha es una división, en todo el árbol, y cada rama termina donde se cortó por última vez, para que las cercanas a las puntas puedan distinguirse.</p></figcaption>
+</figure>
+<p>Había todavía algo que quería probar. Los agrupamientos de fineSTRUCTURE están definidos por los propios patrones de copia, sin ninguna etiqueta, así que podrían ocupar el lugar de los 35 grupos con nombre: ni siquiera habría que repetir la pintura, ya que esta registra cuánto copia cada persona de cada una de las otras 1.597 personas de referencia, de modo que sumaría esas longitudes por agrupamiento en vez de por grupo con nombre y ajustaría la misma mezcla sobre ellos, para que mi ascendencia quedara descrita por los haplotipos que comparto con agrupamientos genéticamente homogéneos y no con grupos de individuos definidos por sus países de origen, la cercanía geográfica o la cultura compartida. Se apoyaría entonces en grupos definidos por los propios datos genéticos, que es como se usa normalmente fineSTRUCTURE en análisis como este.</p>
+<p>La respuesta apenas se mueve: sobre los 164 agrupamientos mi genoma sale 81% europeo, 14% africano subsahariano, 3,5% indígena americano y 1,6% asiático, el mismo cuadro que con los 35 grupos con nombre y dentro de los mismos rangos (Tabla 3). El desajuste es de 0,037 frente a 0,031, así que describirme a través de los agrupamientos no ajusta mejor mi genoma. Lo que cambia es el interior de Europa, y no para mejor: un agrupamiento de cinco personas españolas se lleva más de la mitad de mi ascendencia, con un rango del 15 al 94%, y un agrupamiento de franceses y de residentes de Utah de ascendencia europea del norte y del oeste se lleva otro cuarto, con un rango del 0 al 95% (Figura 4). La mayor fuente individual es esta vez española y no francesa, lo contrario del resultado anterior, y los rangos son tan amplios que ninguna de las dos respuestas significa mucho por sí sola. Más fuentes, cada una construida con menos personas, no compran precisión aquí.</p>
+<p>Tabla 3. Mi ascendencia ajustada sobre los agrupamientos de fineSTRUCTURE, junto al resultado sobre las 35 poblaciones originales, con el rango plausible de cada una.</p>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 25%" />
+<col style="width: 34%" />
+</colgroup>
+<thead>
+<tr>
+<th>Región</th>
+<th>Agrupamientos (164)</th>
+<th>Poblaciones originales (35)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Europa</td>
+<td>81,1% (75,7–86,6)</td>
+<td>77,3% (73–82)</td>
+</tr>
+<tr>
+<td>África (al sur del Sáhara)</td>
+<td>13,8% (9,0–18,7)</td>
+<td>15,6% (11–20)</td>
+</tr>
+<tr>
+<td>Américas indígenas</td>
+<td>3,5% (0,7–6,3)</td>
+<td>3,6% (1–7)</td>
+</tr>
+<tr>
+<td>Asia</td>
+<td>1,6% (0,3–2,8)</td>
+<td>2,0% (1,5–2,4)</td>
+</tr>
+<tr>
+<td>Norte de África y Oriente Medio</td>
+<td>0,0% (0–2,3)</td>
+<td>1,6% (0–3,2)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image4.png" style="width:6in;height:4.35953in" alt="Mi ascendencia ajustada sobre los agrupamientos de fineSTRUCTURE: una barra apilada con los nueve agrupamientos por encima del 0,4% y, después, un panel por región, con la fracción de cada agrupamiento, su rango del 95% y el total de la región en el encabezado." />
+<figcaption><p>Figura 4. El mismo ajuste sobre los agrupamientos de fineSTRUCTURE en vez de los 35 grupos con nombre. La barra de arriba reúne los nueve agrupamientos que se llevan más del 0,4%; debajo, un panel por región, con la fracción de cada agrupamiento, su rango del 95% y el total de la región en el encabezado. Los agrupamientos no tienen nombre propio, así que cada uno está etiquetado por las poblaciones de sus personas, con cuántas personas contiene entre corchetes. Se han dejado fuera cuatro agrupamientos del este de Asia del 0,2 al 0,3% cada uno. «Utah» es la etiqueta de uno de los paneles de referencia, no una población: el conjunto CEU del 1000 Genomes, residentes de Utah de ascendencia europea del norte y del oeste, recogidos como familias por el proyecto CEPH.</p></figcaption>
+</figure>
+<p>Es habitual ver informes de ascendencia con porcentajes precisos para países concretos. Después de este ejercicio, quizá los leas con mucha más desconfianza. Un modelo es solo tan bueno como los datos que recibió, y solo puede responder con esos datos.</p>
+<h2 id="pruébalo-con-tu-propio-archivo">Pruébalo con tu propio archivo</h2>
+<p>Añadí este análisis a <a href="https://macscastro.github.io/es/blog/2026/12/24/analyse-your-own-dna-on-a-laptop/">la herramienta de mi entrada anterior</a>, como un comando aparte y opcional. La parte pesada ya está hecha: la herramienta viene con el perfil medio de cada grupo, y no contiene el genotipo de nadie. Solo te pintas a ti mismo, y no se envía nada a ninguna parte.</p>
+<p>Todo se ejecuta en un terminal, y cada paso de abajo es un bloque que puedes copiar y pegar tal cual.</p>
+<p>Si ya tienes la herramienta de mi entrada anterior, actualiza tu copia:</p>
+<pre><code>cd ~/consumer-genome-ancestry
+git pull</code></pre>
+<p>Si aún no la tienes, instálala y ejecuta primero el análisis principal. Esa es la parte larga, y mi entrada anterior la explica:</p>
+<pre><code>cd ~
+git clone https://github.com/macscastro/consumer-genome-ancestry.git
+cd consumer-genome-ancestry
+conda env create -f environment.yml
+conda activate consumer-genome-ancestry
+bash run.sh path/to/your_file.csv</code></pre>
+<p>Después, con la carpeta <code>results/</code> de esa ejecución en su sitio, instala los programas que necesita este nuevo comando y arráncalo. La primera línea crea un entorno conda propio, para que el del análisis principal quede como está:</p>
+<pre><code>cd ~/consumer-genome-ancestry
+conda env create -f environment_haplotypes.yml
+conda activate consumer-genome-haplotypes
+bash run_haplotypes.sh</code></pre>
+<p>No necesita más memoria que el análisis principal: en mi portátil la pintura nunca pasó de 1,7 GB, en el cromosoma más grande. Déjalo toda la noche, porque tarda varias horas. Una ejecución completa en mi propio portátil, que tiene 7 GB de memoria, tardó unas cinco horas para los 22 cromosomas. Si se para, ejecuta la última línea otra vez y continúa donde estaba.</p>
+<p>El resultado es <code>results/haplotypes/haplotype_report.md</code>. Lee primero las fracciones por región, porque son la parte más fiable, y después mira el grupo más cercano en cada región. El desajuste que aparece ahí mide cuánto de tu perfil de copia queda sin explicar cuando solo ese grupo puede representar a su región, como una razón respecto al mejor grupo de la región. En la tabla de grupos más cercanos, al mejor grupo de cada región se le da un desajuste de 1, así que otro grupo cercano a 1 explica tu genoma casi igual de bien. La última tabla, con todos los grupos, es la menos estable, así que no construyas una historia familiar sobre una de sus filas.</p>
+<p>Qué archivos funcionan depende del chip del que vengan. La referencia se pintó con las 554.760 variantes de mi propio archivo de MyHeritage, que viene del chip GSA de Illumina, y los archivos de ese chip las llevan casi todas: MyHeritage, Genera y 23andMe v5. Los chips más antiguos llevan muchas menos, un archivo de 23andMe v4 el 24% y un archivo de AncestryDNA v2 el 33%, porque son chips de la era OmniExpress. Por eso la referencia se pintó de nuevo a la densidad de cada uno de esos dos chips, y <code>run_haplotypes.sh</code> averigua cuál de las tablas pintadas encaja con tu archivo e indica la que usa antes de empezar. No hay nada que elegir.</p>
+<p>Esto importó más de lo que esperaba. Un chip escaso no es simplemente más ruidoso, porque el análisis principal rellena lo que el chip no leyó, y lo rellena a partir de las mismas personas públicas que son las donantes de la pintura. Cuando reduje 40 genomas públicos a esos dos conjuntos de marcadores, los rellené de nuevo y los pinté contra la referencia densa, sus fracciones regionales se movieron 3 puntos de media y hasta 11 puntos en una persona, los genomas europeos ganaron hasta un 7,5% de ascendencia asiática que no existe, y el grupo europeo más cercano cambió para la mayoría de los españoles. Pintar el mismo genoma escaso contra una referencia pintada a la misma densidad conserva la respuesta: en una prueba en la que 664 de las personas de referencia se pintaron de nuevo solo con las variantes de cada chip, el grupo más cercano en cada región siguió siendo el mismo para 270 de 275 europeos y para todos los africanos e indígenas americanos, y las fracciones se movieron 0,3 puntos en vez de 3,1. Lo que estropea el resultado no es el chip escaso en sí, sino rellenar sus huecos contra una referencia más densa.</p>
+<p>Si tu archivo no encaja con ninguna de las tablas, el comando se detiene en vez de darte una estimación poco fiable. Puedes ver qué cubre cada tabla en tu propio archivo, y ejecutarlo de todos modos si quieres el resultado con esa advertencia:</p>
+<pre><code>cat results/haplotypes/tables.txt
+bash run_haplotypes.sh --sparse</code></pre>
+<p>La primera línea imprime una fila por tabla pintada, con cuántas de sus variantes lleva tu archivo. La segunda ejecuta el análisis aunque no encaje ninguna tabla, y el informe empieza entonces con una línea que dice qué poco de la referencia cubre tu chip y que todo lo de abajo es solo una guía aproximada.</p>
+<p>Solo lo he probado con mi propio archivo y con genomas públicos, así que, si lo pruebas con un archivo de otra empresa, por favor <a href="https://github.com/macscastro/consumer-genome-ancestry/issues">cuéntamelo</a> , dime si fue aceptado, pero nunca adjuntes tu archivo de ADN.</p>
+<p>ChromoPainter y SOURCEFIND son gratuitos para uso no comercial. La herramienta los descarga de sus autores.</p>
+<p><em>Nota: este es un proyecto personal, y nada de lo que hay aquí es consejo médico. Claude (Anthropic) ayudó a escribir el código, ejecutar las pruebas y redactar este texto a partir de mis resultados.</em></p>

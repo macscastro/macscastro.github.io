@@ -111,6 +111,19 @@ sudo rm /swapfile_genome</code></pre>
 conda activate consumer-genome-annotation
 bash run_annotation.sh</code></pre>
 <p>It downloads about 1.5 GB of public databases, and nothing of yours is uploaded. The PDF is <code>results/annotation/PRIVATE_health_report.pdf</code>.</p>
+<h2 id="optional-compare-your-haplotypes-with-present-day-groups">Optional: compare your haplotypes with present-day groups</h2>
+<p>The tool can also read your genome in long blocks instead of single variants, and ask which present-day groups share those blocks with you. This is a separate, optional command. It uses the results of step 3, it writes its own report, and nothing of yours is uploaded. The heavy part, painting 1,598 public genomes against each other, was done once, and the tool carries only the finished averages of each group, with nobody's genotypes in them. What those results mean, and where they stop, is the subject of <a href="https://macscastro.github.io/blog/2026/12/30/a-mosaic-of-ancestries/">my post on this method</a>.</p>
+<p>Run it after step 3 has finished:</p>
+<pre><code>conda env create -f environment_haplotypes.yml
+conda activate consumer-genome-haplotypes
+bash run_haplotypes.sh</code></pre>
+<p>It takes several hours, about five on my laptop with 7 GB of memory, and the painting never went above 1.7 GB. If it stops, run the last line again and it continues from where it was. The report is <code>results/haplotypes/haplotype_report.md</code>: read the shares by region first, then the closest group in each region, and treat the long table of all the groups with care.</p>
+<p>Your chip matters more here than anywhere else in the tool. The public people were painted with the 554,760 variants of a MyHeritage file, which comes from Illumina's GSA chip, so files from MyHeritage, Genera and 23andMe v5 carry nearly all of them. A 23andMe v4 file carries 24% of them and an AncestryDNA v2 file 33%, because those come from older OmniExpress chips. Filling in that many missing variants and then comparing the result with a reference painted from complete data gives a wrong answer, not merely a noisy one: in my tests on public genomes the regional shares moved by up to 11 points, and some European genomes picked up invented Asian ancestry. So the public people were painted again at the density of each of those two chips, and the command works out which of the painted tables fits your file and prints the one it uses. There is nothing for you to choose.</p>
+<p>If your file fits none of the tables, it stops instead of giving you a number I would not trust. You can look at what each table covers in your file, and run it anyway if you want the result with a warning on it:</p>
+<pre><code>cat results/haplotypes/tables.txt
+bash run_haplotypes.sh --sparse</code></pre>
+<p>The first line prints one row per painted table, with how many of its variants your file carries. The second runs the analysis even when no table fits, and the report then opens with a line saying how little of the reference your chip covers, so that everything below it is read as a rough guide only.</p>
+<p>There is one more option: <code>bash run_haplotypes.sh --clusters</code> writes a second report that compares you with groups found in the copying patterns themselves, with no population labels, instead of the 35 named groups. It uses the same painting, so it adds only a few minutes.</p>
 <h2 id="how-well-does-it-work">How well does it work?</h2>
 <p>It was tested on simulated people, whose true ancestry is known.</p>
 <table>

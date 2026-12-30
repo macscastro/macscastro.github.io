@@ -1,0 +1,216 @@
+---
+title: "A mosaic of ancestries, a closer look at the genome"
+source: blog-texts/2026-12-30-a-mosaic-of-ancestries.docx
+auto_description: "In my previous post about my own genome, I wrote that about 79% of it looks European, 16% African and 4% Indigenous American, however this does not tell me anything about which populations inside those continents were…"
+image: "/images/blog/2026-12-30-a-mosaic-of-ancestries/cover.jpg"
+image_alt: "A stacked bar and one panel per world region, showing the nine reference groups fitted to my genome: France, Spain, Tuscany, Yoruba, Luhya, Maya and others."
+image_caption: "The nine present-day groups that together best reproduce the pattern of my genome, each with the share fitted to it and its 95% range."
+---
+<p>In <a href="https://macscastro.github.io/blog/2026/12/24/sample-and-scientist/">my previous post</a> <a href="https://macscastro.github.io/blog/2026/12/24/sample-and-scientist/">about my own genome</a>, I wrote that about 79% of it looks European, 16% African and 4% Indigenous American, however this does not tell me anything about which populations inside those continents were closer to my ancestors, nor where inside those large continents they lived.</p>
+<p>Brazil was formed by the mixture of countless indigenous peoples, likely with a <a href="https://doi.org/10.1126/science.adl3564">higher contribution of Tupi-speakers from the Atlantic coast of Brazil</a>. European settlers came from different origins, but mostly Portuguese since the beginning and Italians in the late 19th and early 20th centuries, during this period there was also migration from the Middle East (Syrian, Lebanese and others) as well as East Asians (especially Japanese).</p>
+<p>In the case of Africans, most were enslaved and shipped (note that the port of shipping does not necessarily reflect their origins) from West Central Africa (Angola and Congo; Bantu and others; <a href="https://www.scielo.br/j/csc/a/xS9Qj3ZsRN7ysbD5SJnfNHB/?lang=en">about 79% of those taken to southeastern Brazil</a>), but a smaller number came from West Africa in Nigeria (Yoruba and others), and finally after <a href="https://new.scielo.br/j/his/a/WtrB5QBFFVmdKgVhMp5vySF/?lang=en">treaties with Britain in 1815 and 1817</a> banned the trade north of the Equator, many more people were enslaved and shipped from East Africa, in regions such as Mozambique.</p>
+<p>Migration within Brazil mixed these histories further. My father, for example, as I told you in <a href="https://macscastro.github.io/blog/2026/12/24/sample-and-scientist/">my last post</a>, left Piauí for São Paulo and later moved to Minas Gerais. The genomes of Brazilians, and of Latin Americans in general, are therefore mosaics of populations from many parts of the world. In this post I try to find out which populations make up my own mosaic, and to be clear about where the answer stops.</p>
+<p>The short version is that my genome points to broad regions within Europe and Africa, but not to specific ancestral populations or countries, and for my Indigenous ancestry it says even less. This is likely less a fault of the method than a consequence of who is missing from the data. I used two public databases (totaling 1,598 genomes), the <a href="https://doi.org/10.1016/j.cell.2022.08.004">1000 Genomes Project</a> and the <a href="https://doi.org/10.1126/science.aay5012">Human Genome Diversity Project</a>, and neither includes the Portuguese, for example. My Portuguese ancestry is therefore probably attributed to other southwestern Europeans, the French and the Spanish.</p>
+<p>We inherit DNA in long blocks, called haplotypes, and the method I used here reads those blocks instead of single variants. It walks along my chromosomes and asks, for each block, which of the 1,598 reference genomes carries the most similar version, and then which mixture of reference groups best reproduces the whole pattern of my genome. That uses far more information than comparing variants one at a time, and the last section of this post explains how. Table 1 shows which present-day people it resembles most, among 35 groups from around the world in the public reference data. Figure 1 shows the groups the fit keeps and how much of my genome is inferred to be most similar to each.</p>
+<p>Table 1. My ancestry by continental region: the share of my genome fitted to each region, its plausible range, and the groups in the public reference data that each share resembles most.</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 8%" />
+<col style="width: 19%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th>Continental region</th>
+<th>Share</th>
+<th>Plausible range</th>
+<th>What it resembles most</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Europe</td>
+<td>77%</td>
+<td>73–82%</td>
+<td>Southwestern Europe: France and Spain</td>
+</tr>
+<tr>
+<td>Africa (South of the Sahara)</td>
+<td>16%</td>
+<td>11–20%</td>
+<td>Yoruba and Esan (Nigeria), with a smaller part closer to Bantu speakers</td>
+</tr>
+<tr>
+<td>Indigenous Americas</td>
+<td>4%</td>
+<td>1–7%</td>
+<td>Not clear</td>
+</tr>
+<tr>
+<td>Asia</td>
+<td>2%</td>
+<td>1.5–2.4%</td>
+<td>Probably Indigenous American ancestry without a good match (see below)</td>
+</tr>
+<tr>
+<td>North Africa and Middle East</td>
+<td>1.6%</td>
+<td>0–3.2%</td>
+<td>Too small to tell from zero; some Spanish people in the public data get as much (see below)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image1.png" style="width:6in;height:4.68763in" alt="My fitted ancestry: one stacked bar of the nine sources, then one panel per region with each source&#39;s share and 95% range and the region&#39;s total in the heading" />
+<figcaption><p>Figure 1. The nine reference groups that together best reproduce the pattern of my genome, as one bar and then region by region, each panel headed by the region’s own total. The ranges come from leaving out one chromosome at a time, so they show how much the answer moves within my own genome, not how far the groups are from my real ancestors.</p></figcaption>
+</figure>
+<p>Most of my European ancestry should be Portuguese, given the history of Brazil, and I expected Spain to be the closest match, as it was with the qpAdm method. But when I let only one European group at a time explain my haplotypes, the French fitted better than the Spanish, and the Spanish better than everyone else. I know of no French ancestors in my family, and this result is not evidence of any. Without Portuguese genomes, the method has to describe Portuguese ancestry through its closest neighbors. And those neighbors are hard to tell apart in a single person: when I ran the same comparison on 95 Spaniards from the public data, 11 of them looked closer to the French than to other Spaniards. Those eleven are the Spaniards who share the least with the Basques, and they share no more with the French than the other eighty-four do. They also carry a little more North African ancestry, and in Spain that share is <a href="https://doi.org/10.1038/s41467-018-08272-w">highest in the west</a>, in Galicia above all, the Spanish region genetically and geographically closest to Portugal. Taken together this all fits most of my European ancestry being Portuguese, which is what the history of Brazil would predict anyway, although I cannot show it without Portuguese genomes. What I can conclude with confidence is that my European ancestry mostly resembles that of present-day people from southwestern Europe, represented here by Spain and France, and nothing more precise.</p>
+<p>The African part has the same kind of gap. It looks most like the Yoruba and the Esan, two peoples of present-day Nigeria, and a smaller part looks more like Bantu speakers from eastern and southern Africa. Most of the people enslaved and taken to southeastern Brazil were shipped from Angolan ports such as Luanda and Benguela, and from the Congo coast further north, and no farming population of Angola or the Congo basin is represented in these data. The only genomes from that part of Africa belong to rainforest hunter-gatherers, the Mbuti and the Biaka, who are not the peoples this history is about. Some of what appears here as eastern or southern African may be a consequence of this poor representation of the diversity of African populations, although a real contribution from groups from these regions cannot be excluded. My result still fits what others have found, as for example <a href="https://doi.org/10.1093/molbev/msaa033">a</a> <a href="https://doi.org/10.1093/molbev/msaa033">study of 6,267 people from 25 populations in Africa and the Americas</a> found that southeastern Brazilians have more ancestry of the type its authors call West-Central African, which the Yoruba and the Esan stand for here, than the records of the slave trade would predict (37%, against 20% expected), although the southern and eastern type is still the larger one there (55%, against 76%). In my genome, the first Yoruba and Esan type is inferred to be the larger one.</p>
+<p>The Indigenous part is the one I most wanted to pinpoint, and the one I can say least about. The public data hold only five Indigenous groups: the Maya and the Pima of Mexico, the Karitiana and the Suruí of Rondônia, in Brazil, and the Piapoco of eastern Colombia. Of those, when I let one Indigenous group at a time explain my genome, the Maya came out closest, followed by the Piapoco. However, there is no reason to believe that my Indigenous ancestors were Maya. In my tests, on simulated people whose Indigenous ancestry came from the Maya, the Pima or the Karitiana, taking their true source out of the data made the method choose the Maya in 26 of the 40 cases, and the Piapoco in the other 14. Neither the peoples who lived in what is now Minas Gerais and Piauí before the arrival of Europeans, nor any close present-day population, are represented in these data, and many of them, especially on the coast, have been exterminated altogether, although many groups persist and, after a long fight, have had their indigenous lands recognized, such as the Tupiniquim, whose genetic diversity I <a href="https://doi.org/10.1073/pnas.1909075117">studied during my PhD</a>; their Native American ancestry turned out to match no other Brazilian Indigenous population sampled so far. The <a href="https://doi.org/10.1126/science.adl3564">DNA do Brasil study</a> I took part in points the same way, with far more data: across 2,723 Brazilian genomes, the vast majority of the Indigenous haplotypes had their most recent ancestors in a cluster of Tupi and Karib speakers from the Amazon, so the mixing plausibly involved mainly Tupi groups. That study carries my caveat too, that peoples missing from the reference, such as the Jê speakers, cannot be matched at all.</p>
+<p>The small Asian share is probably part of the same problem. Colombians in the public data show about 3% of it too. When Indigenous ancestry has no good match in the reference, a little of it seems to go to East Asians, who are distant relatives of Indigenous Americans.</p>
+<p>And then there is some inferred North African ancestry. My Y chromosome belongs to a lineage that is most common there, so I was curious to see if the rest of my genome would agree. The estimate is 1.6%, but its range includes zero, and Spaniards in the public data get up to 1.6% as well. A single paternal line can travel through many generations while the rest of the ancestry that came with it fades away. So this can’t be confirmed nor ruled out.</p>
+<p>The shares by continent agree with the ones in <a href="https://macscastro.github.io/blog/2026/12/24/sample-and-scientist/">my previous essay</a>, which came from two other methods. FLARE assigns each stretch of the genome to one of three continental groups of reference people, and I added up the stretches. qpAdm models the genome as a mixture of populations, using f-statistics, which are built from the correlations between the allele-frequency differences of populations. The agreement is reassuring (see Table 2), because the three methods look at the genome in different ways.</p>
+<p>Table 2. The same genome read by three methods: the continental shares each one gives, with their ranges, and the groups each one chose.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 14%" />
+<col style="width: 32%" />
+</colgroup>
+<thead>
+<tr>
+<th>Method</th>
+<th>Europe</th>
+<th>Africa (South of the Sahara)</th>
+<th>Indigenous Americas</th>
+<th>Best-fitting groups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FLARE (previous essay)</td>
+<td>79% (77–82)</td>
+<td>16% (15–18)</td>
+<td>4% (3–5)</td>
+<td>Continents only</td>
+</tr>
+<tr>
+<td>qpAdm (previous essay)</td>
+<td>79% (76–81)</td>
+<td>17% (15–19)</td>
+<td>4% (3–6)</td>
+<td>Spain, Gambia, Pima (Mexico)</td>
+</tr>
+<tr>
+<td>Haplotype-sharing (this post)</td>
+<td>77% (73–82)</td>
+<td>16% (11–20)</td>
+<td>4% (1–7)</td>
+<td>France and Spain, Yoruba and Esan, unclear Indigenous American ancestry</td>
+</tr>
+</tbody>
+</table>
+<p>The continental shares hardly change, but the best-fitting groups do. This is one more reason not to read those groups as places of origin. In qpAdm, many other combinations of groups also fitted my genome, and the one in Table 2 is only the best of them. The new European share is slightly lower partly because this method could also choose North African, Middle Eastern and Asian groups, and together they took almost 4%.</p>
+<h2 id="how-the-haplotype-sharing-method-works">How the haplotype-sharing method works</h2>
+<p>Most ancestry tests compare variants one at a time, and a single variant says little, because most common variants exist everywhere in the world and only their frequencies differ. But we inherit DNA in long pieces, so neighboring variants travel together. These combinations are called haplotypes, and they carry much more information. Two people who share a long haplotype probably got it from the same ancestor, not very long ago.</p>
+<p>A program called <a href="https://doi.org/10.1371/journal.pgen.1002453">ChromoPainter</a> uses this idea. It walks along each of my chromosomes and describes every stretch as a copy of the most similar stretch among the reference people. I used 1,598 public genomes from the two projects I mentioned earlier. At the end I have a list of how much of my genome I “copied” from each group. Of course nobody copied anything from these people, they are present-day relatives, very distant ones, of the people I really descend from.</p>
+<p>Every reference group has such a list of its own, and so do I (Figure 2). These are haplotype-sharing profiles, not ancestry proportions: the groups I copy the most from are Spain, northwest Europe, South Asia and Britain, in that order. That ranking says as much about the panel as about my family, because a group with more people in it offers more donor haplotypes and so collects more copying from everyone: there are 166 South Asians and 70 Spaniards in the reference, against 28 French and 23 Basques. Ancestry proportions have to be inferred from these profiles, by fitting mine as a mixture of theirs.</p>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image2.png" style="width:5.6113in;height:7.6in" alt="Horizontal stacked bars in five region blocks: the copying profile of each of the 35 reference groups, my own profile below them, and the share of my ancestry fitted to each group on the right" />
+<figcaption><p>Figure 2. Each bar on the left is one group’s copying profile, all drawn to the same length and split by the 35 groups it copies from; mine is the bar below. On the right is the share of my ancestry fitted to each group, with its 95% range; the nine groups the mixture uses are in red. The groups are blocked by world region.</p></figcaption>
+</figure>
+<p>The reason it can’t be read as ancestry is that neighboring groups share haplotypes with each other: a Spaniard, too, copies a lot from the French and the Italians. So the reference people were painted in the same way, against each other, to learn the typical profile of each group. A second program, <a href="https://doi.org/10.1038/s41467-018-07748-z">SOURCEFIND</a>, then looks for the mixture of group profiles that best reproduces mine, choosing both which groups enter the mixture and in what proportions.</p>
+<p>For my genome it keeps nine of the 35 available groups (Figure 1), and they add up to the regional shares in Table 1 at the top of this post. The African part is the steadiest, with the Yoruba at 11.4% in a range of 8.6 to 14.2%; inside Europe the fit is shared between France, Spain and Tuscany with ranges so wide that the split between those three means little on its own.</p>
+<p>France is in that list for lack of a better group, as no Portuguese genomes are public, so the mixture has to build my European ancestry out of the groups it does have. The Spanish in these data carry a Basque-like component that western Iberians have little of, which leaves a western Iberian genome no closer to the Spanish average than to the French one, and the fit hands a large share to France. That is why I read the European part as southwestern Europe, as the earlier section explains, and not as contributions from any specific population.</p>
+<p>Painting everyone against everyone is heavy work, and I did it once, so that nobody who uses the tool has to: the table it downloads is the finished result. Only public genomes went into it and my own genome never left my laptop, where painting it took about 20 minutes.</p>
+<h2 id="can-we-trust-it">Can we trust it?</h2>
+<p>Before looking at my own result, I tested the method on people whose answer I knew. I left 159 public people out of the reference and asked where they came from, and the largest share went to the right group for 151 of them. I also made 40 artificial Brazilians by mixing the genomes of public people. Their European, African and Indigenous shares were wrong by less than half a percentage point on average, and the closest group was right in every case.</p>
+<p>That sounds better than it is, because my “artificial Brazilians” descend from populations that are in the reference, and I don’t. So I repeated the test after hiding the Spanish group. The Spanish ancestry didn’t disappear; the method gave it to the French (48%), the Tuscans (16%), the Basques (10%) and others. I think this is close to what happens with my Portuguese ancestors, and it is the main reason why you can’t read the results as the places of origin of your ancestors, and only as the best present-day proxies for them among the populations represented in the database used.</p>
+<p>The painting also answers a question I had about the groups themselves. The same matrix of who copies from whom can be read with no labels at all, by <a href="https://doi.org/10.1371/journal.pgen.1002453">fineSTRUCTURE</a>, a method published together with ChromoPainter. It looks for the division of the sample into clusters that best explains the copying patterns: it moves people from one cluster to another many thousands of times, keeps the arrangements the data support best, and then joins the clusters into a tree. Nothing in the data or in the method says where anybody comes from. So where its clusters line up with the population labels, the labels stand for more genetically homogeneous groups; where they cut across them, there is finer genetic structure within that population. I ran it twice, from different starting points, to see how far one run can be trusted.</p>
+<p>fineSTRUCTURE found about 165 clusters among the 1,598 people (Figure 3), 164 in one run and 166 in the other, and of the pairs of people that one run puts in the same cluster, 88 to 92% are in the same cluster in the other run too. Most clusters follow the labels: three of every five people sit in a cluster made up only of their own population, the Basques, the Biaka and the Russians come out as exactly one cluster each, and the largest Yoruba, Esan and Mende clusters hold 57, 59 and 54 of the 70 people sampled from each, which is the reassurance I wanted, since the 35 groups are then not just people grouped together by geographic proximity, shared culture and so on.</p>
+<p>The clusters also show their limits, Spain is not one cluster but four, with one more Spaniard sitting among the Italians, and the smallest branch of the tree that holds all seventy Spaniards holds 394 people: every European in the data except the Finns, the Russians and the Adygei, and nobody else. Western Europe is one tangle, and only the Basques and the Sardinians fall out of it as groups of their own. The Spaniards whose genomes the method reads as French are not a cluster either; seven of the nine who are among the seventy Spaniards of the reference panel sit in the largest Spanish cluster, among their countrymen. What I take from this is that the population labels I lean on are mostly genetically homogeneous groups, and that the blur sits exactly where my own result is blurred, inside western Europe, which is why I keep that part of the conclusions at the scale of a region and not a country.</p>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image3.png" style="width:4.5949in;height:7.6in" alt="The fineSTRUCTURE tree of 1,598 reference people as 38 branches, drawn with one fixed step to the right for every split, each branch labelled with the populations it holds and how many people of each, coloured by world region, and the groups my own ancestry is fitted to in bold on a tinted row." />
+<figcaption><p>Figure 3. The tree from one of the two runs, cut at a single level into 24 branches and then split further, inside every branch that holds a group of the mixture, until that group stands on its own: 38 branches in all. Each branch is labelled with the populations inside it and how many people of each, largest first; where a branch holds more than six populations the rest are counted together. The colours are the five world regions, and the method never saw any of these labels. A branch is not a cluster: each one pools several of the roughly 165 clusters the method found. The nine groups my own ancestry is fitted to are in bold, and the branches that hold one are tinted; the East Asian share of 1.9% is fitted to every East and Southeast Asian population pooled as a single group, and all 234 of those people are left in one branch. Branch lengths are not distances: one step to the right is one split, everywhere in the tree, and each branch ends where it was last cut, so the ones close to the tips can be told apart.</p></figcaption>
+</figure>
+<p>There is one more thing I wanted to try. The fineSTRUCTURE clusters are defined by the copying patterns themselves, with no labels at all, so they could take the place of the 35 named groups: the painting would not even have to be redone, since it already records how much each person copies from each of the other 1,597 reference people, so I would add those lengths up by cluster instead of by named group and fit the same mixture over them, so that my ancestry is described by the haplotypes I share with genetically homogeneous clusters rather than with groups of individuals defined by their countries of origin, geographic proximity or shared culture. It would then rest on groups defined by the genetic data itself, which is how fineSTRUCTURE is normally used in pipelines like this one.</p>
+<p>The answer hardly moves, over the 164 clusters my genome comes out 81% European, 14% Sub-Saharan African, 3.5% Indigenous American and 1.6% Asian, the same picture as the 35 named groups and inside the same ranges (Table 3). The misfit is 0.037 against 0.031, so describing me through the clusters does not fit my genome better. What changes is the inside of Europe, and not for the better: a cluster of five Spanish people takes more than half of my ancestry, with a range from 15 to 94%, and a cluster of French people and Utah residents of northern and western European descent takes another quarter, with a range from 0 to 95% (Figure 4). The largest single source is Spanish this time rather than French, the opposite of the earlier result, and the ranges are so wide that neither answer means much on its own. More sources, each built from fewer people, buy no precision here.</p>
+<p>Table 3. My ancestry fitted over the fineSTRUCTURE clusters, beside the result over the 35 original populations, with the plausible range of each.</p>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 25%" />
+<col style="width: 34%" />
+</colgroup>
+<thead>
+<tr>
+<th>Region</th>
+<th>Clusters (164)</th>
+<th>Original populations (35)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Europe</td>
+<td>81.1% (75.7–86.6)</td>
+<td>77.3% (73–82)</td>
+</tr>
+<tr>
+<td>Africa (South of the Sahara)</td>
+<td>13.8% (9.0–18.7)</td>
+<td>15.6% (11–20)</td>
+</tr>
+<tr>
+<td>Indigenous Americas</td>
+<td>3.5% (0.7–6.3)</td>
+<td>3.6% (1–7)</td>
+</tr>
+<tr>
+<td>Asia</td>
+<td>1.6% (0.3–2.8)</td>
+<td>2.0% (1.5–2.4)</td>
+</tr>
+<tr>
+<td>North Africa and Middle East</td>
+<td>0.0% (0–2.3)</td>
+<td>1.6% (0–3.2)</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="/images/blog/2026-12-30-a-mosaic-of-ancestries/media/image4.png" style="width:6in;height:4.35953in" alt="My ancestry fitted over the fineSTRUCTURE clusters: a stacked bar of the nine clusters above 0.4%, then one panel per region with each cluster&#39;s share and 95% range and the region&#39;s total in the heading." />
+<figcaption><p>Figure 4. The same fit over the fineSTRUCTURE clusters instead of the 35 named groups. The bar at the top holds the nine clusters that take more than 0.4%; below it, one panel per region, with each cluster’s share, its 95% range and the region’s total in the heading. The clusters have no names of their own, so each is labelled by the populations of its people, with how many people it holds in brackets. Four East Asian clusters of 0.2 to 0.3% each are left out. “Utah” is the label of one of the reference panels, not a population: the 1000 Genomes CEU set, Utah residents of northern and western European descent, collected as families by the CEPH project.</p></figcaption>
+</figure>
+<p>It is common to see ancestry reports with precise percentages for single countries. After this exercise, you might read them with much more suspicion. A model is only as good as the data it was given, and it can only answer with that data.</p>
+<h2 id="try-it-on-your-own-file">Try it on your own file</h2>
+<p>I added this analysis to <a href="https://macscastro.github.io/blog/2026/12/24/analyse-your-own-dna-on-a-laptop/">the tool from my earlier post</a>, as a separate and optional command. The heavy part is already done: the tool comes with the average profile of each group, and it holds nobody’s genotypes. You only paint yourself, and nothing is uploaded.</p>
+<p>Everything runs in a terminal, and each step below is one block you can copy and paste as it stands.</p>
+<p>If you already have the tool from my earlier post, update your copy:</p>
+<pre><code>cd ~/consumer-genome-ancestry
+git pull</code></pre>
+<p>If you don’t have it yet, install it and run the main analysis first. That is the long part, and my earlier post explains it:</p>
+<pre><code>cd ~
+git clone https://github.com/macscastro/consumer-genome-ancestry.git
+cd consumer-genome-ancestry
+conda env create -f environment.yml
+conda activate consumer-genome-ancestry
+bash run.sh path/to/your_file.csv</code></pre>
+<p>Then, with the <code>results/</code> folder of that run in place, install the programs this new command needs and start it. The first line builds a conda environment of its own, so the one from the main analysis stays as it is:</p>
+<pre><code>cd ~/consumer-genome-ancestry
+conda env create -f environment_haplotypes.yml
+conda activate consumer-genome-haplotypes
+bash run_haplotypes.sh</code></pre>
+<p>It needs no more memory than the main analysis: on my laptop the painting never went above 1.7 GB, on the largest chromosome. Leave it running overnight, because it takes several hours. A full run on my own laptop, which has 7 GB of memory, took about five hours for the 22 chromosomes. If it stops, run the last line again and it continues from where it was.</p>
+<p>The result is <code>results/haplotypes/haplotype_report.md</code>. Read the shares by region first, because they are the most reliable part, then look at the closest group in each region. The misfit there measures how much of your copying profile stays unexplained when only that one group may stand for its region, as a ratio to the best group in the region. In the table of closest groups, the best group in each region is given a misfit of 1, so another group near 1 explains your genome almost as well. The last table, with all the groups, is the least stable, so don’t build a family story on one of its rows.</p>
+<p>Which files work depends on the chip they came from. The reference was painted with the 554,760 variants of my own MyHeritage file, which comes from Illumina’s GSA chip, and files from that chip carry nearly all of them: MyHeritage, Genera and 23andMe v5. Older chips carry far fewer, a 23andMe v4 file 24% of them and an AncestryDNA v2 file 33%, because those are OmniExpress-era chips. So the reference was painted again at the density of each of those two chips, and <code>run_haplotypes.sh</code> works out which of the painted tables fits your file and prints the one it uses before it starts. There is nothing for you to choose.</p>
+<p>This mattered more than I expected. A thin chip is not simply noisier, because the main analysis fills in what the chip did not read, and it fills it in from the same public people who are the painting donors. When I cut 40 public genomes down to those two marker sets, imputed them back and painted them against the dense reference, their regional shares moved by 3 points on average and by up to 11 points in one person, European genomes picked up as much as 7.5% of Asian ancestry that is not there, and the closest European group changed for most of the Spaniards. Painting the same thin genome against a reference painted at the same density keeps the answer: in a test where 664 of the reference people were painted again with only each chip’s variants, the closest group in each region stayed the same for 270 of 275 Europeans and for every African and Indigenous American, and the shares moved by 0.3 points instead of 3.1. What spoils the result is not the thin chip itself, but filling its gaps against a denser reference.</p>
+<p>If your file fits none of the tables, the command stops instead of giving you an untrustworthy estimate. You can see what each table covers in your own file, and run it anyway if you want the result with that warning on it:</p>
+<pre><code>cat results/haplotypes/tables.txt
+bash run_haplotypes.sh --sparse</code></pre>
+<p>The first line prints one row per painted table, with how many of its variants your file carries. The second runs the analysis even when no table fits, and the report then opens with a line saying how little of the reference your chip covers and that everything below is a rough guide only.</p>
+<p>I have only run this on my own file and on public genomes, so if you try it with a file from another company, please <a href="https://github.com/macscastro/consumer-genome-ancestry/issues">tell me</a> whether it was accepted, but never attach your DNA file.</p>
+<p>ChromoPainter and SOURCEFIND are free for non-commercial use. The tool downloads them from their authors.</p>
+<p><em>Note: this is a personal project, and nothing here is medical advice. Claude (Anthropic) helped to write the code, run the tests and draft this text from my results.</em></p>

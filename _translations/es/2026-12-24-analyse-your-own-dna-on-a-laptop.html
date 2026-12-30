@@ -114,6 +114,19 @@ sudo rm /swapfile_genome</code></pre>
 conda activate consumer-genome-annotation
 bash run_annotation.sh</code></pre>
 <p>Descarga unos 1,5 GB de bases de datos públicas, y nada tuyo se sube a internet. El PDF es <code>results/annotation/PRIVATE_health_report.pdf</code>.</p>
+<h2 id="opcional-compara-tus-haplotipos-con-grupos-actuales">Opcional: compara tus haplotipos con grupos actuales</h2>
+<p>La herramienta también puede leer tu genoma en bloques largos, en vez de variantes sueltas, y preguntar qué grupos actuales comparten esos bloques contigo. Es un comando aparte y opcional. Usa los resultados del paso 3, escribe su propio informe y no se sube nada tuyo a internet. La parte pesada, pintar 1.598 genomas públicos unos contra otros, se hizo una sola vez, y la herramienta lleva solo los promedios ya calculados de cada grupo, sin el genotipo de nadie. Lo que significan esos resultados, y dónde se detienen, es el tema de <a href="https://macscastro.github.io/es/blog/2026/12/30/a-mosaic-of-ancestries/">mi entrada sobre este método</a>.</p>
+<p>Ejecútalo cuando el paso 3 haya terminado:</p>
+<pre><code>conda env create -f environment_haplotypes.yml
+conda activate consumer-genome-haplotypes
+bash run_haplotypes.sh</code></pre>
+<p>Tarda varias horas, unas cinco en mi laptop, que tiene 7 GB de memoria, y la pintura nunca pasó de 1,7 GB. Si se detiene, ejecuta la última línea otra vez y sigue desde donde estaba. El informe es <code>results/haplotypes/haplotype_report.md</code>: lee primero las proporciones por región, luego el grupo más cercano en cada región, y trata con cuidado la tabla larga con todos los grupos.</p>
+<p>Aquí tu chip importa más que en cualquier otra parte de la herramienta. Las personas públicas se pintaron con las 554.760 variantes de un archivo de MyHeritage, que viene del chip GSA de Illumina, así que los archivos de MyHeritage, Genera y 23andMe v5 tienen casi todas. Un archivo de 23andMe v4 tiene el 24% y uno de AncestryDNA v2 el 33%, porque vienen de chips OmniExpress más antiguos. Rellenar tantas variantes que faltan y comparar el resultado con una referencia pintada a partir de datos completos da una respuesta equivocada, y no solo ruidosa: en mis pruebas con genomas públicos las proporciones por región se movieron hasta 11 puntos, y algunos genomas europeos ganaron una ascendencia asiática inventada. Por eso las personas públicas se pintaron de nuevo a la densidad de cada uno de esos dos chips, y el comando averigua cuál de las tablas pintadas corresponde a tu archivo e indica cuál usó. No tienes que elegir nada.</p>
+<p>Si tu archivo no corresponde a ninguna de las tablas, se detiene en vez de darte un número del que yo no me fiaría. Puedes ver cuánto cubre cada tabla en tu archivo y ejecutarlo de todos modos, si quieres el resultado con una advertencia:</p>
+<pre><code>cat results/haplotypes/tables.txt
+bash run_haplotypes.sh --sparse</code></pre>
+<p>La primera línea muestra una fila por tabla pintada, con cuántas de sus variantes tiene tu archivo. La segunda ejecuta el análisis aunque ninguna tabla corresponda, y el informe empieza diciendo qué poco de la referencia cubre tu chip, para que todo lo de abajo se lea solo como una guía aproximada.</p>
+<p>Hay una opción más: <code>bash run_haplotypes.sh --clusters</code> escribe un segundo informe, que te compara con grupos hallados en los propios patrones de copia, sin etiquetas de población, en vez de los 35 grupos con nombre. Usa la misma pintura, así que solo añade unos minutos.</p>
 <h2 id="qué-tan-bien-funciona">¿Qué tan bien funciona?</h2>
 <p>Se probó con personas simuladas, cuya ancestría verdadera se conoce.</p>
 <table>
